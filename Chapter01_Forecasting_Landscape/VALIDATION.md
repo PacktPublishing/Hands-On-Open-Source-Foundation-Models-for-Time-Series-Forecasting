@@ -54,5 +54,5 @@ manifests were not rewritten to describe this packaging session. New model
 runs and figure/table regeneration use separate directories and provenance.
 
 For a local recheck, install `requirements-inspect.txt` and follow the commands in
-`README.md` and `UPLOAD_TO_GITHUB.md`. Full model reruns are optional and use
+`README.md`. Full model reruns are optional and use
 `MODEL_ENVIRONMENT.md`.

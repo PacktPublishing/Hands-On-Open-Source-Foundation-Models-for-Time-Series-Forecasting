@@ -165,15 +165,16 @@ is applied. This operation does not rerun GIFT models or claim to be a live
 leaderboard. Use `--refresh` only together with a new `--output-dir` to fetch that
 same pinned source revision again.
 
-## Check and add this folder to the book repository
+## Run the notebook without opening it
 
-See [UPLOAD_TO_GITHUB.md](UPLOAD_TO_GITHUB.md) for the author upload steps and the
-small additive change needed in the repository's root README. From this chapter
-folder in a checkout, the existing repository runner can execute the notebook:
+From this chapter folder, the repository's notebook runner executes the notebook
+from top to bottom and saves the executed copy in a separate folder:
 
 ```bash
 python ../tools/run_notebooks.py 01_Forecasting_Zoo.ipynb --out runs/notebook-check
 ```
+
+## Licences and sources
 
 Code follows the repository's MIT licence. Data, benchmark source files, and
 checkpoint weights retain their separate licences; see
