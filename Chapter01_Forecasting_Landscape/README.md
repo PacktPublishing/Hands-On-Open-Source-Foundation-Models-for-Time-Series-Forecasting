@@ -107,11 +107,19 @@ benchmark or a universal ranking.
 
 | Model | MAE | sMAPE (%) | CRPS | 80% coverage (%) | 80% width |
 |---|---:|---:|---:|---:|---:|
+| Seasonal naive (24 h) | 2.287 | 23.11 | 2.287 | | |
 | AutoARIMA | 1.837 | 18.96 | 1.330 | 95.14 | 8.672 |
 | N-HiTS–Normal | 2.021 | 20.75 | 1.364 | 81.25 | 6.587 |
 | Chronos-T5-Small | 2.209 | 22.91 | 1.754 | 33.68 | 2.600 |
 
-These are the preserved measured values in `results/metrics.csv`. MAE, CRPS, and
+The seasonal-naive row is a reference point. It repeats the last 24 observed hours,
+the same daily period that AutoARIMA uses. It gives a single path with no spread,
+so its CRPS equals its MAE and it has no intervals. `python scripts/seasonal_naive.py`
+recomputes it from `data/ETTh1.csv` in about a second, without training or
+downloading anything.
+
+The three model rows are the preserved measured values in
+`results/metrics.csv`. MAE, CRPS, and
 interval width are in degrees Celsius. MAE and sMAPE use the Normal median
 (location) or Chronos sample median. sMAPE uses a factor of 200 and assigns zero
 when both actual and point forecast are zero. CRPS is the empirical-ensemble
@@ -134,6 +142,7 @@ python scripts/metrics.py
 python scripts/feature_example.py
 python scripts/rebuild_results.py
 python scripts/gift_reference.py
+python scripts/seasonal_naive.py
 
 # Optional regeneration into new, ignored directories:
 python scripts/rebuild_results.py --output-dir runs/rebuilt-zoo
