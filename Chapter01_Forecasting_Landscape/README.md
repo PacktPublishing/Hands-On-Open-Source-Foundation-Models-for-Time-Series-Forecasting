@@ -96,6 +96,7 @@ columns are not used as predictors. Dataset timestamps have no timezone attached
 
 | Model | Fit and context | Predictive output |
 |---|---|---|
+| Seasonal naive (24 h) | No fitting; repeats the last 24 observations preceding each origin, the same daily period as AutoARIMA | One point path and no samples, so CRPS equals MAE and there are no intervals |
 | AutoARIMA | Refit on all observations preceding each origin; daily seasonal period 24; bounded stepwise search | Native Normal marginal parameters, sampled for common scoring |
 | N-HiTS–Normal | Input length 192; training targets before 8640; validation through 11520 for monitoring; fixed 200-step budget; weights frozen during evaluation | Normal location and scale learned by negative log likelihood |
 | Chronos-T5-Small | Original pinned `amazon/chronos-t5-small`; frozen weights; preceding 512 observations | 128 generated samples; native 64-step horizon extended to 96 |
