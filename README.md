@@ -4,7 +4,7 @@ This is the code repository for *Hands-On Open-Source Foundation Models for Time
 Practitioner's Guide to Zero-Shot, Fine-Tuned, and Agentic Forecasting with Python* by Shovon Sengupta and Tanujit
 Chakraborty, published by Packt.
 
-The book takes you from familiar statistical, machine-learning and deep-learning baselines to open-source time
+The book takes you from familiar statistical, machine-learning and deep-learning baselines to open-weight time
 series foundation models: zero-shot forecasting, fine-tuning, probabilistic forecasts and their calibration,
 explainability, causal variable selection, an agentic forecasting pipeline and deployment. Every chapter comes with
 notebooks that run on Google Colab and on your own computer, pinned environments and public datasets.
@@ -18,7 +18,7 @@ from another, so you can work on one chapter without installing anything for the
 | Chapter | Folder | What you will run |
 |---|---|---|
 | 1. The New Forecasting Landscape — From ARIMA to Foundation Models | [`Chapter01_Forecasting_Landscape`](Chapter01_Forecasting_Landscape/) | Time-series foundations, reproducible teaching figures, and an ETTh1 Forecasting Zoo comparing AutoARIMA, N-HiTS and zero-shot Chronos-T5-Small with MAE, sMAPE and CRPS |
-| 3. Zero-Shot Forecasting in Practice | [`Chapter03_Zero_Shot_Forecasting`](Chapter03_Zero_Shot_Forecasting/) | 23 open foundation models and 16 statistical, machine-learning and deep-learning baselines on six public datasets, evaluated with 14 metrics, MCB tests and Murphy diagrams |
+| 3. Zero-Shot Forecasting in Practice | [`Chapter03_Zero_Shot_Forecasting`](Chapter03_Zero_Shot_Forecasting/) | 23 open-weight foundation models and 16 statistical, machine-learning and deep-learning baselines on six public datasets, evaluated with 14 metrics, MCB tests and Murphy diagrams |
 
 The other chapters are added here as they are completed.
 

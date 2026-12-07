@@ -4,8 +4,8 @@ Code for *Hands-On Open-Source Foundation Models for Time Series Forecasting* (P
 
 The chapter follows one experiment from start to finish: build and describe the datasets, check which covariates
 should help and how forecastable each series is, fix the train/test splits (Notebooks 00 to 04), forecast every
-split zero-shot with 23 open foundation models (Notebooks 05a to 09b) and with 16 statistical, machine-learning and
-deep-learning baselines (Notebook 10), then evaluate the point forecasts with 14 metrics in paper-style tables
+split zero-shot with 23 open-weight foundation models (Notebooks 05a to 09b) and with 16 statistical, machine-learning
+and deep-learning baselines (Notebook 10), then evaluate the point forecasts with 14 metrics in paper-style tables
 (Notebook 11) and test how robust the ranking is with MCB tests and Murphy diagrams (Notebook 12). The bonus
 datasets B1 and B2 have their own copies of Notebooks 05a to 12 in [`bonus/`](bonus/). The chapter stops at point
 forecasts; probabilistic evaluation comes later in the book.
@@ -270,7 +270,10 @@ chapter are excerpts of `src/`, and their captions name the file.
 ```
 
 The chapter's figure of covariate gains (`results/figures/fig_ch03_covariate_gains.pdf` and `.png`) is drawn from the
-stored scores by `.venv-dataprep/bin/python scripts/make_covariate_figure.py`.
+stored scores by `.venv-dataprep/bin/python scripts/make_covariate_figure.py`. The chapter's figure of the MCB tests
+(`results/figures/fig_ch03_mcb_all_d13.pdf` and `.png`) is drawn the same way by
+`.venv-dataprep/bin/python scripts/make_mcb_figure.py`: the left panel pools the 180 tasks of D1 to D4, and the right
+panel counts each target once (the 90 tasks of D1 and D3), the more conservative test.
 
 ## Tests
 
@@ -311,8 +314,8 @@ requirements/               one pinned file per environment (lock/ has the full 
 requirements-dataprep.txt   environment of Notebooks 00 to 04, 11 and 12
 requirements-colab.txt      the packages Colab lacks for Notebooks 00 to 04
 scripts/                    command-line runners (run_zero_shot.py, run_baselines.py), calibrate_wca_null.py,
-                            make_covariate_figure.py (a figure of the chapter) and set_repo_path.py
-                            (see MAINTAINING.md at the repository root)
+                            make_covariate_figure.py and make_mcb_figure.py (figures of the chapter) and
+                            set_repo_path.py (see MAINTAINING.md at the repository root)
 tests/                      pytest checks
 ```
 
