@@ -1162,6 +1162,66 @@ _add("gbdt", Spec("gbdt", "Gradient-boosted trees on lags (LightGBM, XGBoost, Ca
            ("XGBoost", "Chen & Guestrin 2016 (KDD)"), ("CatBoost", "Prokhorenkova et al. 2018 (NeurIPS)")])
 
 
+# ----------------------------------------------------------------------------- Chronos-3 (bonus/chronos3/ only)
+def _chronos3(size, n, d, h, ff, params):
+    return Spec(f"chronos3-{size}", f"Chronos-3 {size} (Amazon, {params}): encoder-only, group attention", [Column(
+        title=f"Chronos-3 ({size})", inp="targets + past-only + known-future covariates, one row each",
+        out="103 quantiles per future step (point forecast = median); sum, max and min over the horizon", items=[
+            Box("Normalise each row (context mean, sd),\nthen arcsinh", name="scale"),
+            Box("Non-overlapping patches, P = 16\n+ relative time index + observed mask", name="patch"),
+            Box(f"Residual MLP patch embedding (3P = 48 → {d})"),
+            Box("[context patches]  REG  [future patches]", name="reg"),
+            Block([Res([Box("RMSNorm"), Box("Time attention (RoPE, QK-norm,\nlog-length scaled)", "dark",
+                                            math="-")]),
+                   Res([Box("RMSNorm"), Box("Group attention\n(across the rows, a learned phase per row)", "accent",
+                                            name="group", math="-")]),
+                   Res([Box("RMSNorm"), Box(f"Feed forward (SiLU, {ff})", "mid")])], repeat=str(n), name="block"),
+            Box("Final RMSNorm"),
+            Box(f"Residual MLP quantile head on future patches\n({d} → 16 steps × 103 quantiles, non-crossing)",
+                name="head"),
+        ])], notes=[
+            Note("group", "At each patch index, a row reads\nthe other rows of its group", "right"),
+            Note("head", "Median ± cumulative softplus\nincrements: quantiles never cross", "right")])
+
+
+for _size, (_n, _d, _h, _ff, _p) in {"tiny": (4, 384, 8, 1536, "25M"), "mini": (6, 512, 8, 2048, "46M"),
+                                     "small": (12, 768, 12, 3072, "156M"), "base": (24, 1024, 16, 4096, "473M"),
+                                     "large": (36, 1536, 24, 6144, "1.5B")}.items():
+    _add(f"chronos3-{_size}", _chronos3(_size, _n, _d, _h, _ff, _p),
+         overview=("Chronos-3 keeps the layout of Chronos-2: every series of a forecasting problem, targets and "
+                   "covariates alike, is a row of patches, and each block runs time attention along a row and group "
+                   "attention across the rows at the same patch. What is new: group attention turns each row by a "
+                   "learned angle read from its own history, so it knows which row is which; attention is sharpened "
+                   "in proportion to the log of the number of tokens it reads; the head forecasts 103 quantiles that "
+                   "cannot cross; a second head forecasts the sum, maximum and minimum over the horizon; and the "
+                   "context reaches 32,768 steps."),
+         complexity=("Each block costs about O(V · N² · d) for time attention, with V rows of N = (T + H)/16 patches, "
+                     "plus O(N · V² · d) for group attention. One forward pass covers up to 64 output patches (1,024 "
+                     "steps). The library's default inference adds a second pass on the negated series (symmetric "
+                     "averaging), a pass on four-times upsampled contexts for histories of at most 1,024 steps, and "
+                     "(as set in these notebooks) a pass on the first differences of trending series."),
+         facts=[("encoder-only; blocks = TimeSelfAttention, GroupSelfAttention, FeedForward, each pre-RMSNorm + residual",
+                 "chronos-forecasting 3.0.0 chronos3/model.py Chronos3EncoderBlock"),
+                ("standardisation with context mean and sd, then arcsinh", "chronos3/layers.py InstanceNorm"),
+                ("patch 16 of (time / 8192, value, observed mask) -> ResidualBlock(48, d_ff, d_model)",
+                 "chronos3/model.py _prepare_patched_context, input_patch_embedding; config.json"),
+                ("REG token between context and future patches; future patches carry known covariates",
+                 "chronos3/model.py _embed"),
+                ("QK-norm, no 1/sqrt(d) scaling, logits x gain_h log(n)/log(ref), refs 129 (time) and 16 (group)",
+                 "chronos3/layers.py MHA, query_logn; config.json"),
+                ("time attention: RoPE on even dim pairs; group attention: per-row phase on odd pairs (SeriesPhase)",
+                 "chronos3/layers.py TimeRoPE, SeriesPhase"),
+                ("feed forward SiLU, no bias", "chronos3/layers.py MLP"),
+                ("103 quantiles 0.001..0.999, median +- cumsum softplus x normal-quantile gaps / ln 2",
+                 "chronos3/model.py _monotone_quantiles, initial_buffers; config.json"),
+                ("aggregation head: sum, max, min over masked steps, max >= per-step max",
+                 "chronos3/aggregation.py AggregationHead"),
+                ("training cutoff 2025-01-15", "model card, TRAINING_DATA.md")],
+         config={"num_layers": _n, "d_model": _d, "num_heads": _h, "d_ff": _ff,
+                 "chronos_config.input_patch_size": 16, "chronos_config.context_length": 32768,
+                 "chronos_config.max_output_patches": 64, "use_aggregation_head": True})
+
+
 def fact_check_table():
     """One row per checked claim: model, claim, where it was checked."""
     import pandas as pd

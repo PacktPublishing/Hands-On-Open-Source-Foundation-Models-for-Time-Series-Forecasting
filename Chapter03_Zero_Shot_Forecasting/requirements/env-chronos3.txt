@@ -1,0 +1,22 @@
+# env-chronos3 (Python 3.12): the Chronos-3 bonus notebooks in bonus/chronos3/ (D1 to D4, and B1 and B2).
+# Chronos-3 needs chronos-forecasting 3.0, so it gets its own environment: env-core keeps chronos-forecasting 2.3.2,
+# the version behind the published Chronos-2 and Chronos-Bolt results. The other pins are env-core's.
+# Tested on Linux x86-64, CPU only (7 Dec 2026). Full resolved set: requirements/lock/env-chronos3.lock.txt
+# On Colab the notebook's setup cell installs this file but keeps Colab's own torch (with CUDA).
+torch==2.11.0
+chronos-forecasting==3.0.0
+transformers==5.20.0
+huggingface-hub==1.33.0
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.17.1
+statsmodels==0.15.0
+pyarrow==25.0.1
+pyyaml==6.0.3
+psutil==7.2.2
+matplotlib==3.11.2
+openpyxl==3.1.5
+ipykernel==7.4.0
+nbclient==0.11.0
+nbformat==5.11.1
+pytest==9.1.1

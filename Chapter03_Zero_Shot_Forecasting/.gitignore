@@ -15,3 +15,5 @@ results/forecasts_smoke/
 results/runs_smoke/
 results/runs/.*.lock
 results/runs_smoke/.*.lock
+results/bonus_chronos3/forecasts_smoke/
+results/bonus_chronos3/runs_smoke/

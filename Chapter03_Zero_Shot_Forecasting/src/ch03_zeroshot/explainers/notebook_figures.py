@@ -32,6 +32,9 @@ SPECS = {
     # supervised baselines (Notebook 10 only)
     "dlinear": ("dlinear", None), "nhits": ("nhits", None), "tft": ("tft", None), "tide": ("tide", None),
     "gbdt": ("gbdt", None),
+    # Chronos-3 (bonus/chronos3/ only)
+    "chronos3-tiny": ("chronos3", "tiny"), "chronos3-mini": ("chronos3", "mini"), "chronos3-small": ("chronos3", "small"),
+    "chronos3-base": ("chronos3", "base"), "chronos3-large": ("chronos3", "large"),
 }
 
 

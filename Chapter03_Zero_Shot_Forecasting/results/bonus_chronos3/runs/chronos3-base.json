@@ -1,0 +1,112 @@
+{
+ "model": "chronos3-base",
+ "name": "Chronos-3 (base)",
+ "checkpoint": "amazon/chronos-3-base",
+ "revision": "82143e8cca0640097599f53020829e66423e1f20",
+ "load_seconds": 0.5,
+ "parameters": 473358766,
+ "device": "cpu",
+ "settings": {
+  "cross_learning": false,
+  "trend_differencing": true
+ },
+ "datasets": {
+  "D1": {
+   "covariates_used": false,
+   "joint": false,
+   "known_future": [],
+   "past_only": [],
+   "dropped": [],
+   "status": "ok",
+   "seconds": 11.3,
+   "peak_mem_mb": 7,
+   "context_cap": 2048,
+   "n_forecast_rows": 1005,
+   "nan_forecasts": 0
+  },
+  "D2": {
+   "covariates_used": true,
+   "joint": false,
+   "known_future": [
+    "fourier_sin_1",
+    "fourier_cos_1",
+    "fourier_sin_2",
+    "fourier_cos_2",
+    "daylength_h"
+   ],
+   "past_only": [
+    "wav_d1_2",
+    "wav_d3_4",
+    "wav_d5_6",
+    "wav_d7_8",
+    "wav_s8",
+    "nao",
+    "ao"
+   ],
+   "dropped": [],
+   "status": "ok",
+   "seconds": 225.0,
+   "peak_mem_mb": 490,
+   "context_cap": 2048,
+   "n_forecast_rows": 1005,
+   "nan_forecasts": 0
+  },
+  "D3": {
+   "covariates_used": false,
+   "joint": true,
+   "known_future": [],
+   "past_only": [],
+   "dropped": [],
+   "status": "ok",
+   "seconds": 64.1,
+   "peak_mem_mb": 129,
+   "context_cap": 32768,
+   "n_forecast_rows": 570,
+   "nan_forecasts": 0
+  },
+  "D4": {
+   "covariates_used": true,
+   "joint": true,
+   "known_future": [],
+   "past_only": [
+    "global_activity",
+    "usd",
+    "real_rate_10y"
+   ],
+   "dropped": [],
+   "status": "ok",
+   "seconds": 109.9,
+   "peak_mem_mb": 249,
+   "context_cap": 32768,
+   "n_forecast_rows": 570,
+   "nan_forecasts": 0
+  },
+  "B1": {
+   "covariates_used": false,
+   "joint": false,
+   "known_future": [],
+   "past_only": [],
+   "dropped": [],
+   "status": "ok",
+   "seconds": 11.1,
+   "peak_mem_mb": 54,
+   "context_cap": 2048,
+   "n_forecast_rows": 1005,
+   "nan_forecasts": 0
+  },
+  "B2": {
+   "covariates_used": false,
+   "joint": true,
+   "known_future": [],
+   "past_only": [],
+   "dropped": [],
+   "status": "ok",
+   "seconds": 77.5,
+   "peak_mem_mb": 239,
+   "context_cap": 2048,
+   "n_forecast_rows": 5025,
+   "nan_forecasts": 0
+  }
+ },
+ "total_seconds": 498.9
+}

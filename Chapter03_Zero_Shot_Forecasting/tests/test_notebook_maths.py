@@ -12,7 +12,7 @@ import re
 import pytest
 from conftest import ROOT
 
-NOTEBOOKS = sorted(ROOT.glob("*.ipynb")) + sorted((ROOT / "bonus").glob("*.ipynb"))
+NOTEBOOKS = sorted(ROOT.glob("*.ipynb")) + sorted((ROOT / "bonus").rglob("*.ipynb"))
 TALL = ("\\frac", "\\dfrac", "\\tfrac", "\\sum", "\\prod", "\\int")
 MISSING = ("\\thickspace", "\\medspace")   # KaTeX knows them, plain MathJax 2 and 3 do not
 # letter styles that viewers draw from special font tables or Unicode's mathematical alphabets, which some systems

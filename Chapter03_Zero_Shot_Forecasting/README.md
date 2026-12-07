@@ -41,6 +41,23 @@ forecasts; probabilistic evaluation comes later in the book.
 Bonus notebooks (B1 WTI crude oil, B2 US Treasury yields): [B05a](bonus/B05a_zero_shot_chronos_timesfm_tirex.ipynb), [B05b](bonus/B05b_zero_shot_timestral_ibm_t0_tabpfn.ipynb), [B06](bonus/B06_zero_shot_moirai.ipynb), [B07a](bonus/B07a_zero_shot_toto2.ipynb), [B07b](bonus/B07b_zero_shot_toto1.ipynb), [B08](bonus/B08_zero_shot_sundial_timer_timemoe.ipynb), [B09a](bonus/B09a_zero_shot_kairos.ipynb), [B09b](bonus/B09b_zero_shot_lag_llama.ipynb),
 [B10](bonus/B10_baselines.ipynb), [B11](bonus/B11_evaluation.ipynb), [B12](bonus/B12_robustness_mcb_murphy.ipynb).
 
+**Bonus: Chronos-3 (in this repository only).** Amazon released Chronos-3 in December 2026, after the chapter was
+written. Two extra notebooks run its five sizes (25M to 1.5B parameters) zero-shot on the chapter's splits and place
+them among the chapter's models: [01 · Chronos-3 on D1 to D4](bonus/chronos3/01_chronos3_zero_shot_D1_D4.ipynb) and
+[02 · Chronos-3 on B1 and B2](bonus/chronos3/02_chronos3_zero_shot_B1_B2.ipynb). They use their own environment
+(`env-chronos3`, below) and write only to `results/bonus_chronos3/`, so the chapter's tables and the numbers in the
+book do not change.
+
+> **Note:** the Chronos-3 notebooks are bonus material. The book's main text does not cover Chronos-3, and none of
+> the chapter's tables, figures or conclusions include it. The notebooks show where a model released after the
+> chapter stands against the chapter's models, on the same data and with the same evaluation.
+
+Both Chronos-3 notebooks were tested on Google Colab with a T4 GPU (runtime 2026.07) and `FULL_RUN = True`. There
+the full runs took about 5.3 minutes of forecasting for D1 to D4 and 1.2 minutes for B1 and B2, against about 38
+and 6.5 minutes on four CPU cores; downloading and loading the five checkpoints adds about 2 minutes. On a GPU the
+models compute in bfloat16, so a full run there gives scores within about 2.5% of the stored results, which were
+computed in float32 on a CPU; each notebook says which of its findings that changes.
+
 Times are forecasting time on a 4-core CPU without a GPU; model loading and downloads come on top. The quick
 checks ran one notebook at a time on all four cores. The full runs used one CPU thread per notebook while up to
 five notebooks shared the machine, so they are upper bounds for a notebook run alone. Colab's free tier has 2 cores,
@@ -137,6 +154,7 @@ resolved lists.
 | [`env-kairos`](requirements/env-kairos.txt) | 09a | 3.12 (tested) or 3.13 | `uv pip install "git+https://github.com/foundation-model-research/Kairos@16eb4b9"` |
 | [`env-lagllama`](requirements/env-lagllama.txt) | 09b | 3.12 only | `uv pip install --no-deps "git+https://github.com/time-series-foundation-models/lag-llama@df7531a"` |
 | [`env-baselines`](requirements/env-baselines.txt) | 10 | 3.12 (tested) or 3.13 | none |
+| [`env-chronos3`](requirements/env-chronos3.txt) | bonus/chronos3 01, 02 (Chronos-3) | 3.12 (tested) | none |
 | [`requirements-dataprep.txt`](requirements-dataprep.txt) | 00 to 04, 11, 12 | 3.12 or 3.13 | none |
 
 **Google Colab.** Open a notebook with its *Open in Colab* badge and choose *Runtime > Run all*. The first code cell
@@ -300,6 +318,7 @@ Chapter03_Zero_Shot_Forecasting/
 ├── 11_evaluation.ipynb                metrics, paper-style tables, horizons, covariates, scorecard
 ├── 12_robustness_mcb_murphy.ipynb     MCB tests and Murphy diagrams
 ├── bonus/                             the same notebooks (05a to 12) for B1 and B2
+│   └── chronos3/                      bonus: Chronos-3 (December 2026) on D1 to D4 and on B1, B2
 ├── chapter_listings/                  the code listings of the chapter text (Listings 3.1 to 3.5)
 ├── src/
 │   ├── ch03_dataprep/                 shared code of Notebooks 00 to 04
@@ -321,11 +340,14 @@ Chapter03_Zero_Shot_Forecasting/
 │       ├── architectures/             one figure per model: PNG, plus a vector PDF for print
 │       ├── robustness/                MCB and Murphy figures of Notebook 12
 │       └── robustness_bonus/          the same for B1 and B2
+│   └── bonus_chronos3/                everything the Chronos-3 notebooks write (forecasts, runs, tables,
+│                                      figures); no chapter notebook reads it
 ├── requirements/                      one pinned file per environment (lock/ has the full resolved lists)
 ├── requirements-dataprep.txt          environment of Notebooks 00 to 04, 11 and 12
 ├── requirements-colab.txt             the packages Colab lacks for Notebooks 00 to 04
 ├── scripts/
 │   ├── run_zero_shot.py               runs the models of Notebooks 05a to 09b from the command line
+│   ├── run_chronos3.py                runs the Chronos-3 sizes of bonus/chronos3/ (add --bonus for B1, B2)
 │   ├── run_baselines.py               runs the baselines of Notebook 10 from the command line
 │   ├── calibrate_wca_null.py          null calibration of Notebook 02's coherence rule
 │   ├── make_covariate_figure.py       the chapter's figure of covariate gains
@@ -347,7 +369,9 @@ results/tables/ + results/forecasts/ ─► 12 ─► results/figures/robustness
 results/tables/scores_per_forecast.csv ─► scripts/make_*_figure.py ─► results/figures/fig_ch03_*
 ```
 
-The bonus notebooks follow the same path for B1 and B2.
+The bonus notebooks follow the same path for B1 and B2. The Chronos-3 notebooks read `input_timeseries/`,
+`data/splits/` and the chapter's `results/tables/scores_per_forecast.csv` and `results/forecasts/` (never writing
+them) and write to `results/bonus_chronos3/`.
 
 ## Data sources and licences
 
