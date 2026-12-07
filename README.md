@@ -21,7 +21,7 @@ Chapter 3's notebooks needs to run first.
 | Chapter | Folder | What you will run |
 |---|---|---|
 | 1. The New Forecasting Landscape — From ARIMA to Foundation Models | [`Chapter01_Forecasting_Landscape`](Chapter01_Forecasting_Landscape/) | Time-series foundations, reproducible teaching figures, and an ETTh1 Forecasting Zoo comparing AutoARIMA, N-HiTS and zero-shot Chronos-T5-Small with MAE, sMAPE and CRPS |
-| 3. Zero-Shot Forecasting in Practice | [`Chapter03_Zero_Shot_Forecasting`](Chapter03_Zero_Shot_Forecasting/) | 23 open-weight foundation models and 16 statistical, machine-learning and deep-learning baselines on six public datasets, evaluated with 14 metrics, MCB tests and Murphy diagrams |
+| 3. Zero-Shot Forecasting in Practice | [`Chapter03_Zero_Shot_Forecasting`](Chapter03_Zero_Shot_Forecasting/) | 23 open-weight foundation models and 16 statistical, machine-learning and deep-learning baselines on six public datasets, evaluated with 14 metrics, MCB tests and Murphy diagrams. Bonus, in this repository only: [Chronos-3](Chapter03_Zero_Shot_Forecasting/bonus/chronos3/) (December 2026), which the book's text does not cover |
 | 4. Fine-Tuning Foundation Models for Your Domain | [`Chapter04_Fine_Tuning`](Chapter04_Fine_Tuning/) | Eight of Chapter 3's foundation models fine-tuned on its datasets, from bias correction, BitFit and LoRA to full fine-tuning, WiSE-FT and covariate adapters, under a leakage-safe validation protocol and scored against Chapter 3's zero-shot forecasts |
 
 The other chapters are added here as they are completed.
