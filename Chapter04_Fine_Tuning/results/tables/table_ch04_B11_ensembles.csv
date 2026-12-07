@@ -1,0 +1,30 @@
+dataset,model,MASE,RMSE,RMSSE,ME,WQL,coverage_80,MASE vs Chronos-Bolt (small) · zero-shot %,RMSE vs Chronos-Bolt (small) · zero-shot %
+B1,Chronos-Bolt (small) · zero-shot,11.2409,11.4546,7.3858,1.76,0.093,0.6839,0.0,0.0
+B1,Chronos-Bolt (small) · LoRA,11.1608,11.3833,7.3399,1.91,0.0924,0.7022,-0.7127,-0.6221
+B1,Chronos-2 · zero-shot,10.112,10.4673,6.754,3.0431,0.0859,0.723,-10.0426,-8.6187
+B1,Lag-Llama · full fine-tune,16.2461,16.1882,10.4815,2.5338,0.1488,0.3042,44.5273,41.3251
+B1,Moirai-1.1 (small) · full fine-tune,10.0132,10.2995,6.6461,2.1772,0.0863,0.5756,-10.9216,-10.084
+B1,"TimesFM-2.5 · zero-shot, context chosen on validation",10.8861,11.114,7.172,3.2507,0.0908,0.7337,-3.1565,-2.9729
+B1,Toto-1.0 · zero-shot,10.0186,10.3437,6.6779,2.2645,0.0852,0.7172,-10.8732,-9.6983
+B1,Lag-Llama · zero-shot,10.7338,10.8706,7.0119,3.223,0.0888,0.7411,-4.5109,-5.0985
+B1,Moirai-1.1 (small) · zero-shot,9.9453,10.2367,6.6101,2.671,0.0835,0.6817,-11.5257,-10.632
+B1,TimesFM-2.5 · zero-shot,9.7887,10.142,6.5451,2.7979,0.0827,0.766,-12.9191,-11.459
+B1,"Ensemble · Chronos-Bolt zero-shot and fine-tuned, mean",11.2004,11.4186,7.3627,1.835,0.0927,0.6938,-0.3605,-0.314
+B1,"Ensemble · deployed runs, median",10.1944,10.4886,6.7689,2.6461,0.0863,0.6892,-9.3092,-8.4333
+B1,"Ensemble · deployed runs, validation-weighted mean",10.1187,10.4592,6.7498,2.5309,0.0857,0.6907,-9.9832,-8.69
+B1,"Ensemble · zero-shot runs, median",10.0411,10.364,6.688,2.7286,0.0847,0.718,-10.673,-9.5214
+B1,Naive (RW),9.9383,10.3505,6.6801,2.4103,,,-11.5879,-9.6386
+B2,Chronos-Bolt (small) · zero-shot,4.1116,0.1755,3.1508,0.0908,0.0284,0.7214,0.0,0.0
+B2,"Chronos-Bolt (small) · zero-shot, context chosen on validation",3.6004,0.1549,2.7773,0.0277,0.0246,0.7567,-12.4339,-11.7141
+B2,Chronos-2 · zero-shot,3.8353,0.1661,2.9754,0.0943,0.0262,0.7427,-6.7205,-5.3662
+B2,Lag-Llama · zero-shot,14.6465,0.5703,10.497,0.4464,0.1012,0.3954,256.2242,225.0109
+B2,Moirai-1.1 (small) · full fine-tune,5.8808,0.2303,4.1688,0.1677,0.039,0.5442,43.0297,31.2156
+B2,"TimesFM-2.5 · zero-shot, context chosen on validation",3.5918,0.1549,2.7803,0.0533,0.0248,0.7676,-12.6432,-11.7376
+B2,Toto-1.0 · zero-shot,4.7188,0.2091,3.7513,0.1296,0.0327,0.6557,14.768,19.1543
+B2,Moirai-1.1 (small) · zero-shot,4.029,0.1702,3.0586,0.0786,0.0279,0.8018,-2.0095,-3.028
+B2,TimesFM-2.5 · zero-shot,3.7328,0.1612,2.8874,0.0908,0.0258,0.8217,-9.2121,-8.1446
+B2,"Ensemble · Chronos-Bolt zero-shot and fine-tuned, mean",3.6685,0.158,2.8335,0.0593,0.0252,0.7578,-10.7779,-9.9835
+B2,"Ensemble · deployed runs, median",3.7201,0.1598,2.8725,0.0873,0.0253,0.7556,-9.5211,-8.9591
+B2,"Ensemble · deployed runs, validation-weighted mean",4.2256,0.178,3.2082,0.1155,0.0284,0.7461,2.7722,1.4414
+B2,"Ensemble · zero-shot runs, median",3.902,0.1672,3.0019,0.0997,0.0267,0.7733,-5.0977,-4.7389
+B2,Naive (RW),3.3446,0.1459,2.6122,0.0524,,,-18.6552,-16.8651

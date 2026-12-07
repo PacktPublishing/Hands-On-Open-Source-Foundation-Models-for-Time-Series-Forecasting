@@ -1,0 +1,128 @@
+{
+ "strategy": "full",
+ "spec": {
+  "kind": "full"
+ },
+ "parameters": {
+  "strategy": "full",
+  "total": 47718016,
+  "trainable": 47718016,
+  "share_percent": 100.0
+ },
+ "train": {
+  "val_loss_zero_shot": 9.907841682434082,
+  "best_val_loss": 9.538214683532715,
+  "best_step": 150,
+  "steps_run": 250,
+  "stopped_early": true,
+  "seconds": 35.3,
+  "peak_mem_mb": 1605.4,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 9.907841682434082,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 20.536058959960936,
+    "val_loss": 9.859286308288574,
+    "lr": 6.5000000000000004e-06
+   },
+   {
+    "step": 50,
+    "train_loss": 20.268401489257812,
+    "val_loss": 9.613112449645996,
+    "lr": 9.982876141412857e-06
+   },
+   {
+    "step": 75,
+    "train_loss": 20.09430244445801,
+    "val_loss": 9.54746150970459,
+    "lr": 9.791726278367022e-06
+   },
+   {
+    "step": 100,
+    "train_loss": 19.732130432128905,
+    "val_loss": 9.732633590698242,
+    "lr": 9.397114317029975e-06
+   },
+   {
+    "step": 125,
+    "train_loss": 19.77389320373535,
+    "val_loss": 9.561836242675781,
+    "lr": 8.817748015645559e-06
+   },
+   {
+    "step": 150,
+    "train_loss": 19.474985427856446,
+    "val_loss": 9.538214683532715,
+    "lr": 8.081093963579707e-06
+   },
+   {
+    "step": 175,
+    "train_loss": 19.165296249389648,
+    "val_loss": 9.800858497619629,
+    "lr": 7.222075445642904e-06
+   },
+   {
+    "step": 200,
+    "train_loss": 19.278677291870117,
+    "val_loss": 10.36223030090332,
+    "lr": 6.281416799501188e-06
+   },
+   {
+    "step": 225,
+    "train_loss": 19.03345115661621,
+    "val_loss": 9.97296142578125,
+    "lr": 5.3037127568559885e-06
+   },
+   {
+    "step": 250,
+    "train_loss": 18.80193115234375,
+    "val_loss": 10.099273681640625,
+    "lr": 4.335314297038656e-06
+   }
+  ]
+ },
+ "learning_rate": 1e-05,
+ "validation_wql": {
+  "zero_shot": 0.1679293717924771,
+  "fine_tuned": 0.16326833338555252
+ },
+ "kept": "fine-tuned weights",
+ "model": "chronos-bolt",
+ "name": "Chronos-Bolt",
+ "checkpoint": "amazon/chronos-bolt-small",
+ "dataset": "D1",
+ "label": "chronos-bolt__full",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "D1",
+  "grain": "daily",
+  "training rows": "2012-10-14 to 2025-02-07 (4,500)",
+  "validation": "5 x 30 steps, 2025-02-08 to 2025-07-07",
+  "cut (first test day)": "2025-07-08",
+  "rows before the cut": 9550
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 0.2,
+ "n_forecast_rows": 1005,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-11-26T17:56:07+00:00"
+}

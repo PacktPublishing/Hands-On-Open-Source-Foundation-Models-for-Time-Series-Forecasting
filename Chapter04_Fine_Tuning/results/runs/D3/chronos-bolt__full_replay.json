@@ -1,0 +1,115 @@
+{
+ "strategy": "full",
+ "spec": {
+  "kind": "full"
+ },
+ "parameters": {
+  "strategy": "full",
+  "total": 47718016,
+  "trainable": 47718016,
+  "share_percent": 100.0
+ },
+ "train": {
+  "val_loss_zero_shot": 4.21000862121582,
+  "best_val_loss": 3.581956624984741,
+  "best_step": 125,
+  "steps_run": 225,
+  "stopped_early": true,
+  "seconds": 32.4,
+  "peak_mem_mb": 1787.9,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 4.21000862121582,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 24.760035781860353,
+    "val_loss": 3.822587251663208,
+    "lr": 6.5000000000000004e-06
+   },
+   {
+    "step": 50,
+    "train_loss": 21.47172966003418,
+    "val_loss": 3.6354901790618896,
+    "lr": 9.982876141412857e-06
+   },
+   {
+    "step": 75,
+    "train_loss": 18.515345726013184,
+    "val_loss": 3.7315614223480225,
+    "lr": 9.791726278367022e-06
+   },
+   {
+    "step": 100,
+    "train_loss": 18.543972244262694,
+    "val_loss": 3.8861889839172363,
+    "lr": 9.397114317029975e-06
+   },
+   {
+    "step": 125,
+    "train_loss": 18.889801750183107,
+    "val_loss": 3.581956624984741,
+    "lr": 8.817748015645559e-06
+   },
+   {
+    "step": 150,
+    "train_loss": 16.27605266571045,
+    "val_loss": 3.7222306728363037,
+    "lr": 8.081093963579707e-06
+   },
+   {
+    "step": 175,
+    "train_loss": 16.493317909240723,
+    "val_loss": 3.8930764198303223,
+    "lr": 7.222075445642904e-06
+   },
+   {
+    "step": 200,
+    "train_loss": 15.710402679443359,
+    "val_loss": 3.961174249649048,
+    "lr": 6.281416799501188e-06
+   },
+   {
+    "step": 225,
+    "train_loss": 16.49185249328613,
+    "val_loss": 3.952054977416992,
+    "lr": 5.3037127568559885e-06
+   }
+  ]
+ },
+ "learning_rate": 1e-05,
+ "model": "chronos-bolt",
+ "name": "Chronos-Bolt",
+ "label": "chronos-bolt__full_replay",
+ "trained_on": [
+  "D3"
+ ],
+ "mode": "full",
+ "replay": {
+  "datasets": [
+   "D1",
+   "B1",
+   "B2"
+  ],
+  "share": 0.25
+ },
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "score_on": [
+  "D1",
+  "B1",
+  "B2"
+ ],
+ "finished_utc": "2026-11-28T05:51:08+00:00"
+}

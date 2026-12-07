@@ -1,0 +1,87 @@
+{
+ "strategy": "full",
+ "spec": {
+  "kind": "full"
+ },
+ "parameters": {
+  "total": 2449299,
+  "trainable": 2449299,
+  "share_percent": 100.0
+ },
+ "train": {
+  "val_loss_zero_shot": 2.047557830810547,
+  "best_val_loss": 2.3932912349700928,
+  "best_step": 50,
+  "steps_run": 250,
+  "seconds": 11.1,
+  "peak_mem_mb": null,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 2.047557830810547
+   },
+   {
+    "step": 50,
+    "train_loss": 2.0267079663276673,
+    "val_loss": 2.3932912349700928
+   },
+   {
+    "step": 100,
+    "train_loss": 1.4572163140773773,
+    "val_loss": 2.702641487121582
+   },
+   {
+    "step": 150,
+    "train_loss": 1.0570734775066375,
+    "val_loss": 4.332022666931152
+   },
+   {
+    "step": 200,
+    "train_loss": 0.654199558198452,
+    "val_loss": 5.1144700050354
+   },
+   {
+    "step": 250,
+    "train_loss": 0.4536708527058363,
+    "val_loss": 3.5392754077911377
+   }
+  ],
+  "route": "LagLlamaEstimator.train_model (GluonTS, Lightning)"
+ },
+ "validation_wql": {
+  "zero_shot": 0.18986050008597094,
+  "fine_tuned": 0.2992589471109646
+ },
+ "kept": "zero-shot weights: the fine-tuned model did not lower the validation WQL",
+ "model": "lag-llama",
+ "name": "Lag-Llama",
+ "checkpoint": "time-series-foundation-models/Lag-Llama",
+ "dataset": "D1",
+ "label": "lag-llama__full_last1y",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "D1",
+  "grain": "daily",
+  "training rows": "2024-02-09 to 2025-02-07 (365)",
+  "validation": "5 x 30 steps, 2025-02-08 to 2025-07-07",
+  "cut (first test day)": "2025-07-08",
+  "rows before the cut": 9550
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 26.6,
+ "n_forecast_rows": 1005,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "numpy": "1.26.4",
+  "pandas": "2.1.4"
+ },
+ "finished_utc": "2026-11-26T21:30:07+00:00"
+}

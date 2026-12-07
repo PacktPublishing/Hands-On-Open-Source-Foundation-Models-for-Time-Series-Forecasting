@@ -1,0 +1,23 @@
+dataset,model,MASE,RMSE,RMSSE,ME,WQL,coverage_80,MASE vs Chronos-Bolt (small) · zero-shot %,RMSE vs Chronos-Bolt (small) · zero-shot %
+D1,Chronos-Bolt (small) · zero-shot,0.6717,2.4965,0.6716,0.5906,0.1166,0.7824,0.0,0.0
+D1,Chronos-Bolt (small) · head only,0.6861,2.5607,0.6889,0.7164,0.1181,0.7641,2.135,2.5749
+D1,Chronos-Bolt (small) · last 2 blocks,0.6798,2.5467,0.6852,0.6806,0.118,0.7986,1.2066,2.0127
+D1,Chronos-Bolt (small) · BitFit,0.661,2.4627,0.6625,0.5452,0.1156,0.7805,-1.6006,-1.3524
+D1,Chronos-Bolt (small) · LoRA,0.6724,2.5192,0.6777,0.6956,0.1176,0.776,0.0973,0.9111
+D1,Chronos-Bolt (small) · DoRA,0.6716,2.515,0.6766,0.6787,0.1174,0.776,-0.0245,0.7409
+D1,Chronos-Bolt (small) · full fine-tune,0.67,2.511,0.6755,0.569,0.1165,0.7827,-0.2519,0.5842
+D1,Chronos-Bolt (small) · full + L2-SP,0.672,2.5165,0.677,0.5784,0.1166,0.7811,0.0378,0.8032
+D1,Chronos-Bolt (small) · LP-FT,0.689,2.5813,0.6944,0.7505,0.1204,0.7803,2.5647,3.3967
+D1,Chronos-Bolt (small) · zero-shot + bias correction,0.6834,2.457,0.661,-0.3442,0.1166,0.7874,1.7307,-1.5794
+D1,"Chronos-Bolt (small) · zero-shot, context chosen on validation",0.6725,2.5045,0.6738,0.6257,0.117,0.7982,0.1163,0.3204
+D3,Chronos-Bolt (small) · zero-shot,2.5617,648.4052,1.9257,97.7929,0.0555,0.8852,0.0,0.0
+D3,Chronos-Bolt (small) · head only,3.7885,895.2816,2.8446,287.1882,0.0721,0.8941,47.8932,38.0744
+D3,Chronos-Bolt (small) · last 2 blocks,2.8302,737.5663,2.1241,99.074,0.0605,0.9233,10.4839,13.7508
+D3,Chronos-Bolt (small) · BitFit,2.6037,685.5972,1.887,-186.2143,0.0564,0.9404,1.6396,5.7359
+D3,Chronos-Bolt (small) · LoRA,3.0647,1126.2806,2.2173,-488.2295,0.0734,0.9013,19.6355,73.7001
+D3,Chronos-Bolt (small) · DoRA,2.6089,840.2869,1.954,-205.7034,0.0597,0.915,1.8431,29.5929
+D3,Chronos-Bolt (small) · full fine-tune,2.791,920.7313,2.02,-387.9718,0.0662,0.9219,8.9544,41.9994
+D3,Chronos-Bolt (small) · full + L2-SP,3.0147,1072.0853,2.1848,-486.2955,0.0736,0.9039,17.6872,65.3419
+D3,Chronos-Bolt (small) · LP-FT,3.2832,985.4652,2.4486,-279.5609,0.0764,0.8515,28.1685,51.9829
+D3,Chronos-Bolt (small) · zero-shot + bias correction,3.9709,1367.7121,2.6841,-1130.0742,0.1028,0.5483,55.0126,110.9348
+D3,"Chronos-Bolt (small) · zero-shot, context chosen on validation",2.6135,636.0811,1.9747,99.6139,0.0565,0.9219,2.0225,-1.9007

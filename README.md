@@ -12,13 +12,17 @@ notebooks that run on Google Colab and on your own computer, pinned environments
 ## How this repository is organised
 
 Each chapter has its own top-level folder, and each folder stands on its own: its notebooks, its shared Python code
-(`src/`), its pinned requirement files, its tests and a README that explains how to run it. No chapter imports code
-from another, so you can work on one chapter without installing anything for the others.
+(`src/`), its pinned requirement files, its tests and a README that explains how to run it, so you can work on one
+chapter without installing anything for the others. The one exception is Chapter 4, which fine-tunes the models of
+Chapter 3 on the same data: it reads Chapter 3's datasets and stored results and imports its code from the
+`Chapter03_Zero_Shot_Forecasting` folder next to it. A clone of this repository has both folders, and none of
+Chapter 3's notebooks needs to run first.
 
 | Chapter | Folder | What you will run |
 |---|---|---|
 | 1. The New Forecasting Landscape — From ARIMA to Foundation Models | [`Chapter01_Forecasting_Landscape`](Chapter01_Forecasting_Landscape/) | Time-series foundations, reproducible teaching figures, and an ETTh1 Forecasting Zoo comparing AutoARIMA, N-HiTS and zero-shot Chronos-T5-Small with MAE, sMAPE and CRPS |
 | 3. Zero-Shot Forecasting in Practice | [`Chapter03_Zero_Shot_Forecasting`](Chapter03_Zero_Shot_Forecasting/) | 23 open-weight foundation models and 16 statistical, machine-learning and deep-learning baselines on six public datasets, evaluated with 14 metrics, MCB tests and Murphy diagrams |
+| 4. Fine-Tuning Foundation Models for Your Domain | [`Chapter04_Fine_Tuning`](Chapter04_Fine_Tuning/) | Eight of Chapter 3's foundation models fine-tuned on its datasets, from bias correction, BitFit and LoRA to full fine-tuning, WiSE-FT and covariate adapters, under a leakage-safe validation protocol and scored against Chapter 3's zero-shot forecasts |
 
 The other chapters are added here as they are completed.
 

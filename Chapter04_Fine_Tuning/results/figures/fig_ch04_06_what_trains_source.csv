@@ -1,0 +1,3 @@
+,patch input layers,mask embedding,"attention q, k, v, out",variate biases,QK-norm,feed-forward (SwiGLU),RMSNorm scales,mixture head
+head,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0
+full,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0

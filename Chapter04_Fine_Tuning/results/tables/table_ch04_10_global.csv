@@ -1,0 +1,13 @@
+dataset,model,MASE,RMSE,RMSSE,ME,WQL,coverage_80,MASE vs Chronos-Bolt (small) · zero-shot %,RMSE vs Chronos-Bolt (small) · zero-shot %
+B1,Chronos-Bolt (small) · zero-shot,11.2409,11.4546,7.3858,1.76,0.093,0.6839,0.0,0.0
+B1,Chronos-Bolt (small) · full fine-tune,11.2409,11.4546,7.3858,1.76,0.093,0.6839,0.0,0.0
+B1,Chronos-Bolt (small) · global fine-tune,11.0809,11.3099,7.2928,1.8036,0.0919,0.6937,-1.4231,-1.2629
+B2,Chronos-Bolt (small) · zero-shot,4.1116,0.1755,3.1508,0.0908,0.0284,0.7214,0.0,0.0
+B2,Chronos-Bolt (small) · full fine-tune,4.1116,0.1755,3.1508,0.0908,0.0284,0.7214,0.0,0.0
+B2,Chronos-Bolt (small) · global fine-tune,4.017,0.1728,3.0941,0.089,0.0276,0.7801,-2.3019,-1.5292
+D1,Chronos-Bolt (small) · zero-shot,0.6717,2.4965,0.6716,0.5906,0.1166,0.7824,0.0,0.0
+D1,Chronos-Bolt (small) · full fine-tune,0.67,2.511,0.6755,0.569,0.1165,0.7827,-0.2519,0.5842
+D1,Chronos-Bolt (small) · global fine-tune,0.6654,2.4683,0.664,0.4879,0.1156,0.7857,-0.9502,-1.1277
+D3,Chronos-Bolt (small) · zero-shot,2.5617,648.4052,1.9257,97.7929,0.0555,0.8852,0.0,0.0
+D3,Chronos-Bolt (small) · full fine-tune,2.791,920.7313,2.02,-387.9718,0.0662,0.9219,8.9544,41.9994
+D3,Chronos-Bolt (small) · global fine-tune,2.4715,616.0787,1.8458,-9.7517,0.0536,0.9026,-3.5195,-4.9855

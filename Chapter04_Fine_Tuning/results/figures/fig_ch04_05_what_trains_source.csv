@@ -1,0 +1,3 @@
+,patch embedding,T5 word table (unused),enc 1,enc 2,enc 3,enc 4,enc 5,enc 6,enc 7,enc 8,final norm,head
+head,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0
+full,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0

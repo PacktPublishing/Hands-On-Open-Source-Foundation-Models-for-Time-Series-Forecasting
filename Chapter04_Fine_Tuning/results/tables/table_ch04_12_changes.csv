@@ -1,0 +1,17 @@
+dataset,model,deployed run,"MASE, zero-shot","MASE, deployed",MASE change %,RMSE change %,"ME, zero-shot","ME, deployed","coverage 80%, zero-shot","coverage 80%, deployed",DM: horizons where deployed is better / worse
+D1,Chronos-Bolt (small),BitFit,0.6717,0.661,-1.6006,-1.3524,0.5906,0.5452,0.7824,0.7805,1 / 0 of 5
+D1,Chronos-2,zero-shot,0.6909,0.6909,0.0,0.0,0.9674,0.9674,0.7678,0.7678,
+D1,TimesFM-2.5,LoRA,0.6814,0.6724,-1.3306,-1.1619,0.8287,0.6618,0.7888,0.777,0 / 0 of 5
+D1,TTM-r2,head only,0.6756,0.6578,-2.6284,-3.8317,0.6613,0.1431,,,2 / 0 of 5
+D1,MOMENT-1 (small),full fine-tune,0.6717,0.6929,3.1493,3.0992,0.5906,0.6962,,,0 / 1 of 5
+D1,Moirai-1.1 (small),head only,0.7162,0.7256,1.3113,2.3166,0.8752,1.0596,0.7952,0.7973,0 / 0 of 5
+D1,Toto-1.0,full fine-tune,0.7125,0.6863,-3.675,-4.0152,0.7767,0.3674,0.7326,0.7301,0 / 0 of 5
+D1,Lag-Llama,zero-shot,0.9638,0.9638,0.0,0.0,0.2293,0.2293,0.8576,0.8576,
+D3,Chronos-Bolt (small),LoRA,2.5617,3.0647,19.6355,73.7001,97.7929,-488.2295,0.8852,0.9013,0 / 0 of 5
+D3,Chronos-2,full fine-tune,3.249,3.2744,0.7805,1.2542,277.8258,234.3191,0.878,0.855,0 / 2 of 5
+D3,TimesFM-2.5,"zero-shot, context chosen on validation",3.3337,2.8301,-15.1043,-9.8001,272.5807,195.5412,0.8809,0.9281,2 / 0 of 5
+D3,TTM-r2,BitFit,3.1135,3.5681,14.6,36.5632,87.2501,-587.5269,,,0 / 0 of 5
+D3,MOMENT-1 (small),full fine-tune,2.5617,5.8109,126.8401,164.9838,97.7929,-574.8995,,,0 / 4 of 5
+D3,Moirai-1.1 (small),head only,2.9951,3.4208,14.2156,10.9726,194.5524,292.7282,0.877,0.8756,0 / 1 of 5
+D3,Toto-1.0,full fine-tune,3.3853,3.3089,-2.2562,4.1436,172.9237,22.9748,0.8457,0.8557,0 / 0 of 5
+D3,Lag-Llama,full fine-tune,3.9781,5.3367,34.1527,65.7978,410.6114,-756.1576,0.8294,0.4563,0 / 2 of 5

@@ -1,0 +1,66 @@
+# Chapter 4: the one configuration file. Every notebook and script reads its settings from here.
+
+# Chapter 3 snapshot the stored results were computed on (first 16 hex digits of each file's SHA-256).
+# bridge.connect() stops if these files differ, so zero-shot and fine-tuned numbers always come from the same data.
+chapter3_fingerprint:
+  input_timeseries/D1.csv: af9d19f40844de4c
+  input_timeseries/D2.csv: 005bd554a488a357
+  input_timeseries/D3.csv: 6cf9393b6e542bc1
+  input_timeseries/D4.csv: caeef5f55c1353c1
+  input_timeseries/B1.csv: 2b010792cfb026f4
+  input_timeseries/B2.csv: b14a3a957c075529
+  data/splits/split_manifest.csv: 1afa8fe8f6710c7f
+
+seed: 0
+
+# Leakage-safe protocol (plan Section 2). The cut of a dataset is the first day of its earliest test window.
+# Validation windows are Chapter 3's validation_rows(): `windows` back-to-back windows of `horizon` steps that end
+# at the cut. Training targets end before the first validation target.
+protocol:
+  validation:
+    daily: {horizon: 30, windows: 5}
+    monthly: {horizon: 12, windows: 3}
+  # most recent training rows a run reads (the book's 5,000-point convention); null = all
+  max_train_rows: {daily: 4500, monthly: null}
+  # longest target a training window carries (capped further by each model's native output length)
+  train_target: {daily: 90, monthly: 24}
+  # context of a training window (validation and test forecasts keep Chapter 3's context: 2,048 daily, all monthly)
+  train_context: {daily: 1024, monthly: 512}
+  # shortest context a training window may have (monthly windows near the start are left-padded and masked)
+  min_past: {daily: 256, monthly: 60}
+
+trainer:
+  batch_size: 32
+  steps: {quick: 30, full: 400}
+  eval_every: {quick: 10, full: 25}
+  patience: 4              # evaluations without a better validation loss before stopping
+  weight_decay: 0.0
+  warmup_frac: 0.1         # linear warm-up, then cosine decay to 10% of the peak learning rate
+  grad_clip: 1.0
+  # fp32 on every device, as in the stored runs; auto = mixed precision on a CUDA GPU (bfloat16 on Ampere or newer,
+  # float16 with a gradient scaler on a T4), faster but not identical, and float16 can overflow in T5-style layers
+  precision: fp32
+  # peak learning rate per strategy family (library recommendations where they exist: Chronos-2 suggests 1e-5
+  # for LoRA and its default 1e-6 for full fine-tuning; IBM's TTM recipe uses about 1e-3 for the head)
+  lr: {full: 1.0e-5, partial: 3.0e-5, bitfit: 1.0e-3, head: 1.0e-3, lora: 1.0e-4}
+
+# The strategy menu (plan Section 3). `kind` selects what trains; the rest are its settings.
+strategies:
+  zero_shot: {kind: none}
+  head: {kind: head}
+  last2: {kind: last_k, k: 2}
+  bitfit: {kind: bitfit}
+  lora: {kind: lora, r: 8, alpha: 16, dropout: 0.0}
+  dora: {kind: lora, r: 8, alpha: 16, dropout: 0.0, use_dora: true}
+  full: {kind: full}
+  full_l2sp: {kind: full, l2sp: 0.01}
+  lpft: {kind: lpft, head_share: 0.3}
+
+# WiSE-FT mixing weights tried on the validation windows (0 = pretrained, 1 = fine-tuned)
+wise_ft_grid: [0.0, 0.25, 0.5, 0.75, 1.0]
+
+# context lengths tried by context adaptation (strategy S1a), chosen on the validation windows
+context_grid: {daily: [256, 512, 1024, 2048], monthly: [60, 120, 240, 499]}
+
+tracking:
+  mlflow: false            # true: also log runs to ./mlruns when mlflow is installed (JSON logs are always written)

@@ -1,0 +1,116 @@
+{
+ "strategy": "full_l2sp",
+ "spec": {
+  "kind": "full",
+  "l2sp": 0.01
+ },
+ "parameters": {
+  "strategy": "full",
+  "total": 47718016,
+  "trainable": 47718016,
+  "share_percent": 100.0
+ },
+ "train": {
+  "val_loss_zero_shot": 9.907841682434082,
+  "best_val_loss": 9.53855037689209,
+  "best_step": 150,
+  "steps_run": 250,
+  "stopped_early": true,
+  "seconds": 42.8,
+  "peak_mem_mb": 2102.4,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 9.907841682434082,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 20.53607650756836,
+    "val_loss": 9.859241485595703,
+    "lr": 6.5000000000000004e-06
+   },
+   {
+    "step": 50,
+    "train_loss": 20.268710556030275,
+    "val_loss": 9.613199234008789,
+    "lr": 9.982876141412857e-06
+   },
+   {
+    "step": 75,
+    "train_loss": 20.095575561523436,
+    "val_loss": 9.549908638000488,
+    "lr": 9.791726278367022e-06
+   },
+   {
+    "step": 100,
+    "train_loss": 19.734713287353514,
+    "val_loss": 9.733705520629883,
+    "lr": 9.397114317029975e-06
+   },
+   {
+    "step": 125,
+    "train_loss": 19.778227920532228,
+    "val_loss": 9.55991268157959,
+    "lr": 8.817748015645559e-06
+   },
+   {
+    "step": 150,
+    "train_loss": 19.48091812133789,
+    "val_loss": 9.53855037689209,
+    "lr": 8.081093963579707e-06
+   },
+   {
+    "step": 175,
+    "train_loss": 19.173497009277344,
+    "val_loss": 9.79840087890625,
+    "lr": 7.222075445642904e-06
+   },
+   {
+    "step": 200,
+    "train_loss": 19.290075302124023,
+    "val_loss": 10.349032402038574,
+    "lr": 6.281416799501188e-06
+   },
+   {
+    "step": 225,
+    "train_loss": 19.04510612487793,
+    "val_loss": 9.965723037719727,
+    "lr": 5.3037127568559885e-06
+   },
+   {
+    "step": 250,
+    "train_loss": 18.81584785461426,
+    "val_loss": 10.085135459899902,
+    "lr": 4.335314297038656e-06
+   }
+  ]
+ },
+ "learning_rate": 1e-05,
+ "model": "chronos-bolt",
+ "name": "Chronos-Bolt",
+ "label": "chronos-bolt__full_l2sp",
+ "trained_on": [
+  "D1"
+ ],
+ "mode": "full",
+ "replay": null,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "max_abs_difference_to_stored_run": 0.3625316619873047,
+ "score_on": [
+  "D3",
+  "B1",
+  "B2"
+ ],
+ "finished_utc": "2026-11-28T05:51:58+00:00"
+}

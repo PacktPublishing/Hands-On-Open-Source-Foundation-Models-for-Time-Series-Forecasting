@@ -1,0 +1,107 @@
+{
+ "strategy": "lora",
+ "spec": {
+  "kind": "lora",
+  "r": 8,
+  "alpha": 16,
+  "dropout": 0.0
+ },
+ "parameters": {
+  "strategy": "lora",
+  "total": 232927680,
+  "trainable": 1638400,
+  "share_percent": 0.7034
+ },
+ "train": {
+  "val_loss_zero_shot": 0.7330405712127686,
+  "best_val_loss": 0.7020620107650757,
+  "best_step": 50,
+  "steps_run": 150,
+  "stopped_early": true,
+  "seconds": 44.2,
+  "peak_mem_mb": 2400.1,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 0.7330405712127686,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 4.586770968437195,
+    "val_loss": 0.7236797213554382,
+    "lr": 9.982876141412856e-05
+   },
+   {
+    "step": 50,
+    "train_loss": 3.9406714367866518,
+    "val_loss": 0.7020620107650757,
+    "lr": 9.397114317029975e-05
+   },
+   {
+    "step": 75,
+    "train_loss": 5.2533023023605345,
+    "val_loss": 0.703126072883606,
+    "lr": 8.081093963579707e-05
+   },
+   {
+    "step": 100,
+    "train_loss": 4.948194267749787,
+    "val_loss": 0.7137176394462585,
+    "lr": 6.281416799501188e-05
+   },
+   {
+    "step": 125,
+    "train_loss": 4.183528776168823,
+    "val_loss": 0.7363296151161194,
+    "lr": 4.3353142970386564e-05
+   },
+   {
+    "step": 150,
+    "train_loss": 2.855138282775879,
+    "val_loss": 0.749415397644043,
+    "lr": 2.6074557564105727e-05
+   }
+  ]
+ },
+ "learning_rate": 0.0001,
+ "validation_wql": {
+  "zero_shot": 0.10910309313962668,
+  "fine_tuned": 0.10716470367853538
+ },
+ "kept": "fine-tuned weights",
+ "model": "timesfm25",
+ "name": "TimesFM-2.5",
+ "checkpoint": "google/timesfm-2.5-200m-transformers",
+ "dataset": "D3",
+ "label": "timesfm25__lora",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "D3",
+  "grain": "monthly",
+  "training rows": "1982-01-01 to 2020-07-01 (463)",
+  "validation": "3 x 12 steps, 2020-08-01 to 2023-07-01",
+  "cut (first test day)": "2023-08-01",
+  "rows before the cut": 499
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 0.5,
+ "n_forecast_rows": 570,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-11-26T19:47:04+00:00"
+}

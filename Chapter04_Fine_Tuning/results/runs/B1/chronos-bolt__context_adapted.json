@@ -1,0 +1,60 @@
+{
+ "strategy": "context_adapted",
+ "model": "chronos-bolt",
+ "name": "Chronos-Bolt",
+ "dataset": "B1",
+ "label": "chronos-bolt__context_adapted",
+ "mode": "full",
+ "grid": [
+  {
+   "context": 256,
+   "validation_score": 0.034630783384948724,
+   "label": "chronos-bolt__context_256"
+  },
+  {
+   "context": 512,
+   "validation_score": 0.0358893194248653,
+   "label": "chronos-bolt__context_512"
+  },
+  {
+   "context": 1024,
+   "validation_score": 0.031251386417854785,
+   "label": "chronos-bolt__context_1024"
+  },
+  {
+   "context": 2048,
+   "validation_score": 0.028231812666505762,
+   "label": "chronos-bolt__context_2048"
+  }
+ ],
+ "chosen_context": 2048,
+ "default_context": "2048 steps",
+ "model_max_context": 2048,
+ "validation_wql": {
+  "zero_shot": 0.028231812666505762,
+  "fine_tuned": 0.028231812666505762
+ },
+ "kept": "context of 2048 steps, chosen on the validation windows (Chapter 3: 2048 steps)",
+ "parameters": {
+  "trainable": 0
+ },
+ "train": {},
+ "protocol": {
+  "dataset": "B1",
+  "grain": "daily",
+  "training rows": "2006-02-08 to 2024-05-02 (4,500)",
+  "validation": "5 x 30 steps, 2024-05-03 to 2024-12-09",
+  "cut (first test day)": "2024-12-10",
+  "rows before the cut": 9063
+ },
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-12-01T03:28:00+00:00"
+}

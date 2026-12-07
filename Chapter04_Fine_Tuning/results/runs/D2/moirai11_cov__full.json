@@ -1,0 +1,115 @@
+{
+ "strategy": "full",
+ "spec": {
+  "kind": "full"
+ },
+ "parameters": {
+  "strategy": "full",
+  "total": 13827528,
+  "trainable": 13827528,
+  "share_percent": 100.0
+ },
+ "train": {
+  "val_loss_zero_shot": 2.98345947265625,
+  "best_val_loss": 2.3612687587738037,
+  "best_step": 50,
+  "steps_run": 150,
+  "stopped_early": true,
+  "seconds": 50.0,
+  "peak_mem_mb": 2414.7,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 2.98345947265625,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 2.6130553913116454,
+    "val_loss": 2.4045073986053467,
+    "lr": 6.500000000000001e-05
+   },
+   {
+    "step": 50,
+    "train_loss": 2.3645482444763184,
+    "val_loss": 2.3612687587738037,
+    "lr": 9.982876141412856e-05
+   },
+   {
+    "step": 75,
+    "train_loss": 2.316735420227051,
+    "val_loss": 2.3846912384033203,
+    "lr": 9.791726278367022e-05
+   },
+   {
+    "step": 100,
+    "train_loss": 2.267201747894287,
+    "val_loss": 2.3866279125213623,
+    "lr": 9.397114317029975e-05
+   },
+   {
+    "step": 125,
+    "train_loss": 2.231326923370361,
+    "val_loss": 2.4047977924346924,
+    "lr": 8.817748015645558e-05
+   },
+   {
+    "step": 150,
+    "train_loss": 2.1859990119934083,
+    "val_loss": 2.401110887527466,
+    "lr": 8.081093963579707e-05
+   }
+  ]
+ },
+ "learning_rate": 0.0001,
+ "validation_wql": {
+  "zero_shot": 0.26536485748144634,
+  "fine_tuned": 0.1611030706176468
+ },
+ "kept": "fine-tuned weights",
+ "model": "moirai11_cov",
+ "name": "Moirai-1.1",
+ "checkpoint": "Salesforce/moirai-1.1-R-small",
+ "dataset": "D2",
+ "label": "moirai11_cov__full",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "D2",
+  "grain": "daily",
+  "training rows": "2012-10-14 to 2025-02-07 (4,500)",
+  "validation": "5 x 30 steps, 2025-02-08 to 2025-07-07",
+  "cut (first test day)": "2025-07-08",
+  "rows before the cut": 9550
+ },
+ "covariates": {
+  "known_future": [
+   "fourier_sin_1",
+   "fourier_cos_1",
+   "fourier_sin_2",
+   "fourier_cos_2",
+   "daylength_h"
+  ],
+  "past_only": [
+   "wav_d1_2",
+   "wav_d3_4",
+   "wav_d5_6",
+   "wav_d7_8",
+   "wav_s8",
+   "nao",
+   "ao"
+  ]
+ },
+ "forecast_seconds": 1.4,
+ "n_forecast_rows": 1005,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.4.1+cu121",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-11-29T02:07:15+00:00"
+}

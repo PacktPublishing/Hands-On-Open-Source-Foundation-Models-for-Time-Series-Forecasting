@@ -1,0 +1,7 @@
+dataset,model,MASE,RMSE,RMSSE,ME,WQL,coverage_80,MASE vs TimesFM-2.5 · zero-shot %,RMSE vs TimesFM-2.5 · zero-shot %
+B1,TimesFM-2.5 · zero-shot,9.7887,10.142,6.5451,2.7979,0.0827,0.766,0.0,0.0
+B1,TimesFM-2.5 · LoRA,9.7887,10.142,6.5451,2.7979,0.0827,0.766,0.0,0.0
+B1,"TimesFM-2.5 · zero-shot, context chosen on validation",10.8861,11.114,7.172,3.2507,0.0908,0.7337,11.2109,9.5844
+B2,TimesFM-2.5 · zero-shot,3.7328,0.1612,2.8874,0.0908,0.0258,0.8217,0.0,0.0
+B2,TimesFM-2.5 · LoRA,3.7001,0.1598,2.8625,0.0884,0.0256,0.8211,-0.8759,-0.8757
+B2,"TimesFM-2.5 · zero-shot, context chosen on validation",3.5918,0.1549,2.7803,0.0533,0.0248,0.7676,-3.7793,-3.9115

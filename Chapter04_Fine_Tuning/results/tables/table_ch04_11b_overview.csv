@@ -1,0 +1,9 @@
+dataset,model,MASE,RMSE,RMSSE,ME,WQL,coverage_80,MASE vs TTM-r2 + covariates · zero-shot %,RMSE vs TTM-r2 + covariates · zero-shot %
+D2,TTM-r2 + covariates · zero-shot,0.6756,2.5195,0.6778,0.6613,,,0.0,0.0
+D2,TTM-r2 + covariates · new mixing layers only,0.6535,2.4354,0.6552,0.4112,,,-3.2684,-3.3369
+D2,TTM-r2 + covariates · head only,0.6605,2.4195,0.6509,0.1361,,,-2.2266,-3.9677
+D2,TTM-r2 + covariates · full fine-tune,0.6604,2.4441,0.6575,0.3887,,,-2.2445,-2.9926
+D4,TTM-r2 + covariates · zero-shot,3.1135,764.249,2.3674,87.2501,,,0.0,0.0
+D4,TTM-r2 + covariates · new mixing layers only,3.3223,797.4766,2.5039,143.2839,,,6.705,4.3478
+D4,TTM-r2 + covariates · head only,4.2831,1223.9277,3.0708,-577.5139,,,37.5641,60.1478
+D4,TTM-r2 + covariates · full fine-tune,3.8516,932.6175,2.7939,-2.9728,,,23.7043,22.0306

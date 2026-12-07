@@ -1,0 +1,21 @@
+strategy,run,years of training data,validation score,fine-tuned weights kept,MASE,RMSE,ME,WQL,coverage_80
+Chronos-Bolt (small) · full fine-tune,Chronos-Bolt (small) · zero-shot,0.0,0.0282,False,11.2409,11.4546,1.76,0.093,0.6839
+Chronos-Bolt (small) · full fine-tune,Chronos-Bolt (small) · full fine-tune (last 1 year),1.0,0.0282,False,11.2409,11.4546,1.76,0.093,0.6839
+Chronos-Bolt (small) · full fine-tune,Chronos-Bolt (small) · full fine-tune (last 2 years),2.0,0.0282,False,11.2409,11.4546,1.76,0.093,0.6839
+Chronos-Bolt (small) · full fine-tune,Chronos-Bolt (small) · full fine-tune (last 5 years),5.0,0.0282,False,11.2409,11.4546,1.76,0.093,0.6839
+Chronos-Bolt (small) · full fine-tune,Chronos-Bolt (small) · full fine-tune,17.8571,0.0282,False,11.2409,11.4546,1.76,0.093,0.6839
+Chronos-Bolt (small) · LoRA,Chronos-Bolt (small) · zero-shot,0.0,0.0282,False,11.2409,11.4546,1.76,0.093,0.6839
+Chronos-Bolt (small) · LoRA,Chronos-Bolt (small) · LoRA (last 1 year),1.0,0.0282,False,11.2409,11.4546,1.76,0.093,0.6839
+Chronos-Bolt (small) · LoRA,Chronos-Bolt (small) · LoRA (last 2 years),2.0,0.0278,True,11.315,11.5034,2.1488,0.0982,0.5429
+Chronos-Bolt (small) · LoRA,Chronos-Bolt (small) · LoRA (last 5 years),5.0,0.0282,True,11.138,11.3693,1.6142,0.0922,0.6887
+Chronos-Bolt (small) · LoRA,Chronos-Bolt (small) · LoRA,17.8571,0.0281,True,11.1608,11.3833,1.91,0.0924,0.7022
+TTM-r2 · head only,TTM-r2 · zero-shot,0.0,0.0347,False,9.9632,10.2663,3.7859,,
+TTM-r2 · head only,TTM-r2 · head only (last 1 year),1.0,0.0347,False,9.9632,10.2663,3.7858,,
+TTM-r2 · head only,TTM-r2 · head only (last 2 years),2.0,0.0347,False,9.9632,10.2663,3.7858,,
+TTM-r2 · head only,TTM-r2 · head only (last 5 years),5.0,0.0347,False,9.9632,10.2663,3.7858,,
+TTM-r2 · head only,TTM-r2 · head only,17.8571,0.0347,True,10.3404,10.5621,4.7884,,
+TTM-r2 · full fine-tune,TTM-r2 · zero-shot,0.0,0.0347,False,9.9632,10.2663,3.7859,,
+TTM-r2 · full fine-tune,TTM-r2 · full fine-tune (last 1 year),1.0,0.0347,False,9.9632,10.2663,3.7858,,
+TTM-r2 · full fine-tune,TTM-r2 · full fine-tune (last 2 years),2.0,0.0347,False,9.9632,10.2663,3.7858,,
+TTM-r2 · full fine-tune,TTM-r2 · full fine-tune (last 5 years),5.0,0.0347,False,9.9632,10.2663,3.7858,,
+TTM-r2 · full fine-tune,TTM-r2 · full fine-tune,17.8571,0.0347,True,10.2754,10.53,4.3427,,

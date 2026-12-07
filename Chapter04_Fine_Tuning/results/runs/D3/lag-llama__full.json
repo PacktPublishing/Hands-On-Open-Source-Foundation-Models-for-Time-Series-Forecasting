@@ -1,0 +1,92 @@
+{
+ "strategy": "full",
+ "spec": {
+  "kind": "full"
+ },
+ "parameters": {
+  "total": 2449299,
+  "trainable": 2449299,
+  "share_percent": 100.0
+ },
+ "train": {
+  "val_loss_zero_shot": 7.027177333831787,
+  "best_val_loss": 6.871377468109131,
+  "best_step": 100,
+  "steps_run": 300,
+  "seconds": 13.7,
+  "peak_mem_mb": null,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 7.027177333831787
+   },
+   {
+    "step": 50,
+    "train_loss": 7.033570795059204,
+    "val_loss": 6.925000190734863
+   },
+   {
+    "step": 100,
+    "train_loss": 6.343706245422363,
+    "val_loss": 6.871377468109131
+   },
+   {
+    "step": 150,
+    "train_loss": 6.271128187179565,
+    "val_loss": 6.944662094116211
+   },
+   {
+    "step": 200,
+    "train_loss": 6.20703429222107,
+    "val_loss": 7.013659954071045
+   },
+   {
+    "step": 250,
+    "train_loss": 6.142616596221924,
+    "val_loss": 7.022274494171143
+   },
+   {
+    "step": 300,
+    "train_loss": 6.101545877456665,
+    "val_loss": 7.777933597564697
+   }
+  ],
+  "route": "LagLlamaEstimator.train_model (GluonTS, Lightning)"
+ },
+ "validation_wql": {
+  "zero_shot": 0.14387901156105412,
+  "fine_tuned": 0.09320360187749303
+ },
+ "kept": "fine-tuned weights",
+ "model": "lag-llama",
+ "name": "Lag-Llama",
+ "checkpoint": "time-series-foundation-models/Lag-Llama",
+ "dataset": "D3",
+ "label": "lag-llama__full",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "D3",
+  "grain": "monthly",
+  "training rows": "1982-01-01 to 2020-07-01 (463)",
+  "validation": "3 x 12 steps, 2020-08-01 to 2023-07-01",
+  "cut (first test day)": "2023-08-01",
+  "rows before the cut": 499
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 9.1,
+ "n_forecast_rows": 570,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "numpy": "1.26.4",
+  "pandas": "2.1.4"
+ },
+ "finished_utc": "2026-11-26T21:29:25+00:00"
+}

@@ -1,0 +1,5 @@
+datasets,run,MASE without covariates,MASE with covariates,change %
+D1 -> D2,Chronos-2 · zero-shot,0.6909,0.6909,-0.0075
+D1 -> D2,Chronos-2 · LoRA,0.6909,0.6913,0.0606
+D3 -> D4,Chronos-2 · zero-shot,3.249,3.2387,-0.3178
+D3 -> D4,Chronos-2 · LoRA,3.2459,3.2168,-0.8982

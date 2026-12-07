@@ -1,0 +1,17 @@
+# environments and caches
+.venv*/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.DS_Store
+
+# quick-check outputs (FULL_RUN = False writes them on every run)
+results/*_smoke/
+
+# scripts/compare_results.py writes these on every run
+results/tables/retrain_comparison_*.csv
+
+# fine-tuned weights (large; the notebooks recreate them)
+checkpoints/
+mlruns/

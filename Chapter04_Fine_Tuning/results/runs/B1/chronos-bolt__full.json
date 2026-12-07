@@ -1,0 +1,92 @@
+{
+ "strategy": "full",
+ "spec": {
+  "kind": "full"
+ },
+ "parameters": {
+  "strategy": "full",
+  "total": 47718016,
+  "trainable": 47718016,
+  "share_percent": 100.0
+ },
+ "train": {
+  "val_loss_zero_shot": 3.4553894996643066,
+  "best_val_loss": 3.4553894996643066,
+  "best_step": 0,
+  "steps_run": 100,
+  "stopped_early": true,
+  "seconds": 14.3,
+  "peak_mem_mb": 1607.8,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 3.4553894996643066,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 24.61515739440918,
+    "val_loss": 3.575165271759033,
+    "lr": 6.5000000000000004e-06
+   },
+   {
+    "step": 50,
+    "train_loss": 22.731771697998045,
+    "val_loss": 3.5255887508392334,
+    "lr": 9.982876141412857e-06
+   },
+   {
+    "step": 75,
+    "train_loss": 19.373664245605468,
+    "val_loss": 3.6306278705596924,
+    "lr": 9.791726278367022e-06
+   },
+   {
+    "step": 100,
+    "train_loss": 17.54615894317627,
+    "val_loss": 3.7026360034942627,
+    "lr": 9.397114317029975e-06
+   }
+  ]
+ },
+ "learning_rate": 1e-05,
+ "validation_wql": {
+  "zero_shot": 0.028231812666505762,
+  "fine_tuned": 0.028231812666505762
+ },
+ "kept": "zero-shot weights: no training step lowered the validation loss",
+ "model": "chronos-bolt",
+ "name": "Chronos-Bolt",
+ "checkpoint": "amazon/chronos-bolt-small",
+ "dataset": "B1",
+ "label": "chronos-bolt__full",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "B1",
+  "grain": "daily",
+  "training rows": "2006-02-08 to 2024-05-02 (4,500)",
+  "validation": "5 x 30 steps, 2024-05-03 to 2024-12-09",
+  "cut (first test day)": "2024-12-10",
+  "rows before the cut": 9063
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 0.2,
+ "n_forecast_rows": 1005,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-12-01T03:26:20+00:00"
+}

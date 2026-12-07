@@ -1,0 +1,14 @@
+method,trainable weights,MASE,RMSE,WQL,coverage 80%,MASE vs zero-shot %,MASE vs random walk %,rank among Chapter 3's 35,deployed with the fallback,MASE deployed
+head only,2526336.0,10.9605,11.1887,0.0922,0.6157,-2.4944,10.2853,28,zero-shot,11.2409
+last 2 blocks,10918016.0,10.8599,11.1185,0.09,0.7285,-3.3894,9.273,28,trained,10.8599
+BitFit,22656.0,10.2246,10.5733,0.0863,0.6349,-9.0407,2.881,18,zero-shot,11.2409
+LoRA,610816.0,11.1571,11.3813,0.0924,0.7024,-0.7457,12.2632,28,trained,11.1571
+DoRA,648256.0,11.1361,11.3637,0.0922,0.7035,-0.932,12.0525,28,trained,11.1361
+full fine-tune,47718016.0,10.5343,10.8497,0.0876,0.7382,-6.2858,5.997,24,zero-shot,11.2409
+full + L2-SP,47718016.0,10.5341,10.8496,0.0876,0.7382,-6.2878,5.9948,24,zero-shot,11.2409
+LP-FT,47718016.0,11.0046,11.2367,0.0923,0.5799,-2.1019,10.7292,28,zero-shot,11.2409
+Chronos-Bolt zero-shot,,11.2409,11.4546,0.093,0.6839,0.0,13.1066,28,,
+Chapter 3: random walk (Naive (RW)),,9.9383,10.3505,,,-11.5879,0.0,5,,
+Chapter 3: best of Chapter 3 (PatchTST-FM-r2),,9.5804,9.971,,,-14.7714,-3.6008,1,,
+Chapter 3: best foundation model not flagged (TTM-r2),,9.9632,10.2663,,,-11.3663,0.2506,8,,
+Chapter 3: best learned baseline (CatBoost),,9.9541,10.3202,,,-11.4475,0.1588,7,,

@@ -1,0 +1,7 @@
+dataset,model,MASE,RMSE,RMSSE,ME,WQL,coverage_80,MASE vs Chronos-Bolt (small) · zero-shot %,RMSE vs Chronos-Bolt (small) · zero-shot %
+B1,Chronos-Bolt (small) · zero-shot,11.2409,11.4546,7.3858,1.76,0.093,0.6839,0.0,0.0
+B1,Chronos-Bolt (small) · full fine-tune,11.2409,11.4546,7.3858,1.76,0.093,0.6839,0.0,0.0
+B1,Chronos-Bolt (small) · zero-shot + bias correction,11.2321,11.4366,7.3744,2.1066,0.0931,0.6966,-0.0781,-0.1573
+B2,Chronos-Bolt (small) · zero-shot,4.1116,0.1755,3.1508,0.0908,0.0284,0.7214,0.0,0.0
+B2,Chronos-Bolt (small) · full fine-tune,4.1116,0.1755,3.1508,0.0908,0.0284,0.7214,0.0,0.0
+B2,Chronos-Bolt (small) · zero-shot + bias correction,4.6596,0.1883,3.4126,0.1063,0.0316,0.6493,13.3281,7.2789

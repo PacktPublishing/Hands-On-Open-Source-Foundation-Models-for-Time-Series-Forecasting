@@ -1,0 +1,17 @@
+dataset,run,trainable,seconds,MASE change %
+B1,Chronos-Bolt (small) · zero-shot + bias correction,1,0.0,-0.078
+B1,Chronos-Bolt (small) · BitFit,22656,9.7,0.0
+B1,"Chronos-Bolt (small) · zero-shot, context chosen on validation",1,0.0,0.0
+B1,Chronos-Bolt (small) · full fine-tune,47718016,14.3,0.0
+B1,Chronos-Bolt (small) · head only,2526336,7.2,0.0
+B1,Chronos-Bolt (small) · LoRA,610816,16.3,-0.713
+B1,Chronos-Bolt (small) · LP-FT,47718016,19.0,0.0
+B1,Chronos-Bolt (small) · zero-shot,1,0.0,0.0
+B2,Chronos-Bolt (small) · zero-shot + bias correction,1,0.0,13.328
+B2,Chronos-Bolt (small) · BitFit,22656,10.6,0.0
+B2,"Chronos-Bolt (small) · zero-shot, context chosen on validation",1,0.0,-12.434
+B2,Chronos-Bolt (small) · full fine-tune,47718016,15.2,0.0
+B2,Chronos-Bolt (small) · head only,2526336,5.3,0.0
+B2,Chronos-Bolt (small) · LoRA,610816,13.5,0.0
+B2,Chronos-Bolt (small) · LP-FT,47718016,20.6,0.0
+B2,Chronos-Bolt (small) · zero-shot,1,0.0,0.0

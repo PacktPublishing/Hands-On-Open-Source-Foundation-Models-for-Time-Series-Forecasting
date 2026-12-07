@@ -1,0 +1,5 @@
+dataset,model,MASE,RMSE,RMSSE,ME,WQL,coverage_80,MASE vs Moirai-1.1 (small) · zero-shot %,RMSE vs Moirai-1.1 (small) · zero-shot %
+B1,Moirai-1.1 (small) · zero-shot,9.9453,10.2367,6.6101,2.671,0.0835,0.6817,0.0,0.0
+B1,Moirai-1.1 (small) · full fine-tune,10.0132,10.2995,6.6461,2.1772,0.0863,0.5756,0.6827,0.6132
+B2,Moirai-1.1 (small) · zero-shot,4.029,0.1702,3.0586,0.0786,0.0279,0.8018,0.0,0.0
+B2,Moirai-1.1 (small) · full fine-tune,5.8808,0.2303,4.1688,0.1677,0.039,0.5442,45.9629,35.3129

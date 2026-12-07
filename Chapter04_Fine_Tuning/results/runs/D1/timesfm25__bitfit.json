@@ -1,0 +1,110 @@
+{
+ "strategy": "bitfit",
+ "spec": {
+  "kind": "bitfit"
+ },
+ "parameters": {
+  "strategy": "bitfit",
+  "total": 231289280,
+  "trainable": 109440,
+  "share_percent": 0.0473
+ },
+ "train": {
+  "val_loss_zero_shot": 0.4519968628883362,
+  "best_val_loss": 0.4386399984359741,
+  "best_step": 75,
+  "steps_run": 175,
+  "stopped_early": true,
+  "seconds": 75.5,
+  "peak_mem_mb": 3599.4,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 0.4519968628883362,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 0.41890850305557253,
+    "val_loss": 0.44584333896636963,
+    "lr": 0.0009982876141412856
+   },
+   {
+    "step": 50,
+    "train_loss": 0.40781483888626097,
+    "val_loss": 0.4407241940498352,
+    "lr": 0.0009397114317029974
+   },
+   {
+    "step": 75,
+    "train_loss": 0.36861783027648926,
+    "val_loss": 0.4386399984359741,
+    "lr": 0.0008081093963579707
+   },
+   {
+    "step": 100,
+    "train_loss": 0.3490361499786377,
+    "val_loss": 0.4590795040130615,
+    "lr": 0.0006281416799501187
+   },
+   {
+    "step": 125,
+    "train_loss": 0.3392640459537506,
+    "val_loss": 0.460326611995697,
+    "lr": 0.0004335314297038656
+   },
+   {
+    "step": 150,
+    "train_loss": 0.32758655309677126,
+    "val_loss": 0.45510560274124146,
+    "lr": 0.0002607455756410573
+   },
+   {
+    "step": 175,
+    "train_loss": 0.3195339953899384,
+    "val_loss": 0.45519372820854187,
+    "lr": 0.00014216149583350755
+   }
+  ]
+ },
+ "learning_rate": 0.001,
+ "validation_wql": {
+  "zero_shot": 0.1666912770070041,
+  "fine_tuned": 0.16576440287625066
+ },
+ "kept": "fine-tuned weights",
+ "model": "timesfm25",
+ "name": "TimesFM-2.5",
+ "checkpoint": "google/timesfm-2.5-200m-transformers",
+ "dataset": "D1",
+ "label": "timesfm25__bitfit",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "D1",
+  "grain": "daily",
+  "training rows": "2012-10-14 to 2025-02-07 (4,500)",
+  "validation": "5 x 30 steps, 2025-02-08 to 2025-07-07",
+  "cut (first test day)": "2025-07-08",
+  "rows before the cut": 9550
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 0.9,
+ "n_forecast_rows": 1005,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-11-26T19:46:17+00:00"
+}

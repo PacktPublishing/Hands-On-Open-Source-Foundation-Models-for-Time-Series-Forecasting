@@ -1,0 +1,93 @@
+{
+ "strategy": "full",
+ "spec": {
+  "kind": "full"
+ },
+ "parameters": {
+  "strategy": "full",
+  "total": 13827528,
+  "trainable": 13827528,
+  "share_percent": 100.0
+ },
+ "train": {
+  "val_loss_zero_shot": 40.46135711669922,
+  "best_val_loss": 40.46135711669922,
+  "best_step": 0,
+  "steps_run": 100,
+  "stopped_early": true,
+  "seconds": 21.5,
+  "peak_mem_mb": 1486.4,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 40.46135711669922,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 38.48152786254883,
+    "val_loss": 41.429996490478516,
+    "lr": 6.500000000000001e-05
+   },
+   {
+    "step": 50,
+    "train_loss": 35.61893310546875,
+    "val_loss": 41.96320724487305,
+    "lr": 9.982876141412856e-05
+   },
+   {
+    "step": 75,
+    "train_loss": 34.123590240478514,
+    "val_loss": 44.831024169921875,
+    "lr": 9.791726278367022e-05
+   },
+   {
+    "step": 100,
+    "train_loss": 33.04933502197266,
+    "val_loss": 48.24156188964844,
+    "lr": 9.397114317029975e-05
+   }
+  ]
+ },
+ "learning_rate": 0.0001,
+ "validation_wql": {
+  "zero_shot": 0.10629401051535536,
+  "fine_tuned": 0.10629401051535536
+ },
+ "kept": "zero-shot weights: no training step lowered the validation loss",
+ "model": "moirai11_cov",
+ "name": "Moirai-1.1",
+ "checkpoint": "Salesforce/moirai-1.1-R-small",
+ "dataset": "D4",
+ "label": "moirai11_cov__full",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "D4",
+  "grain": "monthly",
+  "training rows": "1982-01-01 to 2020-07-01 (463)",
+  "validation": "3 x 12 steps, 2020-08-01 to 2023-07-01",
+  "cut (first test day)": "2023-08-01",
+  "rows before the cut": 499
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": [
+   "global_activity",
+   "usd",
+   "real_rate_10y"
+  ]
+ },
+ "forecast_seconds": 0.2,
+ "n_forecast_rows": 570,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.4.1+cu121",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-11-29T02:08:53+00:00"
+}

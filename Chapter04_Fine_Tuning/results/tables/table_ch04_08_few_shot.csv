@@ -1,0 +1,6 @@
+,years of training data,MASE,RMSE,WQL,coverage_80
+Lag-Llama · zero-shot,0.0,0.9638,3.456,0.1753,0.8576
+Lag-Llama · full fine-tune (last 1 year),1.0,0.9638,3.456,0.1753,0.8576
+Lag-Llama · full fine-tune (last 2 years),2.0,0.9638,3.456,0.1753,0.8576
+Lag-Llama · full fine-tune (last 5 years),5.0,0.9638,3.456,0.1753,0.8576
+Lag-Llama · full fine-tune,12.3,0.9638,3.456,0.1753,0.8576

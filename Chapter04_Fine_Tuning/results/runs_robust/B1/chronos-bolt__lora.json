@@ -1,0 +1,118 @@
+{
+ "strategy": "lora",
+ "spec": {
+  "kind": "lora",
+  "r": 8,
+  "alpha": 16,
+  "dropout": 0.0
+ },
+ "parameters": {
+  "strategy": "lora",
+  "total": 48328832,
+  "trainable": 610816,
+  "share_percent": 1.2639
+ },
+ "train": {
+  "val_loss_zero_shot": 3.4553894996643066,
+  "best_val_loss": 3.43646240234375,
+  "best_step": 25,
+  "steps_run": 125,
+  "stopped_early": true,
+  "seconds": 14.9,
+  "peak_mem_mb": 993.6,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 3.4553894996643066,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 25.109086532592773,
+    "val_loss": 3.43646240234375,
+    "lr": 6.500000000000001e-05
+   },
+   {
+    "step": 50,
+    "train_loss": 24.79626045227051,
+    "val_loss": 3.5698838233947754,
+    "lr": 9.982876141412856e-05
+   },
+   {
+    "step": 75,
+    "train_loss": 23.237888412475584,
+    "val_loss": 3.7290992736816406,
+    "lr": 9.791726278367022e-05
+   },
+   {
+    "step": 100,
+    "train_loss": 21.68535732269287,
+    "val_loss": 3.530092716217041,
+    "lr": 9.397114317029975e-05
+   },
+   {
+    "step": 125,
+    "train_loss": 20.99204734802246,
+    "val_loss": 3.55706787109375,
+    "lr": 8.817748015645558e-05
+   }
+  ]
+ },
+ "learning_rate": 0.0001,
+ "model": "chronos-bolt",
+ "name": "Chronos-Bolt",
+ "label": "chronos-bolt__lora",
+ "trained_on": [
+  "B1"
+ ],
+ "mode": "full",
+ "replay": null,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "max_abs_difference_to_stored_run": 1.4210854715202004e-14,
+ "wise_ft": {
+  "grid": [
+   {
+    "alpha": 0.0,
+    "validation_score": 0.028231812666505762,
+    "label": "chronos-bolt__wise_a000"
+   },
+   {
+    "alpha": 0.25,
+    "validation_score": 0.02817800835842848,
+    "label": "chronos-bolt__wise_a025"
+   },
+   {
+    "alpha": 0.5,
+    "validation_score": 0.028133286037236128,
+    "label": "chronos-bolt__wise_a050"
+   },
+   {
+    "alpha": 0.75,
+    "validation_score": 0.028098923408252763,
+    "label": "chronos-bolt__wise_a075"
+   },
+   {
+    "alpha": 1.0,
+    "validation_score": 0.028084059448787817,
+    "label": "chronos-bolt__wise_a100"
+   }
+  ],
+  "chosen_alpha": 1.0
+ },
+ "score_on": [
+  "D1",
+  "D3",
+  "B2"
+ ],
+ "finished_utc": "2026-12-03T01:14:01+00:00"
+}

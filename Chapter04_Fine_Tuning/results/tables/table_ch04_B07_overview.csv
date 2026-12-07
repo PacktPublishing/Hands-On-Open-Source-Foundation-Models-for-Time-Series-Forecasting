@@ -1,0 +1,5 @@
+dataset,model,MASE,RMSE,RMSSE,ME,WQL,coverage_80,MASE vs Toto-1.0 · zero-shot %,RMSE vs Toto-1.0 · zero-shot %
+B1,Toto-1.0 · zero-shot,10.0186,10.3437,6.6779,2.2645,0.0852,0.7172,0.0,0.0
+B1,Toto-1.0 · full fine-tune,10.0186,10.3437,6.6779,2.2645,0.0852,0.7172,0.0,0.0
+B2,Toto-1.0 · zero-shot,4.7188,0.2091,3.7513,0.1296,0.0327,0.6557,0.0,0.0
+B2,Toto-1.0 · full fine-tune,4.7188,0.2091,3.7513,0.1296,0.0327,0.6557,0.0,0.0

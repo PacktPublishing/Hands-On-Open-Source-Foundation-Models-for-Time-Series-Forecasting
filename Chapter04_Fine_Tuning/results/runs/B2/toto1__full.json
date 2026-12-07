@@ -1,0 +1,89 @@
+{
+ "strategy": "full",
+ "spec": {
+  "kind": "full"
+ },
+ "parameters": {
+  "strategy": "full",
+  "total": 151306080,
+  "trainable": 151306080,
+  "share_percent": 100.0
+ },
+ "train": {
+  "val_loss_zero_shot": -0.2678465247154236,
+  "best_val_loss": -0.2678465247154236,
+  "best_step": 0,
+  "steps_run": 100,
+  "stopped_early": true,
+  "seconds": 26.2,
+  "peak_mem_mb": 4076.8,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": -0.2678465247154236,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 0.8551993441581726,
+    "val_loss": -0.16129566729068756,
+    "lr": 9.982876141412856e-05
+   },
+   {
+    "step": 50,
+    "train_loss": 0.6942724370956421,
+    "val_loss": -0.1782311350107193,
+    "lr": 9.397114317029975e-05
+   },
+   {
+    "step": 75,
+    "train_loss": 0.6461662685871125,
+    "val_loss": -0.13045795261859894,
+    "lr": 8.081093963579707e-05
+   },
+   {
+    "step": 100,
+    "train_loss": 0.529071216583252,
+    "val_loss": -0.1407746821641922,
+    "lr": 6.281416799501188e-05
+   }
+  ]
+ },
+ "learning_rate": 0.0001,
+ "validation_wql": {
+  "zero_shot": 0.030460307944668065,
+  "fine_tuned": 0.030460307944668065
+ },
+ "kept": "zero-shot weights: no training step lowered the validation loss",
+ "model": "toto1",
+ "name": "Toto-1.0",
+ "checkpoint": "Datadog/Toto-Open-Base-1.0",
+ "dataset": "B2",
+ "label": "toto1__full",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "B2",
+  "grain": "daily",
+  "training rows": "2006-05-15 to 2024-05-06 (4,500)",
+  "validation": "5 x 30 steps, 2024-05-07 to 2024-12-11",
+  "cut (first test day)": "2024-12-12",
+  "rows before the cut": 9550
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 13.9,
+ "n_forecast_rows": 5025,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3"
+ },
+ "finished_utc": "2026-12-02T04:44:15+00:00"
+}

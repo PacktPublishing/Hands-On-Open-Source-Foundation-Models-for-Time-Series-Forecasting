@@ -8,7 +8,11 @@ how to publish to [PacktPublishing/Hands-On-Open-Source-Foundation-Models-for-Ti
 1. Put the chapter in its own top-level folder named `ChapterNN_<Topic>` (two-digit number, underscores, no
    spaces), for example `Chapter05_Fine_Tuning`. Everything the chapter needs lives inside that folder: notebooks,
    `src/`, requirement files, data, stored results, tests and a README. Do not import code from another chapter;
-   copy it if two chapters need it.
+   copy it if two chapters need it. Chapter 4 is the one exception: it fine-tunes Chapter 3's models on Chapter 3's
+   data, so it reads `Chapter03_Zero_Shot_Forecasting` (found next to it, or through the `CH03_ROOT` environment
+   variable) and imports its `src/`. After any change to Chapter 3's datasets, splits, stored results or `src/`,
+   run Chapter 4's tests and Notebook 00 again. `Chapter04_Fine_Tuning/configs/finetune.yaml` holds a fingerprint
+   of each Chapter 3 dataset file and of the split manifest, and every Chapter 4 notebook stops if one changed.
 2. Give every notebook an *Open in Colab* badge in its first cell and a setup cell that clones this repository on
    Colab and moves into the chapter's folder. Chapter 3's notebooks show the pattern: the badge opens
    `.../blob/main/<folder>/<notebook>.ipynb` and the setup cell has `CHAPTER = "<folder>"`. Chapter 3's
@@ -26,9 +30,10 @@ how to publish to [PacktPublishing/Hands-On-Open-Source-Foundation-Models-for-Ti
    outputs, downloads). The `.gitignore` at the root already ignores environments, caches, `.DS_Store`, `.env` files
    and every chapter's `data/raw/` and `data/rebuild/`.
 4. Add a row for the chapter to the table in the root [README.md](README.md).
-5. Keep every file under 50 MB (GitHub warns at 50 MB and refuses 100 MB). Chapter 3 is about 130 MB in 661 files;
-   its largest file is a 7 MB notebook. If a later chapter is much heavier, move bulky stored results to a GitHub
-   release and download them in the notebook.
+5. Keep every file under 50 MB (GitHub warns at 50 MB and refuses 100 MB). Chapter 3 is about 137 MB in 664 files;
+   its largest file is a 7 MB notebook. Chapter 4 is about 210 MB in 976 files; its largest file is a 6 MB table
+   (`results/tables/scores_per_forecast.csv`). If a later chapter is much heavier, move bulky stored results to a
+   GitHub release and download them in the notebook.
 6. Never commit tokens or passwords. Notebooks that need a key read it from an environment variable.
 
 ## Checking a chapter as a reader would
@@ -49,6 +54,7 @@ uv venv .venv-dataprep -p 3.12 && uv pip install -p .venv-dataprep -r requiremen
 uv venv .venv-core -p 3.12 && uv pip install -p .venv-core -r requirements/env-core.txt
 .venv-core/bin/python ../tools/run_notebooks.py 05a_*.ipynb 05b_*.ipynb bonus/B05a_*.ipynb bonus/B05b_*.ipynb
 # ... and so on for every environment in the chapter README
+# Chapter 4: cd /tmp/fresh/Chapter04_Fine_Tuning and use the environments of its README; it finds Chapter 3 next to it
 
 git status --short     # what the runs changed; quick-check outputs are ignored, so this is usually short
 ```

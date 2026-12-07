@@ -1,0 +1,68 @@
+{
+ "strategy": "zero_shot",
+ "spec": {
+  "kind": "none"
+ },
+ "parameters": {
+  "total": 804319,
+  "trainable": 0,
+  "share_percent": 0.0
+ },
+ "train": {
+  "steps_run": 0,
+  "best_step": 0,
+  "seconds": 0.0,
+  "curve": []
+ },
+ "validation_wql": {
+  "zero_shot": 0.21124169092396858,
+  "fine_tuned": 0.21124169092396858
+ },
+ "kept": "zero-shot weights",
+ "model": "ttm_exog",
+ "name": "TTM-r2 with exogenous mixing",
+ "checkpoint": "ibm-granite/granite-timeseries-ttm-r2",
+ "dataset": "D2",
+ "label": "ttm_exog__zero_shot",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "D2",
+  "grain": "daily",
+  "training rows": "2012-10-14 to 2025-02-07 (4,500)",
+  "validation": "5 x 30 steps, 2025-02-08 to 2025-07-07",
+  "cut (first test day)": "2025-07-08",
+  "rows before the cut": 9550
+ },
+ "covariates": {
+  "known_future": [
+   "fourier_sin_1",
+   "fourier_cos_1",
+   "fourier_sin_2",
+   "fourier_cos_2",
+   "daylength_h"
+  ],
+  "past_only": [
+   "wav_d1_2",
+   "wav_d3_4",
+   "wav_d5_6",
+   "wav_d7_8",
+   "wav_s8",
+   "nao",
+   "ao"
+  ]
+ },
+ "forecast_seconds": 0.1,
+ "n_forecast_rows": 1005,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-11-28T19:43:20+00:00"
+}

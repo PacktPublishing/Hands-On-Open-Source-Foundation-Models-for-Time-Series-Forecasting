@@ -1,0 +1,49 @@
+{
+ "model": "ttm",
+ "dataset": "D2",
+ "label_base": "ttm__zero_shot",
+ "known_future": [
+  "fourier_sin_1",
+  "fourier_cos_1",
+  "fourier_sin_2",
+  "fourier_cos_2",
+  "daylength_h"
+ ],
+ "past_only": [
+  "wav_d1_2",
+  "wav_d3_4",
+  "wav_d5_6",
+  "wav_d7_8",
+  "wav_s8",
+  "nao",
+  "ao"
+ ],
+ "n_origins": 900,
+ "origin_spacing": 5,
+ "horizon": 90,
+ "validation": {
+  "temp": {
+   "mae_frozen": 2.154872201283773,
+   "mae_ridge_by_penalty": {
+    "0.01": 2.0382526199824476,
+    "0.1": 2.041290112156948,
+    "1.0": 2.0753079870168594,
+    "10.0": 2.1215777446472948
+   },
+   "penalty": 0.01,
+   "mae_intercept": 2.1424534412734815,
+   "mae_lgbm": 2.120373333283275
+  }
+ },
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cpu",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "seconds": 7.1,
+ "finished_utc": "2026-11-28T17:46:57+00:00"
+}

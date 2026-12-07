@@ -1,0 +1,102 @@
+{
+ "strategy": "dora",
+ "spec": {
+  "kind": "lora",
+  "r": 8,
+  "alpha": 16,
+  "dropout": 0.0,
+  "use_dora": true
+ },
+ "parameters": {
+  "strategy": "lora",
+  "total": 48366272,
+  "trainable": 648256,
+  "share_percent": 1.3403
+ },
+ "train": {
+  "val_loss_zero_shot": 3.4553909301757812,
+  "best_val_loss": 3.4300923347473145,
+  "best_step": 25,
+  "steps_run": 125,
+  "stopped_early": true,
+  "seconds": 16.3,
+  "peak_mem_mb": 1128.3,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 3.4553909301757812,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 25.295065536499024,
+    "val_loss": 3.4300923347473145,
+    "lr": 6.500000000000001e-05
+   },
+   {
+    "step": 50,
+    "train_loss": 24.583086471557618,
+    "val_loss": 3.528831958770752,
+    "lr": 9.982876141412856e-05
+   },
+   {
+    "step": 75,
+    "train_loss": 22.86414764404297,
+    "val_loss": 3.7566146850585938,
+    "lr": 9.791726278367022e-05
+   },
+   {
+    "step": 100,
+    "train_loss": 21.503081970214843,
+    "val_loss": 3.524036407470703,
+    "lr": 9.397114317029975e-05
+   },
+   {
+    "step": 125,
+    "train_loss": 20.893610305786133,
+    "val_loss": 3.573274612426758,
+    "lr": 8.817748015645558e-05
+   }
+  ]
+ },
+ "learning_rate": 0.0001,
+ "validation_wql": {
+  "zero_shot": 0.028231822969961722,
+  "fine_tuned": 0.028031438685146143
+ },
+ "kept": "the method's own weights: best trained step, no zero-shot fallback (illustration)",
+ "model": "chronos-bolt",
+ "name": "Chronos-Bolt",
+ "checkpoint": "amazon/chronos-bolt-small",
+ "dataset": "B1",
+ "label": "chronos-bolt__dora_own",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "B1",
+  "grain": "daily",
+  "training rows": "2006-02-08 to 2024-05-02 (4,500)",
+  "validation": "5 x 30 steps, 2024-05-03 to 2024-12-09",
+  "cut (first test day)": "2024-12-10",
+  "rows before the cut": 9063
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 0.1,
+ "n_forecast_rows": 1005,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-11-29T02:39:29+00:00"
+}

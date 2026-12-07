@@ -1,0 +1,129 @@
+{
+ "strategy": "full_l2sp",
+ "spec": {
+  "kind": "full",
+  "l2sp": 0.01
+ },
+ "parameters": {
+  "strategy": "full",
+  "total": 47718016,
+  "trainable": 47718016,
+  "share_percent": 100.0
+ },
+ "train": {
+  "val_loss_zero_shot": 9.90783977508545,
+  "best_val_loss": 9.623817443847656,
+  "best_step": 150,
+  "steps_run": 250,
+  "stopped_early": true,
+  "seconds": 27.8,
+  "peak_mem_mb": 1919.0,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 9.90783977508545,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 20.573172149658202,
+    "val_loss": 9.932954788208008,
+    "lr": 6.5000000000000004e-06
+   },
+   {
+    "step": 50,
+    "train_loss": 20.28703193664551,
+    "val_loss": 9.673791885375977,
+    "lr": 9.982876141412857e-06
+   },
+   {
+    "step": 75,
+    "train_loss": 20.081384963989258,
+    "val_loss": 9.643383979797363,
+    "lr": 9.791726278367022e-06
+   },
+   {
+    "step": 100,
+    "train_loss": 19.77203956604004,
+    "val_loss": 9.854490280151367,
+    "lr": 9.397114317029975e-06
+   },
+   {
+    "step": 125,
+    "train_loss": 19.807970886230468,
+    "val_loss": 9.727490425109863,
+    "lr": 8.817748015645559e-06
+   },
+   {
+    "step": 150,
+    "train_loss": 19.516291732788087,
+    "val_loss": 9.623817443847656,
+    "lr": 8.081093963579707e-06
+   },
+   {
+    "step": 175,
+    "train_loss": 19.156614837646483,
+    "val_loss": 9.85364818572998,
+    "lr": 7.222075445642904e-06
+   },
+   {
+    "step": 200,
+    "train_loss": 19.227220001220704,
+    "val_loss": 10.284628868103027,
+    "lr": 6.281416799501188e-06
+   },
+   {
+    "step": 225,
+    "train_loss": 19.06985107421875,
+    "val_loss": 10.140375137329102,
+    "lr": 5.3037127568559885e-06
+   },
+   {
+    "step": 250,
+    "train_loss": 18.827346420288087,
+    "val_loss": 10.06379222869873,
+    "lr": 4.335314297038656e-06
+   }
+  ]
+ },
+ "learning_rate": 1e-05,
+ "validation_wql": {
+  "zero_shot": 0.16792935214359858,
+  "fine_tuned": 0.1645161522541269
+ },
+ "kept": "fine-tuned weights",
+ "model": "chronos-bolt",
+ "name": "Chronos-Bolt",
+ "checkpoint": "amazon/chronos-bolt-small",
+ "dataset": "D1",
+ "label": "chronos-bolt__full_l2sp",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "D1",
+  "grain": "daily",
+  "training rows": "2012-10-14 to 2025-02-07 (4,500)",
+  "validation": "5 x 30 steps, 2025-02-08 to 2025-07-07",
+  "cut (first test day)": "2025-07-08",
+  "rows before the cut": 9550
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 0.2,
+ "n_forecast_rows": 1005,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-11-24T02:59:57+00:00"
+}

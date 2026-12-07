@@ -1,0 +1,101 @@
+{
+ "strategy": "lora",
+ "spec": {
+  "kind": "lora",
+  "r": 8,
+  "alpha": 16,
+  "dropout": 0.0
+ },
+ "parameters": {
+  "strategy": "lora",
+  "total": 232927680,
+  "trainable": 1638400,
+  "share_percent": 0.7034
+ },
+ "train": {
+  "val_loss_zero_shot": 0.06097795069217682,
+  "best_val_loss": 0.060872919857501984,
+  "best_step": 25,
+  "steps_run": 125,
+  "stopped_early": true,
+  "seconds": 58.2,
+  "peak_mem_mb": 3115.7,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 0.06097795069217682,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 1.5248771619796753,
+    "val_loss": 0.060872919857501984,
+    "lr": 9.982876141412856e-05
+   },
+   {
+    "step": 50,
+    "train_loss": 1.6492319232225419,
+    "val_loss": 0.06108223646879196,
+    "lr": 9.397114317029975e-05
+   },
+   {
+    "step": 75,
+    "train_loss": 2.0077264392375946,
+    "val_loss": 0.06254059076309204,
+    "lr": 8.081093963579707e-05
+   },
+   {
+    "step": 100,
+    "train_loss": 1.1971847462654113,
+    "val_loss": 0.06382790952920914,
+    "lr": 6.281416799501188e-05
+   },
+   {
+    "step": 125,
+    "train_loss": 0.9613439726829529,
+    "val_loss": 0.06305602937936783,
+    "lr": 4.3353142970386564e-05
+   }
+  ]
+ },
+ "learning_rate": 0.0001,
+ "validation_wql": {
+  "zero_shot": 0.026307762491785645,
+  "fine_tuned": 0.026268869879877886
+ },
+ "kept": "fine-tuned weights",
+ "model": "timesfm25",
+ "name": "TimesFM-2.5",
+ "checkpoint": "google/timesfm-2.5-200m-transformers",
+ "dataset": "B2",
+ "label": "timesfm25__lora",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "B2",
+  "grain": "daily",
+  "training rows": "2006-05-15 to 2024-05-06 (4,500)",
+  "validation": "5 x 30 steps, 2024-05-07 to 2024-12-11",
+  "cut (first test day)": "2024-12-12",
+  "rows before the cut": 9550
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 3.6,
+ "n_forecast_rows": 5025,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-12-01T03:59:42+00:00"
+}

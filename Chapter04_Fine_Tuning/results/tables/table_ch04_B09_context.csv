@@ -1,0 +1,5 @@
+dataset,model,Chapter 3 context,chosen context,"validation score, Chapter 3 context","validation score, chosen","test MASE, Chapter 3 context","test MASE, chosen",test MASE change %
+B1,Chronos-Bolt (small),"2,048",2048,0.0282,0.0282,11.2409,11.2409,0.0
+B1,TimesFM-2.5,"2,048",256,0.029,0.0284,9.7887,10.8861,11.2109
+B2,Chronos-Bolt (small),"2,048",512,0.0284,0.0269,4.1116,3.6004,-12.4339
+B2,TimesFM-2.5,"2,048",512,0.0263,0.0243,3.7328,3.5918,-3.7793

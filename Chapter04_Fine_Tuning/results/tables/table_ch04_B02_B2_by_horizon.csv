@@ -1,0 +1,7 @@
+horizon,MASE · Chronos-Bolt (small) · zero-shot,MASE · Chronos-Bolt (small) · head only,MASE · Chronos-Bolt (small) · BitFit,MASE · Chronos-Bolt (small) · LoRA,MASE · Chronos-Bolt (small) · full fine-tune,MASE · Chronos-Bolt (small) · LP-FT,MASE · Chronos-Bolt (small) · zero-shot + bias correction,"MASE · Chronos-Bolt (small) · zero-shot, context chosen on validation",MASE · Naive (RW),RMSE · Chronos-Bolt (small) · zero-shot,RMSE · Chronos-Bolt (small) · head only,RMSE · Chronos-Bolt (small) · BitFit,RMSE · Chronos-Bolt (small) · LoRA,RMSE · Chronos-Bolt (small) · full fine-tune,RMSE · Chronos-Bolt (small) · LP-FT,RMSE · Chronos-Bolt (small) · zero-shot + bias correction,"RMSE · Chronos-Bolt (small) · zero-shot, context chosen on validation",RMSE · Naive (RW)
+7,2.173,2.173,2.173,2.173,2.173,2.173,2.8787,1.8661,1.9822,0.0901,0.0901,0.0901,0.0901,0.0901,0.0901,0.1073,0.079,0.0832
+14,2.8758,2.8758,2.8758,2.8758,2.8758,2.8758,3.4857,2.5285,2.5568,0.1171,0.1171,0.1171,0.1171,0.1171,0.1171,0.1323,0.1044,0.1063
+30,4.547,4.547,4.547,4.547,4.547,4.547,5.2751,3.6936,3.7501,0.1995,0.1995,0.1995,0.1995,0.1995,0.1995,0.2165,0.162,0.1687
+60,5.5328,5.5328,5.5328,5.5328,5.5328,5.5328,5.7802,5.0029,4.1612,0.2416,0.2416,0.2416,0.2416,0.2416,0.2416,0.2455,0.2177,0.1859
+90,5.4294,5.4294,5.4294,5.4294,5.4294,5.4294,5.8783,4.9108,4.2726,0.2291,0.2291,0.2291,0.2291,0.2291,0.2291,0.2396,0.2115,0.1854
+mean,4.1116,4.1116,4.1116,4.1116,4.1116,4.1116,4.6596,3.6004,3.3446,0.1755,0.1755,0.1755,0.1755,0.1755,0.1755,0.1883,0.1549,0.1459

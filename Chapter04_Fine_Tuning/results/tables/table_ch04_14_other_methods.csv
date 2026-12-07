@@ -1,0 +1,55 @@
+family,run,kept,MASE,MASE vs its zero-shot %,MASE vs random walk %,coverage 80%,rank among Chapter 3's 35
+without training,Chronos-Bolt (small) · zero-shot + bias correction,-0.347 dollars added,11.2321,-0.0781,13.0183,0.6966,28
+without training,"Chronos-Bolt (small) · zero-shot, context chosen on validation",context of 2048 steps,11.2409,0.0,13.1066,0.6839,28
+without training,"TimesFM-2.5 · zero-shot, context chosen on validation",context of 256 steps,10.8861,11.2109,9.5364,0.7337,27
+data budget,Chronos-Bolt (small) · LoRA (last 5 years),trained weights,11.138,-0.915,12.0717,0.6887,28
+data budget,Chronos-Bolt (small) · full fine-tune (last 1 year),zero-shot weights,11.2409,0.0,13.1066,0.6839,28
+data budget,Chronos-Bolt (small) · full fine-tune (last 2 years),zero-shot weights,11.2409,0.0,13.1066,0.6839,28
+data budget,Chronos-Bolt (small) · full fine-tune (last 5 years),zero-shot weights,11.2409,0.0,13.1066,0.6839,28
+data budget,Chronos-Bolt (small) · LoRA (last 1 year),zero-shot weights,11.2409,0.0,13.1066,0.6839,28
+data budget,Chronos-Bolt (small) · LoRA (last 2 years),trained weights,11.315,0.6599,13.853,0.5429,29
+data budget,TTM-r2 · full fine-tune (last 1 year),zero-shot weights,9.9632,-0.0,0.2506,,8
+data budget,TTM-r2 · full fine-tune (last 2 years),zero-shot weights,9.9632,-0.0,0.2506,,8
+data budget,TTM-r2 · full fine-tune (last 5 years),zero-shot weights,9.9632,-0.0,0.2506,,8
+data budget,TTM-r2 · head only (last 1 year),zero-shot weights,9.9632,-0.0,0.2506,,8
+data budget,TTM-r2 · head only (last 2 years),zero-shot weights,9.9632,-0.0,0.2506,,8
+data budget,TTM-r2 · head only (last 5 years),zero-shot weights,9.9632,-0.0,0.2506,,8
+WiSE-FT,Chronos-Bolt (small) · WiSE-FT (alpha 1.00),one point of the alpha grid,11.1608,-0.7127,12.3005,0.7022,28
+WiSE-FT,Chronos-Bolt (small) · WiSE-FT,alpha 1.00 chosen on validation,11.1608,-0.7127,12.3005,0.7022,28
+WiSE-FT,Chronos-Bolt (small) · WiSE-FT (alpha 0.75),one point of the alpha grid,11.1806,-0.5359,12.5005,0.6938,28
+WiSE-FT,Chronos-Bolt (small) · WiSE-FT (alpha 0.50),one point of the alpha grid,11.2006,-0.3579,12.7018,0.6938,28
+WiSE-FT,Chronos-Bolt (small) · WiSE-FT (alpha 0.25),one point of the alpha grid,11.2207,-0.1796,12.9035,0.6865,28
+WiSE-FT,Chronos-Bolt (small) · WiSE-FT (alpha 0.00),one point of the alpha grid,11.2409,0.0,13.1066,0.6839,28
+training elsewhere,Chronos-Bolt (small) · LoRA (trained on D3),trained on D3: trained weights,10.0506,-10.5883,1.1305,0.6784,13
+training elsewhere,Chronos-Bolt (small) · full fine-tune (trained on D3),trained on D3: trained weights,10.5351,-6.2789,6.0048,0.7024,24
+training elsewhere,Chronos-Bolt (small) · WiSE-FT (trained on D3),trained on D3: alpha 1.00 chosen on validation,10.5351,-6.2789,6.0048,0.7024,24
+training elsewhere,Chronos-Bolt (small) · full + replay (trained on D3),trained on D3: trained weights,10.5989,-5.7112,6.6469,0.6946,26
+training elsewhere,Chronos-Bolt (small) · full + replay (trained on D1),trained on D1: trained weights,10.9569,-2.5266,10.2488,0.7056,28
+training elsewhere,Chronos-Bolt (small) · global fine-tune,trained weights,11.0809,-1.4231,11.497,0.6937,28
+training elsewhere,Chronos-Bolt (small) · LoRA (trained on D1),trained on D1: trained weights,11.1946,-0.4119,12.6407,0.7102,28
+training elsewhere,Chronos-Bolt (small) · BitFit (trained on B2),trained on B2: zero-shot weights,11.2409,0.0,13.1066,0.6839,28
+training elsewhere,Chronos-Bolt (small) · full fine-tune (trained on B2),trained on B2: zero-shot weights,11.2409,0.0,13.1066,0.6839,28
+training elsewhere,Chronos-Bolt (small) · WiSE-FT (trained on B2),trained on B2: alpha 0.00 chosen on validation,11.2409,0.0,13.1066,0.6839,28
+training elsewhere,Chronos-Bolt (small) · full fine-tune (trained on D1),trained on D1: trained weights,11.4504,1.8637,15.2146,0.6523,30
+training elsewhere,Chronos-Bolt (small) · WiSE-FT (trained on D1),trained on D1: alpha 1.00 chosen on validation,11.4504,1.8637,15.2146,0.6523,30
+training elsewhere,Chronos-Bolt (small) · full + L2-SP (trained on D1),trained on D1: trained weights,11.4604,1.953,15.3156,0.6523,30
+"Chronos-Bolt, the menu (stored, with fallback)",Chronos-Bolt (small) · LoRA,trained weights,11.1608,-0.7127,12.3005,0.7022,28
+"Chronos-Bolt, the menu (stored, with fallback)",Chronos-Bolt (small) · BitFit,zero-shot weights,11.2409,0.0,13.1066,0.6839,28
+"Chronos-Bolt, the menu (stored, with fallback)",Chronos-Bolt (small) · full fine-tune,zero-shot weights,11.2409,0.0,13.1066,0.6839,28
+"Chronos-Bolt, the menu (stored, with fallback)",Chronos-Bolt (small) · head only,zero-shot weights,11.2409,0.0,13.1066,0.6839,28
+"Chronos-Bolt, the menu (stored, with fallback)",Chronos-Bolt (small) · LP-FT,zero-shot weights,11.2409,0.0,13.1066,0.6839,28
+other foundation models,Chronos-2 · full fine-tune,zero-shot weights,10.112,0.0,1.7478,0.723,17
+other foundation models,Chronos-2 · LoRA,zero-shot weights,10.112,0.0,1.7478,0.723,17
+other foundation models,Lag-Llama · full fine-tune,trained weights,16.2461,51.3548,63.47,0.3042,35
+other foundation models,Moirai-1.1 (small) · full fine-tune,trained weights,10.0132,0.6827,0.7535,0.5756,11
+other foundation models,MOMENT-1 (small) · head only,trained weights,11.828,5.223,19.0142,,33
+other foundation models,TimesFM-2.5 · LoRA,zero-shot weights,9.7887,0.0,-1.5057,0.766,3
+other foundation models,Toto-1.0 · full fine-tune,zero-shot weights,10.0186,0.0,0.8083,0.7172,12
+other foundation models,TTM-r2 · BitFit,trained weights,9.8943,-0.6914,-0.4425,,4
+other foundation models,TTM-r2 · LP-FT,trained weights,10.1983,2.3596,2.6162,,17
+other foundation models,TTM-r2 · full fine-tune,trained weights,10.2754,3.1332,3.3916,,18
+other foundation models,TTM-r2 · head only,trained weights,10.3404,3.786,4.0461,,20
+ensembles,"Ensemble · zero-shot runs, median",a combination of stored forecasts,10.0411,-10.673,1.0348,0.718,13
+ensembles,"Ensemble · deployed runs, validation-weighted mean",a combination of stored forecasts,10.1187,-9.9832,1.8149,0.6907,17
+ensembles,"Ensemble · deployed runs, median",a combination of stored forecasts,10.1944,-9.3092,2.5773,0.6892,18
+ensembles,"Ensemble · Chronos-Bolt zero-shot and fine-tuned, mean",a combination of stored forecasts,11.2004,-0.3605,12.6989,0.6938,28

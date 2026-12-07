@@ -1,0 +1,54 @@
+{
+ "strategy": "zero_shot",
+ "spec": {
+  "kind": "none"
+ },
+ "parameters": {
+  "total": 119477664,
+  "trainable": 0,
+  "share_percent": 0.0
+ },
+ "train": {
+  "steps_run": 0,
+  "best_step": 0,
+  "seconds": 0.0,
+  "curve": []
+ },
+ "validation_wql": {
+  "zero_shot": 0.02717087851895549,
+  "fine_tuned": 0.02717087851895549
+ },
+ "kept": "zero-shot weights",
+ "model": "chronos2",
+ "name": "Chronos-2",
+ "checkpoint": "amazon/chronos-2",
+ "dataset": "B2",
+ "label": "chronos2__zero_shot",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "B2",
+  "grain": "daily",
+  "training rows": "2006-05-15 to 2024-05-06 (4,500)",
+  "validation": "5 x 30 steps, 2024-05-07 to 2024-12-11",
+  "cut (first test day)": "2024-12-12",
+  "rows before the cut": 9550
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 1.8,
+ "n_forecast_rows": 5025,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-12-01T03:28:53+00:00"
+}

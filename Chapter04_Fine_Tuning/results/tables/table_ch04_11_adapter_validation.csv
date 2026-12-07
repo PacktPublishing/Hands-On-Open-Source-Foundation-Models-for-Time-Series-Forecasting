@@ -1,0 +1,13 @@
+dataset,model,series,MAE frozen,MAE intercept,MAE ridge,MAE LightGBM,ridge penalty,best on validation
+D2,Chronos-Bolt (small),temp,2.181,2.148,2.119,2.241,0.1,ridge
+D4,Chronos-Bolt (small),copper,1055.837,944.332,859.389,812.588,0.01,LightGBM
+D4,Chronos-Bolt (small),aluminium,273.884,278.405,251.206,196.629,0.01,LightGBM
+D4,Chronos-Bolt (small),nickel,4655.045,4183.21,3250.182,3245.095,0.01,LightGBM
+D4,Chronos-Bolt (small),zinc,375.579,352.675,329.193,286.391,0.01,LightGBM
+D4,Chronos-Bolt (small),lead,116.598,108.873,112.787,269.482,10.0,intercept
+D2,TTM-r2,temp,2.155,2.142,2.038,2.12,0.01,ridge
+D4,TTM-r2,copper,1199.786,1041.713,926.175,919.883,0.01,LightGBM
+D4,TTM-r2,aluminium,338.877,315.082,275.194,191.248,0.01,LightGBM
+D4,TTM-r2,nickel,3485.149,3051.954,3062.979,2440.127,10.0,LightGBM
+D4,TTM-r2,zinc,494.602,463.794,448.912,247.081,0.01,LightGBM
+D4,TTM-r2,lead,145.276,121.077,116.685,359.584,1.0,ridge

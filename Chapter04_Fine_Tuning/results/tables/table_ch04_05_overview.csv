@@ -1,0 +1,7 @@
+dataset,model,MASE,RMSE,RMSSE,ME,WQL,coverage_80,MASE vs Chronos-Bolt (small) %,RMSE vs Chronos-Bolt (small) %
+D1,MOMENT-1 (small) · head only,0.9033,3.337,0.8978,1.6428,,,34.4706,33.6698
+D1,MOMENT-1 (small) · full fine-tune,0.6929,2.5738,0.6924,0.6962,,,3.1493,3.0992
+D1,Chronos-Bolt (small),0.6717,2.4965,0.6716,0.5906,,,0.0,0.0
+D3,MOMENT-1 (small) · head only,14.0363,4507.3622,8.9448,-4139.5898,,,447.9385,595.1458
+D3,MOMENT-1 (small) · full fine-tune,5.8109,1718.1689,3.9657,-574.8995,,,126.8401,164.9838
+D3,Chronos-Bolt (small),2.5617,648.4053,1.9257,97.793,,,0.0,0.0

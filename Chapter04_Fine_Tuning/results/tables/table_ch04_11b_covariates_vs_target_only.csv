@@ -1,0 +1,23 @@
+dataset,model,MASE,RMSE,RMSSE,ME,WQL,coverage_80,MASE vs TTM-r2 + covariates · zero-shot %,RMSE vs TTM-r2 + covariates · zero-shot %
+D2,TTM-r2 + covariates · zero-shot,0.6756,2.5195,0.6778,0.6613,,,0.0,0.0
+D2,"TTM-r2 · head only (target only, Notebook 04)",0.6578,2.4229,0.6518,0.1431,,,-2.6284,-3.8317
+D2,"TTM-r2 · full fine-tune (target only, Notebook 04)",0.6647,2.4622,0.6624,0.4287,,,-1.6087,-2.2729
+D2,TTM-r2 + covariates · new mixing layers only,0.6535,2.4354,0.6552,0.4112,,,-3.2684,-3.3369
+D2,TTM-r2 + covariates · head only,0.6605,2.4195,0.6509,0.1361,,,-2.2266,-3.9677
+D2,TTM-r2 + covariates · full fine-tune,0.6604,2.4441,0.6575,0.3887,,,-2.2445,-2.9926
+D2,TTM-r2 · zero-shot + ridge covariate adapter (Notebook 11),0.6827,2.5645,0.6899,0.7842,,,1.0568,1.7854
+D2,TTM-r2 · zero-shot + LightGBM covariate adapter (Notebook 11),0.7109,2.6382,0.7097,0.7579,,,5.2299,4.7137
+D2,Chronos-2 · LoRA (Notebook 02),0.6913,2.5902,0.6968,0.9172,0.1183,0.7635,2.3301,2.8075
+D2,"Chronos-2 (Chapter 3, zero-shot with covariates)",0.6903,2.5856,0.6956,0.9027,,,2.1777,2.6245
+D2,Naive (RW),0.894,3.2057,0.8623,0.6615,,,32.3358,27.238
+D4,TTM-r2 + covariates · zero-shot,3.1135,764.249,2.3674,87.2501,,,0.0,0.0
+D4,"TTM-r2 · head only (target only, Notebook 04)",3.6842,963.3925,2.7131,-253.6033,,,18.3294,26.0574
+D4,"TTM-r2 · full fine-tune (target only, Notebook 04)",3.8199,924.2812,2.782,17.9344,,,22.6861,20.9398
+D4,TTM-r2 + covariates · new mixing layers only,3.3223,797.4766,2.5039,143.2839,,,6.705,4.3478
+D4,TTM-r2 + covariates · head only,4.2831,1223.9277,3.0708,-577.5139,,,37.5641,60.1478
+D4,TTM-r2 + covariates · full fine-tune,3.8516,932.6175,2.7939,-2.9728,,,23.7043,22.0306
+D4,TTM-r2 · zero-shot + ridge covariate adapter (Notebook 11),2.831,767.2138,2.0936,-138.7515,,,-9.073,0.3879
+D4,TTM-r2 · zero-shot + LightGBM covariate adapter (Notebook 11),3.1252,850.6138,2.3321,-170.4981,,,0.3743,11.3006
+D4,Chronos-2 · LoRA (Notebook 02),3.2168,727.6122,2.457,268.4514,0.0664,0.8756,3.316,-4.7938
+D4,"Chronos-2 (Chapter 3, zero-shot with covariates)",3.2352,729.4806,2.4782,287.0865,,,3.9093,-4.5493
+D4,Naive (RW),2.7581,650.3768,2.1215,192.1056,,,-11.4143,-14.8999

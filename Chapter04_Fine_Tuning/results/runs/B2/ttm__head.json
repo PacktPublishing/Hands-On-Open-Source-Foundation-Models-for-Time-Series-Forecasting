@@ -1,0 +1,188 @@
+{
+ "strategy": "head",
+ "spec": {
+  "kind": "head"
+ },
+ "parameters": {
+  "total": 1605036,
+  "trainable": 536514,
+  "share_percent": 33.4269
+ },
+ "train": {
+  "val_loss_zero_shot": 0.16012850403785706,
+  "best_val_loss": 0.15554265677928925,
+  "best_step": 25,
+  "steps_run": 125,
+  "stopped_early": true,
+  "seconds": 3.3,
+  "peak_mem_mb": 35.4,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 0.16012850403785706,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 1.0269364988803864,
+    "val_loss": 0.15554265677928925,
+    "lr": 0.0006500000000000001
+   },
+   {
+    "step": 50,
+    "train_loss": 0.9392131519317627,
+    "val_loss": 0.23085656762123108,
+    "lr": 0.0009982876141412856
+   },
+   {
+    "step": 75,
+    "train_loss": 0.8614830696582794,
+    "val_loss": 0.45556002855300903,
+    "lr": 0.000979172627836702
+   },
+   {
+    "step": 100,
+    "train_loss": 0.7297881352901459,
+    "val_loss": 0.27368900179862976,
+    "lr": 0.0009397114317029974
+   },
+   {
+    "step": 125,
+    "train_loss": 0.6665818989276886,
+    "val_loss": 0.3109879493713379,
+    "lr": 0.0008817748015645558
+   }
+  ],
+  "branches": {
+   "48": {
+    "val_loss_zero_shot": 0.16012850403785706,
+    "best_val_loss": 0.15554265677928925,
+    "best_step": 25,
+    "steps_run": 125,
+    "stopped_early": true,
+    "seconds": 1.9,
+    "peak_mem_mb": 35.4,
+    "amp": "fp32",
+    "curve": [
+     {
+      "step": 0,
+      "train_loss": null,
+      "val_loss": 0.16012850403785706,
+      "lr": 0.0
+     },
+     {
+      "step": 25,
+      "train_loss": 1.0269364988803864,
+      "val_loss": 0.15554265677928925,
+      "lr": 0.0006500000000000001
+     },
+     {
+      "step": 50,
+      "train_loss": 0.9392131519317627,
+      "val_loss": 0.23085656762123108,
+      "lr": 0.0009982876141412856
+     },
+     {
+      "step": 75,
+      "train_loss": 0.8614830696582794,
+      "val_loss": 0.45556002855300903,
+      "lr": 0.000979172627836702
+     },
+     {
+      "step": 100,
+      "train_loss": 0.7297881352901459,
+      "val_loss": 0.27368900179862976,
+      "lr": 0.0009397114317029974
+     },
+     {
+      "step": 125,
+      "train_loss": 0.6665818989276886,
+      "val_loss": 0.3109879493713379,
+      "lr": 0.0008817748015645558
+     }
+    ]
+   },
+   "96": {
+    "val_loss_zero_shot": 0.17440222203731537,
+    "best_val_loss": 0.17440222203731537,
+    "best_step": 0,
+    "steps_run": 100,
+    "stopped_early": true,
+    "seconds": 1.4,
+    "peak_mem_mb": 38.5,
+    "amp": "fp32",
+    "curve": [
+     {
+      "step": 0,
+      "train_loss": null,
+      "val_loss": 0.17440222203731537,
+      "lr": 0.0
+     },
+     {
+      "step": 25,
+      "train_loss": 2.103734908103943,
+      "val_loss": 0.22499316930770874,
+      "lr": 0.0006500000000000001
+     },
+     {
+      "step": 50,
+      "train_loss": 1.9285331511497497,
+      "val_loss": 0.21424582600593567,
+      "lr": 0.0009982876141412856
+     },
+     {
+      "step": 75,
+      "train_loss": 2.042902946472168,
+      "val_loss": 0.39487382769584656,
+      "lr": 0.000979172627836702
+     },
+     {
+      "step": 100,
+      "train_loss": 1.5701735782623292,
+      "val_loss": 0.3404513895511627,
+      "lr": 0.0009397114317029974
+     }
+    ]
+   }
+  }
+ },
+ "validation_wql": {
+  "zero_shot": 0.03216300846097712,
+  "fine_tuned": 0.030517602332642602
+ },
+ "kept": "fine-tuned weights",
+ "model": "ttm",
+ "name": "TTM-r2",
+ "checkpoint": "ibm-granite/granite-timeseries-ttm-r2",
+ "dataset": "B2",
+ "label": "ttm__head",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "B2",
+  "grain": "daily",
+  "training rows": "2006-05-15 to 2024-05-06 (4,500)",
+  "validation": "5 x 30 steps, 2024-05-07 to 2024-12-11",
+  "cut (first test day)": "2024-12-12",
+  "rows before the cut": 9550
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 0.0,
+ "n_forecast_rows": 5025,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-12-02T00:52:02+00:00"
+}

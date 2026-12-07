@@ -1,0 +1,3 @@
+dataset,models,deployed a run that trained,better than the reference on test,"MASE change %, mean","MASE change %, median","MASE change %, best","MASE change %, worst","RMSE change %, mean",best Chapter 3 model,best deployed run,its rank among all models
+B1,8,4,1,8.469837499999999,0.34135,-0.7127,51.3548,7.810437500000001,PatchTST-FM-r2 (9.580),TTM-r2 · zero-shot (9.963),8 of 43
+B2,8,3,3,11.182962499999999,0.0,-12.4339,61.2737,8.7208875,CatBoost (3.177),"TimesFM-2.5 · zero-shot, context chosen on validation (3.592)",15 of 44

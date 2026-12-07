@@ -1,0 +1,54 @@
+{
+ "model": "chronos-bolt",
+ "name": "Chronos-Bolt",
+ "trained_on": [
+  "B2"
+ ],
+ "mode": "full",
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "label": "chronos-bolt__wise_ft",
+ "strategy": "wise_ft",
+ "wise_ft": {
+  "grid": [
+   {
+    "alpha": 0.0,
+    "validation_score": 0.02837977509626552,
+    "label": "chronos-bolt__wise_a000"
+   },
+   {
+    "alpha": 0.25,
+    "validation_score": 0.02837977509626552,
+    "label": "chronos-bolt__wise_a025"
+   },
+   {
+    "alpha": 0.5,
+    "validation_score": 0.02837977509626552,
+    "label": "chronos-bolt__wise_a050"
+   },
+   {
+    "alpha": 0.75,
+    "validation_score": 0.02837977509626552,
+    "label": "chronos-bolt__wise_a075"
+   },
+   {
+    "alpha": 1.0,
+    "validation_score": 0.02837977509626552,
+    "label": "chronos-bolt__wise_a100"
+   }
+  ],
+  "chosen_alpha": 0.0
+ },
+ "parameters": {
+  "trainable": 0
+ },
+ "train": {},
+ "dataset": "B2"
+}

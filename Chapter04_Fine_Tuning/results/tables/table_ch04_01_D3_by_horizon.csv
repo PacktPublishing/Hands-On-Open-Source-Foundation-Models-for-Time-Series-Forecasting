@@ -1,0 +1,7 @@
+horizon,MASE · Chronos-Bolt (small) · zero-shot,MASE · Chronos-Bolt (small) · full fine-tune,MASE · Chronos-Bolt (small) · zero-shot + bias correction,MASE · Naive (RW),RMSE · Chronos-Bolt (small) · zero-shot,RMSE · Chronos-Bolt (small) · full fine-tune,RMSE · Chronos-Bolt (small) · zero-shot + bias correction,RMSE · Naive (RW)
+3,1.887,1.942,3.856,1.827,460.107,448.32,1321.128,443.217
+6,1.89,2.072,3.517,2.055,420.281,450.755,1274.186,437.92
+9,2.376,2.713,4.149,2.559,695.799,1072.713,1431.361,646.441
+12,2.989,3.155,4.045,3.124,784.21,1042.681,1483.547,830.487
+24,3.667,4.074,4.287,4.226,881.629,1589.188,1328.338,893.819
+mean,2.562,2.791,3.971,2.758,648.405,920.731,1367.712,650.377

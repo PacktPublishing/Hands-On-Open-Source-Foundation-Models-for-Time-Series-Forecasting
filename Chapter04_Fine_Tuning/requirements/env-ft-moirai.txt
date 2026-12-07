@@ -1,0 +1,16 @@
+# env-ft-moirai (Python 3.12): Chapter 4, Notebook 06 (and B06). Chapter 3's env-moirai: uni2ts 2.0.0 ships the
+# fine-tuning module uni2ts.model.moirai.finetune (Lightning) and pins torch<2.5 and numpy 1.26.
+uni2ts==2.0.0
+torch==2.4.1
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.11.4
+gluonts==0.14.3
+pyarrow==16.1.0
+pyyaml==6.0.3
+psutil==7.2.2
+matplotlib==3.11.2
+ipykernel==7.4.0
+nbclient==0.11.0
+nbformat==5.11.1
+pytest==9.2.0

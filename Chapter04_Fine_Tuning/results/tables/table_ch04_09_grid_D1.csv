@@ -1,0 +1,11 @@
+strategy,setting,validation score,chosen step,steps run,MASE,RMSE,chosen on validation
+full fine-tune,3e-6,0.1642,175,275,0.6711,2.5101,False
+full fine-tune,1e-5 (default),0.1633,150,250,0.67,2.511,True
+full fine-tune,3e-5,0.1636,50,150,0.6821,2.559,False
+LoRA,3e-6,0.1672,400,400,0.6709,2.4923,False
+LoRA,3e-5,0.1641,250,350,0.6704,2.5001,False
+LoRA,1e-4 (default),0.1628,150,250,0.6724,2.5192,True
+LoRA,1e-3,0.1634,25,125,0.6856,2.5827,False
+LoRA rank,2,0.1633,250,350,0.6726,2.5192,False
+LoRA rank,8 (default),0.1628,150,250,0.6724,2.5192,False
+LoRA rank,32,0.1618,75,175,0.6787,2.5592,True

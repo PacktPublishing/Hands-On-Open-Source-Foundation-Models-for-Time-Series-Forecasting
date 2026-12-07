@@ -1,0 +1,16 @@
+dataset,family,candidates,chosen on validation,best on test,regret %
+D1,data budget · Chronos-Bolt (small) · full fine-tune,5,Chronos-Bolt (small) · full fine-tune,Chronos-Bolt (small) · full fine-tune,0.0
+D1,data budget · Chronos-Bolt (small) · LoRA,5,Chronos-Bolt (small) · LoRA,Chronos-Bolt (small) · LoRA (last 5 years),0.261
+D1,data budget · TTM-r2 · head only,5,TTM-r2 · head only (last 5 years),TTM-r2 · head only,3.352
+D1,data budget · TTM-r2 · full fine-tune,5,TTM-r2 · full fine-tune,TTM-r2 · full fine-tune,0.0
+D1,data budget · Lag-Llama · full fine-tune,5,Lag-Llama · zero-shot,Lag-Llama · zero-shot,0.0
+D1,full fine-tune · setting,3,1e-5 (default),1e-5 (default),0.0
+D1,LoRA · setting,4,1e-4 (default),3e-5,0.304
+D1,LoRA rank · setting,3,32,8 (default),0.94
+D3,data budget · Chronos-Bolt (small) · full fine-tune,4,Chronos-Bolt (small) · full fine-tune,Chronos-Bolt (small) · zero-shot,8.954
+D3,data budget · Chronos-Bolt (small) · LoRA,4,Chronos-Bolt (small) · LoRA,Chronos-Bolt (small) · zero-shot,19.636
+D3,data budget · TTM-r2 · head only,4,TTM-r2 · head only (last 10 years),TTM-r2 · zero-shot,175.455
+D3,data budget · TTM-r2 · full fine-tune,4,TTM-r2 · full fine-tune (last 10 years),TTM-r2 · zero-shot,115.132
+D3,full fine-tune · setting,3,3e-6,3e-6,0.0
+D3,LoRA · setting,4,1e-4 (default),3e-5,23.985
+D3,LoRA rank · setting,3,8 (default),2,20.584

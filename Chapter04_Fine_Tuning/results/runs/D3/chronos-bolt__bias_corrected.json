@@ -1,0 +1,38 @@
+{
+ "strategy": "bias_corrected",
+ "model": "chronos-bolt",
+ "name": "Chronos-Bolt",
+ "dataset": "D3",
+ "label": "chronos-bolt__bias_corrected",
+ "mode": "full",
+ "bias_per_series": {
+  "aluminium": 260.354197,
+  "copper": 977.634576,
+  "lead": 36.990814,
+  "nickel": 4655.045709,
+  "zinc": 209.310133
+ },
+ "validation_windows": 3,
+ "protocol": {
+  "dataset": "D3",
+  "grain": "monthly",
+  "training rows": "1982-01-01 to 2020-07-01 (463)",
+  "validation": "3 x 12 steps, 2020-08-01 to 2023-07-01",
+  "cut (first test day)": "2023-08-01",
+  "rows before the cut": 499
+ },
+ "parameters": {
+  "trainable": 0
+ },
+ "train": {},
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-11-26T17:58:03+00:00"
+}

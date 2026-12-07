@@ -1,0 +1,3 @@
+dataset,models,deployed a run that trained,better than the reference on test,"MASE change %, mean","MASE change %, median","MASE change %, best","MASE change %, worst","RMSE change %, mean",best Chapter 3 model,best deployed run,its rank among all models
+D1,8,6,4,-0.5967499999999999,-0.6653,-3.675,3.1493,-0.6181749999999999,Chronos-Bolt (small) (0.672),TTM-r2 · head only (0.658),1 of 43
+D3,8,7,2,24.1079875,14.4078,-15.1043,126.8401,43.4519,CatBoost (2.545),"TimesFM-2.5 · zero-shot, context chosen on validation (2.830)",7 of 44

@@ -1,0 +1,51 @@
+{
+ "strategy": "zero_shot",
+ "spec": {
+  "kind": "none"
+ },
+ "parameters": {
+  "total": 2449299,
+  "trainable": 0,
+  "share_percent": 0.0
+ },
+ "train": {
+  "steps_run": 0,
+  "best_step": 0,
+  "seconds": 0.0,
+  "curve": []
+ },
+ "validation_wql": {
+  "zero_shot": 0.0739772838606953,
+  "fine_tuned": 0.0739772838606953
+ },
+ "kept": "zero-shot weights",
+ "model": "lag-llama",
+ "name": "Lag-Llama",
+ "checkpoint": "time-series-foundation-models/Lag-Llama",
+ "dataset": "B2",
+ "label": "lag-llama__zero_shot",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "B2",
+  "grain": "daily",
+  "training rows": "2006-05-15 to 2024-05-06 (4,500)",
+  "validation": "5 x 30 steps, 2024-05-07 to 2024-12-11",
+  "cut (first test day)": "2024-12-12",
+  "rows before the cut": 9550
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 71.4,
+ "n_forecast_rows": 5025,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "numpy": "1.26.4",
+  "pandas": "2.1.4"
+ },
+ "finished_utc": "2026-12-02T17:58:12+00:00"
+}

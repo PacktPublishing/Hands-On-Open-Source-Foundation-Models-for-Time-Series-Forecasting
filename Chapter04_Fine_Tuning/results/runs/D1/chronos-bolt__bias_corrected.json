@@ -1,0 +1,34 @@
+{
+ "strategy": "bias_corrected",
+ "model": "chronos-bolt",
+ "name": "Chronos-Bolt",
+ "dataset": "D1",
+ "label": "chronos-bolt__bias_corrected",
+ "mode": "full",
+ "bias_per_series": {
+  "temp": 0.934797
+ },
+ "validation_windows": 5,
+ "protocol": {
+  "dataset": "D1",
+  "grain": "daily",
+  "training rows": "2012-10-14 to 2025-02-07 (4,500)",
+  "validation": "5 x 30 steps, 2025-02-08 to 2025-07-07",
+  "cut (first test day)": "2025-07-08",
+  "rows before the cut": 9550
+ },
+ "parameters": {
+  "trainable": 0
+ },
+ "train": {},
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-11-26T17:57:44+00:00"
+}

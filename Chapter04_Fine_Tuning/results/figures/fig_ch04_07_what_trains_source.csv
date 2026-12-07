@@ -1,0 +1,4 @@
+,patch embedding,time-wise attention (11 layers),variate-wise attention (1 layer),feed-forward (SwiGLU),RMSNorm scales,unembedding,mixture head
+head,0.0,0.0,0.0,0.0,0.0,100.0,100.0
+bitfit,1.5385,0.13,0.13,0.0976,100.0,0.13,0.13
+full,100.0,100.0,100.0,100.0,100.0,100.0,100.0

@@ -1,0 +1,9 @@
+dataset,family,candidates,chosen on validation,best on test,regret %
+B1,data budget · Chronos-Bolt (small) · full fine-tune,5,Chronos-Bolt (small) · full fine-tune (last 1 year),Chronos-Bolt (small) · zero-shot,0.0
+B1,data budget · Chronos-Bolt (small) · LoRA,5,Chronos-Bolt (small) · LoRA (last 2 years),Chronos-Bolt (small) · LoRA (last 5 years),1.589
+B1,data budget · TTM-r2 · head only,5,TTM-r2 · head only (last 1 year),TTM-r2 · head only (last 1 year),0.0
+B1,data budget · TTM-r2 · full fine-tune,5,TTM-r2 · full fine-tune (last 1 year),TTM-r2 · full fine-tune (last 1 year),0.0
+B2,data budget · Chronos-Bolt (small) · full fine-tune,5,Chronos-Bolt (small) · full fine-tune (last 1 year),Chronos-Bolt (small) · full fine-tune (last 1 year),0.0
+B2,data budget · Chronos-Bolt (small) · LoRA,5,Chronos-Bolt (small) · LoRA (last 1 year),Chronos-Bolt (small) · LoRA (last 5 years),0.185
+B2,data budget · TTM-r2 · head only,5,TTM-r2 · head only,TTM-r2 · head only,0.0
+B2,data budget · TTM-r2 · full fine-tune,5,TTM-r2 · zero-shot,TTM-r2 · full fine-tune (last 1 year),0.0

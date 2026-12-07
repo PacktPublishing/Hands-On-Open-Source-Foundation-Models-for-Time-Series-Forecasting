@@ -1,0 +1,81 @@
+dataset,horizon,errors,DM-HLN,p-value,verdict,method,against
+B1,7,35,0.8655,0.3929,no significant difference,head only,zero-shot
+B1,14,70,0.6635,0.5092,no significant difference,head only,zero-shot
+B1,30,150,-2.468,0.0147,chronos-bolt__head_own better,head only,zero-shot
+B1,60,300,-0.195,0.8455,no significant difference,head only,zero-shot
+B1,90,450,-0.3849,0.7005,no significant difference,head only,zero-shot
+B1,7,35,1.8776,0.069,no significant difference,head only,random walk
+B1,14,70,1.7449,0.0854,no significant difference,head only,random walk
+B1,30,150,-0.3185,0.7506,no significant difference,head only,random walk
+B1,60,300,0.8875,0.3755,no significant difference,head only,random walk
+B1,90,450,0.6311,0.5283,no significant difference,head only,random walk
+B1,7,35,-0.2583,0.7977,no significant difference,last 2 blocks,zero-shot
+B1,14,70,-1.7818,0.0792,no significant difference,last 2 blocks,zero-shot
+B1,30,150,-0.8642,0.3889,no significant difference,last 2 blocks,zero-shot
+B1,60,300,-0.9743,0.3307,no significant difference,last 2 blocks,zero-shot
+B1,90,450,-1.1811,0.2382,no significant difference,last 2 blocks,zero-shot
+B1,7,35,1.7817,0.0837,no significant difference,last 2 blocks,random walk
+B1,14,70,1.1677,0.2469,no significant difference,last 2 blocks,random walk
+B1,30,150,1.2498,0.2133,no significant difference,last 2 blocks,random walk
+B1,60,300,2.9202,0.0038,naive better,last 2 blocks,random walk
+B1,90,450,1.6479,0.1001,no significant difference,last 2 blocks,random walk
+B1,7,35,-1.8398,0.0745,no significant difference,BitFit,zero-shot
+B1,14,70,-1.5775,0.1193,no significant difference,BitFit,zero-shot
+B1,30,150,-3.3633,0.001,chronos-bolt__bitfit_own better,BitFit,zero-shot
+B1,60,300,-0.5531,0.5806,no significant difference,BitFit,zero-shot
+B1,90,450,-0.647,0.518,no significant difference,BitFit,zero-shot
+B1,7,35,1.6309,0.1121,no significant difference,BitFit,random walk
+B1,14,70,1.4614,0.1484,no significant difference,BitFit,random walk
+B1,30,150,-1.1384,0.2568,no significant difference,BitFit,random walk
+B1,60,300,0.5799,0.5624,no significant difference,BitFit,random walk
+B1,90,450,0.3249,0.7454,no significant difference,BitFit,random walk
+B1,7,35,-0.4937,0.6247,no significant difference,LoRA,zero-shot
+B1,14,70,-1.6253,0.1087,no significant difference,LoRA,zero-shot
+B1,30,150,-0.8617,0.3903,no significant difference,LoRA,zero-shot
+B1,60,300,-1.2117,0.2266,no significant difference,LoRA,zero-shot
+B1,90,450,-1.4955,0.1355,no significant difference,LoRA,zero-shot
+B1,7,35,2.0259,0.0507,no significant difference,LoRA,random walk
+B1,14,70,1.7903,0.0778,no significant difference,LoRA,random walk
+B1,30,150,1.3267,0.1866,no significant difference,LoRA,random walk
+B1,60,300,2.5349,0.0118,naive better,LoRA,random walk
+B1,90,450,1.5371,0.125,no significant difference,LoRA,random walk
+B1,7,35,-0.5439,0.5901,no significant difference,DoRA,zero-shot
+B1,14,70,-1.6827,0.097,no significant difference,DoRA,zero-shot
+B1,30,150,-0.9678,0.3347,no significant difference,DoRA,zero-shot
+B1,60,300,-1.2374,0.2169,no significant difference,DoRA,zero-shot
+B1,90,450,-1.4463,0.1488,no significant difference,DoRA,zero-shot
+B1,7,35,1.9898,0.0547,no significant difference,DoRA,random walk
+B1,14,70,1.7412,0.0861,no significant difference,DoRA,random walk
+B1,30,150,1.3125,0.1914,no significant difference,DoRA,random walk
+B1,60,300,2.5325,0.0118,naive better,DoRA,random walk
+B1,90,450,1.5354,0.1254,no significant difference,DoRA,random walk
+B1,7,35,-1.6446,0.1093,no significant difference,full fine-tune,zero-shot
+B1,14,70,-2.1252,0.0372,chronos-bolt__full_own better,full fine-tune,zero-shot
+B1,30,150,-2.1776,0.031,chronos-bolt__full_own better,full fine-tune,zero-shot
+B1,60,300,-0.5579,0.5773,no significant difference,full fine-tune,zero-shot
+B1,90,450,-0.9906,0.3224,no significant difference,full fine-tune,zero-shot
+B1,7,35,1.4754,0.1493,no significant difference,full fine-tune,random walk
+B1,14,70,1.227,0.224,no significant difference,full fine-tune,random walk
+B1,30,150,0.3337,0.739,no significant difference,full fine-tune,random walk
+B1,60,300,1.3956,0.1639,no significant difference,full fine-tune,random walk
+B1,90,450,0.5954,0.5519,no significant difference,full fine-tune,random walk
+B1,7,35,-1.6388,0.1105,no significant difference,full + L2-SP,zero-shot
+B1,14,70,-2.1233,0.0373,chronos-bolt__full_l2sp_own better,full + L2-SP,zero-shot
+B1,30,150,-2.177,0.0311,chronos-bolt__full_l2sp_own better,full + L2-SP,zero-shot
+B1,60,300,-0.5579,0.5773,no significant difference,full + L2-SP,zero-shot
+B1,90,450,-0.9902,0.3226,no significant difference,full + L2-SP,zero-shot
+B1,7,35,1.4735,0.1498,no significant difference,full + L2-SP,random walk
+B1,14,70,1.226,0.2244,no significant difference,full + L2-SP,random walk
+B1,30,150,0.3323,0.7402,no significant difference,full + L2-SP,random walk
+B1,60,300,1.3947,0.1641,no significant difference,full + L2-SP,random walk
+B1,90,450,0.5947,0.5523,no significant difference,full + L2-SP,random walk
+B1,7,35,1.1297,0.2665,no significant difference,LP-FT,zero-shot
+B1,14,70,0.7218,0.4728,no significant difference,LP-FT,zero-shot
+B1,30,150,-3.8531,0.0002,chronos-bolt__lpft_own better,LP-FT,zero-shot
+B1,60,300,-0.2974,0.7664,no significant difference,LP-FT,zero-shot
+B1,90,450,-0.2732,0.7848,no significant difference,LP-FT,zero-shot
+B1,7,35,2.0929,0.0439,naive better,LP-FT,random walk
+B1,14,70,1.9462,0.0557,no significant difference,LP-FT,random walk
+B1,30,150,-0.3067,0.7595,no significant difference,LP-FT,random walk
+B1,60,300,0.5964,0.5513,no significant difference,LP-FT,random walk
+B1,90,450,0.6873,0.4923,no significant difference,LP-FT,random walk

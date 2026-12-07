@@ -1,0 +1,101 @@
+{
+ "strategy": "full",
+ "spec": {
+  "kind": "full"
+ },
+ "parameters": {
+  "strategy": "full",
+  "total": 151306080,
+  "trainable": 151306080,
+  "share_percent": 100.0
+ },
+ "train": {
+  "val_loss_zero_shot": 1.558232307434082,
+  "best_val_loss": 1.4031763076782227,
+  "best_step": 50,
+  "steps_run": 150,
+  "stopped_early": true,
+  "seconds": 39.2,
+  "peak_mem_mb": 4079.1,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 1.558232307434082,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 4.219850406646729,
+    "val_loss": 1.7307389974594116,
+    "lr": 9.982876141412856e-05
+   },
+   {
+    "step": 50,
+    "train_loss": 3.4666289329528808,
+    "val_loss": 1.4031763076782227,
+    "lr": 9.397114317029975e-05
+   },
+   {
+    "step": 75,
+    "train_loss": 3.135226316452026,
+    "val_loss": 1.5914993286132812,
+    "lr": 8.081093963579707e-05
+   },
+   {
+    "step": 100,
+    "train_loss": 3.0026060485839845,
+    "val_loss": 1.5465333461761475,
+    "lr": 6.281416799501188e-05
+   },
+   {
+    "step": 125,
+    "train_loss": 2.8102793979644773,
+    "val_loss": 1.5949325561523438,
+    "lr": 4.3353142970386564e-05
+   },
+   {
+    "step": 150,
+    "train_loss": 2.7470213413238525,
+    "val_loss": 1.5569020509719849,
+    "lr": 2.6074557564105727e-05
+   }
+  ]
+ },
+ "learning_rate": 0.0001,
+ "validation_wql": {
+  "zero_shot": 0.11832760897959664,
+  "fine_tuned": 0.1038139613353548
+ },
+ "kept": "fine-tuned weights",
+ "model": "toto1",
+ "name": "Toto-1.0",
+ "checkpoint": "Datadog/Toto-Open-Base-1.0",
+ "dataset": "D3",
+ "label": "toto1__full",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "D3",
+  "grain": "monthly",
+  "training rows": "1982-01-01 to 2020-07-01 (463)",
+  "validation": "3 x 12 steps, 2020-08-01 to 2023-07-01",
+  "cut (first test day)": "2023-08-01",
+  "rows before the cut": 499
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 2.3,
+ "n_forecast_rows": 570,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3"
+ },
+ "finished_utc": "2026-11-26T21:01:23+00:00"
+}

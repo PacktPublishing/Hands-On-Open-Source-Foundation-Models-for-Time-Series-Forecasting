@@ -1,0 +1,63 @@
+{
+ "strategy": "zero_shot",
+ "spec": {
+  "kind": "none"
+ },
+ "parameters": {
+  "total": 151306080,
+  "trainable": 0,
+  "share_percent": 0.0
+ },
+ "train": {
+  "val_loss_zero_shot": 1.327803373336792,
+  "best_val_loss": 1.327803373336792,
+  "best_step": 0,
+  "steps_run": 0,
+  "stopped_early": false,
+  "seconds": 0.0,
+  "peak_mem_mb": 1211.0,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 1.327803373336792,
+    "lr": 0.0
+   }
+  ]
+ },
+ "validation_wql": {
+  "zero_shot": 0.17071523248027196,
+  "fine_tuned": 0.17071523248027196
+ },
+ "kept": "zero-shot weights",
+ "model": "toto1",
+ "name": "Toto-1.0",
+ "checkpoint": "Datadog/Toto-Open-Base-1.0",
+ "dataset": "D1",
+ "label": "toto1__zero_shot",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "D1",
+  "grain": "daily",
+  "training rows": "2012-10-14 to 2025-02-07 (4,500)",
+  "validation": "5 x 30 steps, 2025-02-08 to 2025-07-07",
+  "cut (first test day)": "2025-07-08",
+  "rows before the cut": 9550
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 2.6,
+ "n_forecast_rows": 1005,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3"
+ },
+ "finished_utc": "2026-11-26T21:00:14+00:00"
+}

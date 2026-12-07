@@ -1,0 +1,9 @@
+dataset,context,validation score,test MASE,chosen
+D1,256,0.1778,0.6962,False
+D1,512,0.1666,0.6666,False
+D1,1024,0.1655,0.6725,True
+D1,2048,0.1679,0.6717,False
+D3,60,0.1025,2.981,False
+D3,120,0.0903,2.6135,True
+D3,240,0.1029,2.6094,False
+D3,499,0.0967,2.5711,False

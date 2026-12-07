@@ -1,0 +1,27 @@
+dataset,model,MASE,RMSE,RMSSE,ME,WQL,coverage_80,MASE vs its zero-shot %
+D2,Chronos-Bolt (small) · zero-shot,0.6717,2.4965,0.6716,0.5906,0.1166,0.7824,0.0
+D2,Chronos-Bolt (small) · zero-shot + per-step bias adapter,0.6654,2.4689,0.6642,0.4803,0.1155,0.7877,-0.9404
+D2,Chronos-Bolt (small) · zero-shot + ridge covariate adapter,0.6767,2.5325,0.6813,0.6911,0.1174,0.7789,0.7439
+D2,Chronos-Bolt (small) · zero-shot + LightGBM covariate adapter,0.7145,2.6262,0.7065,0.6438,0.1277,0.7594,6.3635
+D2,TTM-r2 · zero-shot,0.6756,2.5195,0.6778,0.6613,,,0.0
+D2,TTM-r2 · zero-shot + per-step bias adapter,0.672,2.5064,0.6743,0.6259,,,-0.5239
+D2,TTM-r2 · zero-shot + ridge covariate adapter,0.6827,2.5645,0.6899,0.7842,,,1.0568
+D2,TTM-r2 · zero-shot + LightGBM covariate adapter,0.7109,2.6382,0.7097,0.7579,,,5.2299
+D2,"Chronos-2 (Chapter 3 run, with covariates)",0.6903,2.5856,0.6956,0.9027,,,
+D2,Chronos-2 · zero-shot,0.6909,2.5877,0.6961,0.9097,0.1184,0.7646,
+D2,Chronos-2 · LoRA,0.6913,2.5902,0.6968,0.9172,0.1183,0.7635,
+D2,Moirai-1.1 (small),1.0644,3.7995,1.0219,1.7075,,,
+D2,Naive (RW),0.894,3.2057,0.8623,0.6615,,,
+D4,Chronos-Bolt (small) · zero-shot,2.5617,648.4052,1.9257,97.7929,0.0555,0.8852,0.0
+D4,Chronos-Bolt (small) · zero-shot + per-step bias adapter,2.6799,640.0075,1.9796,-37.0748,0.0578,0.8728,4.6142
+D4,Chronos-Bolt (small) · zero-shot + ridge covariate adapter,2.7023,767.8338,1.9489,-291.3463,0.0598,0.888,5.4906
+D4,Chronos-Bolt (small) · zero-shot + LightGBM covariate adapter,2.8061,675.4132,2.0437,-159.0572,0.0618,0.812,9.5438
+D4,TTM-r2 · zero-shot,3.1135,764.2489,2.3674,87.2501,,,0.0
+D4,TTM-r2 · zero-shot + per-step bias adapter,3.0069,790.1472,2.2417,-96.4127,,,-3.4248
+D4,TTM-r2 · zero-shot + ridge covariate adapter,2.831,767.2138,2.0936,-138.7515,,,-9.073
+D4,TTM-r2 · zero-shot + LightGBM covariate adapter,3.1252,850.6138,2.3321,-170.4981,,,0.3743
+D4,"Chronos-2 (Chapter 3 run, with covariates)",3.2352,729.4806,2.4782,287.0865,,,
+D4,Chronos-2 · zero-shot,3.2387,729.9832,2.4826,290.9381,0.0669,0.8635,
+D4,Chronos-2 · LoRA,3.2168,727.6122,2.457,268.4514,0.0664,0.8756,
+D4,Moirai-1.1 (small),2.9914,732.9856,2.3101,158.6207,,,
+D4,Naive (RW),2.7581,650.3768,2.1215,192.1056,,,

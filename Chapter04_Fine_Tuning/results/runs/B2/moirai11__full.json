@@ -1,0 +1,95 @@
+{
+ "strategy": "full",
+ "spec": {
+  "kind": "full"
+ },
+ "parameters": {
+  "strategy": "full",
+  "total": 13827528,
+  "trainable": 13827528,
+  "share_percent": 100.0
+ },
+ "train": {
+  "val_loss_zero_shot": -0.9771412014961243,
+  "best_val_loss": -1.1601775884628296,
+  "best_step": 25,
+  "steps_run": 125,
+  "stopped_early": true,
+  "seconds": 16.2,
+  "peak_mem_mb": 1130.8,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": -0.9771412014961243,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": -0.8753714227676391,
+    "val_loss": -1.1601775884628296,
+    "lr": 6.500000000000001e-05
+   },
+   {
+    "step": 50,
+    "train_loss": -2.2271157944202424,
+    "val_loss": 0.022635435685515404,
+    "lr": 9.982876141412856e-05
+   },
+   {
+    "step": 75,
+    "train_loss": -3.2617492485046387,
+    "val_loss": -0.1158684715628624,
+    "lr": 9.791726278367022e-05
+   },
+   {
+    "step": 100,
+    "train_loss": -4.064303522109985,
+    "val_loss": 0.9517027139663696,
+    "lr": 9.397114317029975e-05
+   },
+   {
+    "step": 125,
+    "train_loss": -4.539288272857666,
+    "val_loss": 2.1782138347625732,
+    "lr": 8.817748015645558e-05
+   }
+  ]
+ },
+ "learning_rate": 0.0001,
+ "validation_wql": {
+  "zero_shot": 0.033045736892669736,
+  "fine_tuned": 0.03139922024819687
+ },
+ "kept": "fine-tuned weights",
+ "model": "moirai11",
+ "name": "Moirai-1.1",
+ "checkpoint": "Salesforce/moirai-1.1-R-small",
+ "dataset": "B2",
+ "label": "moirai11__full",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "B2",
+  "grain": "daily",
+  "training rows": "2006-05-15 to 2024-05-06 (4,500)",
+  "validation": "5 x 30 steps, 2024-05-07 to 2024-12-11",
+  "cut (first test day)": "2024-12-12",
+  "rows before the cut": 9550
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 0.5,
+ "n_forecast_rows": 5025,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.4.1+cu121",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-12-02T01:58:50+00:00"
+}

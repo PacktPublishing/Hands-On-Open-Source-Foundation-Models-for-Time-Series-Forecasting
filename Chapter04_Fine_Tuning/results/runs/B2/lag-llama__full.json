@@ -1,0 +1,92 @@
+{
+ "strategy": "full",
+ "spec": {
+  "kind": "full"
+ },
+ "parameters": {
+  "total": 2449299,
+  "trainable": 2449299,
+  "share_percent": 100.0
+ },
+ "train": {
+  "val_loss_zero_shot": -1.051406741142273,
+  "best_val_loss": -0.44707295298576355,
+  "best_step": 100,
+  "steps_run": 300,
+  "seconds": 14.4,
+  "peak_mem_mb": null,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": -1.051406741142273
+   },
+   {
+    "step": 50,
+    "train_loss": -0.2086979760043323,
+    "val_loss": 0.29794204235076904
+   },
+   {
+    "step": 100,
+    "train_loss": -0.9732323914766312,
+    "val_loss": -0.44707295298576355
+   },
+   {
+    "step": 150,
+    "train_loss": -1.150538411140442,
+    "val_loss": -0.14883387088775635
+   },
+   {
+    "step": 200,
+    "train_loss": -0.9617792674899102,
+    "val_loss": 0.09484932571649551
+   },
+   {
+    "step": 250,
+    "train_loss": -1.275649857521057,
+    "val_loss": 0.4568309783935547
+   },
+   {
+    "step": 300,
+    "train_loss": -1.1074612973630429,
+    "val_loss": 0.5228692293167114
+   }
+  ],
+  "route": "LagLlamaEstimator.train_model (GluonTS, Lightning)"
+ },
+ "validation_wql": {
+  "zero_shot": 0.0739772838606953,
+  "fine_tuned": 0.3525888200755848
+ },
+ "kept": "zero-shot weights: the fine-tuned model did not lower the validation WQL",
+ "model": "lag-llama",
+ "name": "Lag-Llama",
+ "checkpoint": "time-series-foundation-models/Lag-Llama",
+ "dataset": "B2",
+ "label": "lag-llama__full",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "B2",
+  "grain": "daily",
+  "training rows": "2006-05-15 to 2024-05-06 (4,500)",
+  "validation": "5 x 30 steps, 2024-05-07 to 2024-12-11",
+  "cut (first test day)": "2024-12-12",
+  "rows before the cut": 9550
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 72.1,
+ "n_forecast_rows": 5025,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "numpy": "1.26.4",
+  "pandas": "2.1.4"
+ },
+ "finished_utc": "2026-12-02T17:59:48+00:00"
+}

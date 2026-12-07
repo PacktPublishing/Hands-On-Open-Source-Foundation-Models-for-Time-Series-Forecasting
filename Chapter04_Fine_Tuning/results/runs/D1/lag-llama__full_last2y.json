@@ -1,0 +1,97 @@
+{
+ "strategy": "full",
+ "spec": {
+  "kind": "full"
+ },
+ "parameters": {
+  "total": 2449299,
+  "trainable": 2449299,
+  "share_percent": 100.0
+ },
+ "train": {
+  "val_loss_zero_shot": 2.047557830810547,
+  "best_val_loss": 2.233699321746826,
+  "best_step": 150,
+  "steps_run": 350,
+  "seconds": 15.5,
+  "peak_mem_mb": null,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 2.047557830810547
+   },
+   {
+    "step": 50,
+    "train_loss": 1.9300829458236695,
+    "val_loss": 2.6489245891571045
+   },
+   {
+    "step": 100,
+    "train_loss": 1.311425780057907,
+    "val_loss": 3.1892755031585693
+   },
+   {
+    "step": 150,
+    "train_loss": 0.9546698433160782,
+    "val_loss": 2.233699321746826
+   },
+   {
+    "step": 200,
+    "train_loss": 0.7868831422924996,
+    "val_loss": 4.847727298736572
+   },
+   {
+    "step": 250,
+    "train_loss": 0.8296143241226673,
+    "val_loss": 3.4855542182922363
+   },
+   {
+    "step": 300,
+    "train_loss": 0.6392998459166848,
+    "val_loss": 4.767227649688721
+   },
+   {
+    "step": 350,
+    "train_loss": 0.1973219340108335,
+    "val_loss": 4.955888271331787
+   }
+  ],
+  "route": "LagLlamaEstimator.train_model (GluonTS, Lightning)"
+ },
+ "validation_wql": {
+  "zero_shot": 0.18986050008597094,
+  "fine_tuned": 0.1899963522397215
+ },
+ "kept": "zero-shot weights: the fine-tuned model did not lower the validation WQL",
+ "model": "lag-llama",
+ "name": "Lag-Llama",
+ "checkpoint": "time-series-foundation-models/Lag-Llama",
+ "dataset": "D1",
+ "label": "lag-llama__full_last2y",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "D1",
+  "grain": "daily",
+  "training rows": "2023-02-09 to 2025-02-07 (730)",
+  "validation": "5 x 30 steps, 2025-02-08 to 2025-07-07",
+  "cut (first test day)": "2025-07-08",
+  "rows before the cut": 9550
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 26.6,
+ "n_forecast_rows": 1005,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "numpy": "1.26.4",
+  "pandas": "2.1.4"
+ },
+ "finished_utc": "2026-11-26T21:30:53+00:00"
+}

@@ -1,0 +1,99 @@
+{
+ "strategy": "last2",
+ "spec": {
+  "kind": "last_k",
+  "k": 2
+ },
+ "parameters": {
+  "strategy": "last_k",
+  "total": 47718016,
+  "trainable": 10918016,
+  "share_percent": 22.8803
+ },
+ "train": {
+  "val_loss_zero_shot": 3.4553909301757812,
+  "best_val_loss": 3.416633367538452,
+  "best_step": 25,
+  "steps_run": 125,
+  "stopped_early": true,
+  "seconds": 4.3,
+  "peak_mem_mb": 594.1,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 3.4553909301757812,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 25.094831466674805,
+    "val_loss": 3.416633367538452,
+    "lr": 1.95e-05
+   },
+   {
+    "step": 50,
+    "train_loss": 24.027186889648437,
+    "val_loss": 3.4393653869628906,
+    "lr": 2.9948628424238566e-05
+   },
+   {
+    "step": 75,
+    "train_loss": 22.437431716918944,
+    "val_loss": 3.8149001598358154,
+    "lr": 2.9375178835101065e-05
+   },
+   {
+    "step": 100,
+    "train_loss": 21.59967430114746,
+    "val_loss": 3.5031960010528564,
+    "lr": 2.8191342951089922e-05
+   },
+   {
+    "step": 125,
+    "train_loss": 22.07180286407471,
+    "val_loss": 3.5054798126220703,
+    "lr": 2.6453244046936674e-05
+   }
+  ]
+ },
+ "learning_rate": 3e-05,
+ "validation_wql": {
+  "zero_shot": 0.028231822969961722,
+  "fine_tuned": 0.027898135613404103
+ },
+ "kept": "the method's own weights: best trained step, no zero-shot fallback (illustration)",
+ "model": "chronos-bolt",
+ "name": "Chronos-Bolt",
+ "checkpoint": "amazon/chronos-bolt-small",
+ "dataset": "B1",
+ "label": "chronos-bolt__last2_own",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "B1",
+  "grain": "daily",
+  "training rows": "2006-02-08 to 2024-05-02 (4,500)",
+  "validation": "5 x 30 steps, 2024-05-03 to 2024-12-09",
+  "cut (first test day)": "2024-12-10",
+  "rows before the cut": 9063
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 0.1,
+ "n_forecast_rows": 1005,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-11-29T02:38:49+00:00"
+}

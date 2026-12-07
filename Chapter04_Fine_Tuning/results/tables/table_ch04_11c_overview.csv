@@ -1,0 +1,7 @@
+dataset,model,MASE,RMSE,RMSSE,ME,WQL,coverage_80,MASE vs Moirai-1.1 + covariates · zero-shot %,RMSE vs Moirai-1.1 + covariates · zero-shot %
+D2,Moirai-1.1 + covariates · zero-shot,1.0626,3.7792,1.0164,1.6989,0.1765,0.8577,0.0,0.0
+D2,Moirai-1.1 + covariates · full fine-tune,0.7502,2.7945,0.7518,1.2292,0.129,0.7183,-29.4009,-26.0554
+D2,Moirai-1.1 + covariates · head only,0.8888,3.1534,0.8482,0.7144,0.1554,0.7357,-16.359,-16.5585
+D4,Moirai-1.1 + covariates · zero-shot,3.0045,745.0022,2.3328,161.7633,0.0627,0.8657,0.0,0.0
+D4,Moirai-1.1 + covariates · full fine-tune,3.0045,745.0022,2.3328,161.7633,0.0627,0.8657,0.0,0.0
+D4,Moirai-1.1 + covariates · head only,3.0045,745.0022,2.3328,161.7633,0.0627,0.8657,0.0,0.0

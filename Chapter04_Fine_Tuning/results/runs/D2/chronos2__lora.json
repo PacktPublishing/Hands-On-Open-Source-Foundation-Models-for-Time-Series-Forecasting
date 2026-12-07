@@ -1,0 +1,117 @@
+{
+ "strategy": "lora",
+ "spec": {
+  "kind": "lora",
+  "r": 8,
+  "alpha": 16,
+  "dropout": 0.0
+ },
+ "parameters": {
+  "total": 119477664,
+  "trainable": 1206912,
+  "share_percent": 1.0102
+ },
+ "train": {
+  "val_loss_zero_shot": null,
+  "best_val_loss": 0.37520113587379456,
+  "best_step": 200,
+  "steps_run": 200,
+  "seconds": 39.7,
+  "peak_mem_mb": null,
+  "amp": "bf16",
+  "curve": [
+   {
+    "step": 25,
+    "train_loss": 0.33518741607666014,
+    "val_loss": 0.3768283426761627
+   },
+   {
+    "step": 50,
+    "train_loss": 0.3316569519042969,
+    "val_loss": 0.37643322348594666
+   },
+   {
+    "step": 75,
+    "train_loss": 0.31967817306518553,
+    "val_loss": 0.3760276138782501
+   },
+   {
+    "step": 100,
+    "train_loss": 0.3144701385498047,
+    "val_loss": 0.37578272819519043
+   },
+   {
+    "step": 125,
+    "train_loss": 0.33514354705810545,
+    "val_loss": 0.3754456043243408
+   },
+   {
+    "step": 150,
+    "train_loss": 0.33668399810791017,
+    "val_loss": 0.3752330243587494
+   },
+   {
+    "step": 175,
+    "train_loss": 0.3365573501586914,
+    "val_loss": 0.37523093819618225
+   },
+   {
+    "step": 200,
+    "train_loss": 0.32139575958251954,
+    "val_loss": 0.37520113587379456
+   }
+  ],
+  "route": "Chronos2Pipeline.fit"
+ },
+ "validation_wql": {
+  "zero_shot": 0.17319599973033903,
+  "fine_tuned": 0.17189960733896165
+ },
+ "kept": "fine-tuned weights",
+ "model": "chronos2",
+ "name": "Chronos-2",
+ "checkpoint": "amazon/chronos-2",
+ "dataset": "D2",
+ "label": "chronos2__lora",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "D2",
+  "grain": "daily",
+  "training rows": "2012-10-14 to 2025-02-07 (4,500)",
+  "validation": "5 x 30 steps, 2025-02-08 to 2025-07-07",
+  "cut (first test day)": "2025-07-08",
+  "rows before the cut": 9550
+ },
+ "covariates": {
+  "known_future": [
+   "fourier_sin_1",
+   "fourier_cos_1",
+   "fourier_sin_2",
+   "fourier_cos_2",
+   "daylength_h"
+  ],
+  "past_only": [
+   "wav_d1_2",
+   "wav_d3_4",
+   "wav_d5_6",
+   "wav_d7_8",
+   "wav_s8",
+   "nao",
+   "ao"
+  ]
+ },
+ "forecast_seconds": 1.0,
+ "n_forecast_rows": 1005,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-11-24T03:07:13+00:00"
+}

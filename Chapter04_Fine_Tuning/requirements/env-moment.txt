@@ -1,0 +1,27 @@
+# env-moment (Python 3.11): Chapter 4, Notebook 05 (and B05). momentfm 0.1.4 pins transformers 4.33.3 and
+# numpy 1.25.2 (no wheel for Python 3.12), so it gets its own environment on Python 3.11; momentfm itself is
+# installed without its dependencies, with numpy 1.26.4 (the same API).
+# On Colab (Python 3.12) the setup cell installs these pins except tokenizers 0.13.3 (no build for 3.12; MOMENT
+# does not use it), then transformers 4.33.3 and momentfm without their dependencies, and removes Colab's own
+# tokenizers and sentencepiece (transformers 4.33.3 refuses to load next to a newer tokenizers, and with
+# sentencepiece installed it loads its T5 tokenizer code, which needs tokenizers).
+torch==2.4.1
+transformers==4.33.3
+huggingface-hub==0.24.0
+safetensors==0.4.5
+tokenizers==0.13.3
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+scikit-learn==1.5.2
+statsmodels==0.14.4
+pyarrow==16.1.0
+pyyaml==6.0.2
+psutil==6.1.0
+matplotlib==3.9.2
+openpyxl==3.1.5
+ipykernel==6.29.5
+nbclient==0.10.2
+nbformat==5.10.4
+pytest==8.3.5
+# then: pip install --no-deps momentfm==0.1.4

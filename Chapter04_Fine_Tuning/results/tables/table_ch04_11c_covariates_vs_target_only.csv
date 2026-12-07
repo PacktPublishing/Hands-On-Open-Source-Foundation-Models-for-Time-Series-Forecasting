@@ -1,0 +1,21 @@
+dataset,model,MASE,RMSE,RMSSE,ME,WQL,coverage_80,MASE vs Moirai-1.1 + covariates · zero-shot %,RMSE vs Moirai-1.1 + covariates · zero-shot %
+D2,Moirai-1.1 + covariates · zero-shot,1.0626,3.7792,1.0164,1.6989,0.1765,0.8577,0.0,0.0
+D2,"Moirai-1.1 (small) · zero-shot (target only, Notebook 06)",0.7162,2.6624,0.7163,0.8752,0.1241,0.7952,-32.5948,-29.551
+D2,"Moirai-1.1 (small) · full fine-tune (target only, Notebook 06)",0.8111,2.9696,0.799,1.279,0.1358,0.6588,-23.6633,-21.4223
+D2,"Moirai-1.1 (small) · head only (target only, Notebook 06)",0.7256,2.7241,0.7329,1.0596,0.128,0.7973,-31.7109,-27.9189
+D2,Moirai-1.1 + covariates · full fine-tune,0.7502,2.7945,0.7518,1.2292,0.129,0.7183,-29.4009,-26.0554
+D2,Moirai-1.1 + covariates · head only,0.8888,3.1534,0.8482,0.7144,0.1554,0.7357,-16.359,-16.5585
+D2,TTM-r2 + covariates · head only (Notebook 11b),0.6605,2.4195,0.6509,0.1361,,,-37.8355,-35.9785
+D2,TTM-r2 + covariates · full fine-tune (Notebook 11b),0.6604,2.4441,0.6575,0.3887,,,-37.8469,-35.3284
+D2,Chronos-2 · LoRA (Notebook 02),0.6913,2.5902,0.6968,0.9172,0.1183,0.7635,-34.9383,-31.4616
+D2,Naive (RW),0.894,3.2057,0.8623,0.6615,,,-15.8607,-15.1747
+D4,Moirai-1.1 + covariates · zero-shot,3.0045,745.0022,2.3328,161.7633,0.0627,0.8657,0.0,0.0
+D4,"Moirai-1.1 (small) · zero-shot (target only, Notebook 06)",2.9951,734.8742,2.3164,194.5524,0.0625,0.877,-0.313,-1.3595
+D4,"Moirai-1.1 (small) · full fine-tune (target only, Notebook 06)",2.9951,734.8742,2.3164,194.5524,0.0625,0.877,-0.313,-1.3595
+D4,"Moirai-1.1 (small) · head only (target only, Notebook 06)",3.4208,815.5089,2.6496,292.7282,0.069,0.8756,13.858,9.464
+D4,Moirai-1.1 + covariates · full fine-tune,3.0045,745.0022,2.3328,161.7633,0.0627,0.8657,0.0,0.0
+D4,Moirai-1.1 + covariates · head only,3.0045,745.0022,2.3328,161.7633,0.0627,0.8657,0.0,0.0
+D4,TTM-r2 + covariates · head only (Notebook 11b),4.2831,1223.9277,3.0708,-577.5139,,,42.5569,64.2851
+D4,TTM-r2 + covariates · full fine-tune (Notebook 11b),3.8516,932.6175,2.7939,-2.9728,,,28.1942,25.1832
+D4,Chronos-2 · LoRA (Notebook 02),3.2168,727.6122,2.457,268.4514,0.0664,0.8756,7.0659,-2.3342
+D4,Naive (RW),2.7581,650.3768,2.1215,192.1056,,,-8.1991,-12.7014

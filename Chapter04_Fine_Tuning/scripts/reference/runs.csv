@@ -1,0 +1,224 @@
+folder,dataset,label,kept,best_step,steps_run,val_zero_shot,val_fine_tuned,device,finished_utc
+runs,B1,chronos-bolt__bias_corrected,,,,,,,2026-12-01T03:27:57+00:00
+runs,B1,chronos-bolt__bitfit,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.028231812666505762,0.028231812666505762,cuda,2026-12-01T03:25:48+00:00
+runs,B1,chronos-bolt__context_adapted,"context of 2048 steps, chosen on the validation windows (Chapter 3: 2048 steps)",,,0.028231812666505762,0.028231812666505762,,2026-12-01T03:28:00+00:00
+runs,B1,chronos-bolt__full,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.028231812666505762,0.028231812666505762,cuda,2026-12-01T03:26:20+00:00
+runs,B1,chronos-bolt__full_last1y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.02823180758992567,0.02823180758992567,cpu,2026-11-22T02:27:22+00:00
+runs,B1,chronos-bolt__full_last2y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.02823180758992567,0.02823180758992567,cpu,2026-11-22T02:31:33+00:00
+runs,B1,chronos-bolt__full_last5y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.02823180758992567,0.02823180758992567,cpu,2026-11-22T02:46:40+00:00
+runs,B1,chronos-bolt__head,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.028231812666505762,0.028231812666505762,cuda,2026-12-01T03:25:37+00:00
+runs,B1,chronos-bolt__lora,fine-tuned weights,25.0,125.0,0.028231812666505762,0.028084059448787817,cuda,2026-12-01T03:26:05+00:00
+runs,B1,chronos-bolt__lora_last1y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.02823180758992567,0.02823180758992567,cpu,2026-11-22T02:30:36+00:00
+runs,B1,chronos-bolt__lora_last2y,fine-tuned weights,100.0,200.0,0.02823180758992567,0.027805733333341964,cpu,2026-11-22T02:37:56+00:00
+runs,B1,chronos-bolt__lora_last5y,fine-tuned weights,25.0,125.0,0.02823180758992567,0.028202165937994194,cpu,2026-11-22T02:50:12+00:00
+runs,B1,chronos-bolt__lpft,zero-shot weights: no training step lowered the validation loss,0.0,200.0,0.028231812666505762,0.028231812666505762,cuda,2026-12-01T03:26:40+00:00
+runs,B1,chronos-bolt__wise_ft,,,,,,,
+runs,B1,chronos-bolt__zero_shot,zero-shot weights,0.0,0.0,0.028231812666505762,0.028231812666505762,cuda,2026-12-01T03:25:29+00:00
+runs,B1,chronos2__full,zero-shot weights: the fine-tuned model did not lower the validation WQL,125.0,200.0,0.027974420115349563,0.03061884913611278,cuda,2026-12-01T03:32:05+00:00
+runs,B1,chronos2__lora,zero-shot weights: the fine-tuned model did not lower the validation WQL,200.0,200.0,0.027974420115349563,0.028440608468737062,cuda,2026-12-01T03:29:35+00:00
+runs,B1,chronos2__zero_shot,zero-shot weights,0.0,0.0,0.027974420115349563,0.027974420115349563,cuda,2026-12-01T03:28:50+00:00
+runs,B1,lag-llama__full,fine-tuned weights,300.0,400.0,0.08634874157735765,0.048979001657429834,cuda,2026-12-02T17:56:43+00:00
+runs,B1,lag-llama__zero_shot,zero-shot weights,0.0,0.0,0.08634874157735765,0.08634874157735765,cuda,2026-12-02T17:56:04+00:00
+runs,B1,moirai11__full,fine-tuned weights,100.0,200.0,0.029615826763375562,0.028058987915024074,cuda,2026-12-02T01:58:31+00:00
+runs,B1,moirai11__zero_shot,zero-shot weights,0.0,0.0,0.029615826763375562,0.029615826763375562,cuda,2026-12-02T01:58:13+00:00
+runs,B1,moment__head,fine-tuned weights,25.0,125.0,,0.050717306456383685,cuda,2026-12-02T01:28:00+00:00
+runs,B1,timesfm25__context_adapted,"context of 256 steps, chosen on the validation windows (Chapter 3: 2048 steps)",,,0.028966286138518954,0.028402645814604804,,2026-12-01T03:59:49+00:00
+runs,B1,timesfm25__lora,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.028966286138518954,0.028966286138518954,cuda,2026-12-01T03:58:31+00:00
+runs,B1,timesfm25__zero_shot,zero-shot weights,0.0,0.0,0.028966286138518954,0.028966286138518954,cuda,2026-12-01T03:57:46+00:00
+runs,B1,toto1__full,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.029636285174788512,0.029636285174788512,cuda,2026-12-02T04:43:08+00:00
+runs,B1,toto1__zero_shot,zero-shot weights,0.0,0.0,0.029636285174788512,0.029636285174788512,cuda,2026-12-02T04:42:49+00:00
+runs,B1,ttm__bitfit,fine-tuned weights,0.0,100.0,0.03468117892926772,0.03468118240049388,cuda,2026-12-02T00:51:39+00:00
+runs,B1,ttm__full,fine-tuned weights,0.0,100.0,0.03468117892926772,0.03468118240049388,cuda,2026-12-02T00:51:47+00:00
+runs,B1,ttm__full_last1y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.034681177811736644,0.034681177811736644,cpu,2026-11-22T02:58:37+00:00
+runs,B1,ttm__full_last2y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.034681177811736644,0.034681177811736644,cpu,2026-11-22T02:46:38+00:00
+runs,B1,ttm__full_last5y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.034681177811736644,0.034681177811736644,cpu,2026-11-22T02:59:43+00:00
+runs,B1,ttm__head,fine-tuned weights,0.0,100.0,0.03468117892926772,0.03468118240049388,cuda,2026-12-02T00:51:30+00:00
+runs,B1,ttm__head_last1y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.034681177811736644,0.034681177811736644,cpu,2026-11-22T02:58:20+00:00
+runs,B1,ttm__head_last2y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.034681177811736644,0.034681177811736644,cpu,2026-11-22T02:46:21+00:00
+runs,B1,ttm__head_last5y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.034681177811736644,0.034681177811736644,cpu,2026-11-22T02:59:26+00:00
+runs,B1,ttm__lpft,fine-tuned weights,0.0,200.0,0.03468117892926772,0.03468118240049388,cuda,2026-12-02T00:51:57+00:00
+runs,B1,ttm__zero_shot,zero-shot weights,0.0,0.0,0.03468117892926772,0.03468117892926772,cuda,2026-12-02T00:51:24+00:00
+runs,B2,chronos-bolt__bias_corrected,,,,,,,2026-12-01T03:28:01+00:00
+runs,B2,chronos-bolt__bitfit,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.02837977509626552,0.02837977509626552,cuda,2026-12-01T03:27:01+00:00
+runs,B2,chronos-bolt__context_adapted,"context of 512 steps, chosen on the validation windows (Chapter 3: 2048 steps)",,,0.02837977509626552,0.02690341047215502,,2026-12-01T03:28:06+00:00
+runs,B2,chronos-bolt__full,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.02837977509626552,0.02837977509626552,cuda,2026-12-01T03:27:34+00:00
+runs,B2,chronos-bolt__full_last1y,fine-tuned weights,50.0,150.0,0.02837977468433011,0.028233222819377193,cpu,2026-11-22T02:37:18+00:00
+runs,B2,chronos-bolt__full_last2y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.02837977468433011,0.02837977468433011,cpu,2026-11-22T02:42:06+00:00
+runs,B2,chronos-bolt__full_last5y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.02837977468433011,0.02837977468433011,cpu,2026-11-22T02:54:12+00:00
+runs,B2,chronos-bolt__head,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.02837977509626552,0.02837977509626552,cuda,2026-12-01T03:26:49+00:00
+runs,B2,chronos-bolt__lora,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.02837977509626552,0.02837977509626552,cuda,2026-12-01T03:27:17+00:00
+runs,B2,chronos-bolt__lora_last1y,fine-tuned weights,75.0,175.0,0.02837977468433011,0.027179116531625528,cpu,2026-11-22T02:42:46+00:00
+runs,B2,chronos-bolt__lora_last2y,fine-tuned weights,25.0,125.0,0.02837977468433011,0.028144026985323714,cpu,2026-11-22T02:45:58+00:00
+runs,B2,chronos-bolt__lora_last5y,fine-tuned weights,25.0,125.0,0.02837977468433011,0.028341966284345557,cpu,2026-11-22T02:58:01+00:00
+runs,B2,chronos-bolt__lpft,zero-shot weights: no training step lowered the validation loss,0.0,200.0,0.02837977509626552,0.02837977509626552,cuda,2026-12-01T03:27:56+00:00
+runs,B2,chronos-bolt__wise_ft,,,,,,,
+runs,B2,chronos-bolt__zero_shot,zero-shot weights,0.0,0.0,0.02837977509626552,0.02837977509626552,cuda,2026-12-01T03:26:42+00:00
+runs,B2,chronos2__full,zero-shot weights: the fine-tuned model did not lower the validation WQL,75.0,175.0,0.02717087851895549,0.02780412865199962,cuda,2026-12-01T03:36:01+00:00
+runs,B2,chronos2__lora,zero-shot weights: the fine-tuned model did not lower the validation WQL,125.0,200.0,0.02717087851895549,0.027185205482240057,cuda,2026-12-01T03:30:18+00:00
+runs,B2,chronos2__zero_shot,zero-shot weights,0.0,0.0,0.02717087851895549,0.02717087851895549,cuda,2026-12-01T03:28:53+00:00
+runs,B2,lag-llama__full,zero-shot weights: the fine-tuned model did not lower the validation WQL,100.0,300.0,0.0739772838606953,0.3525888200755848,cuda,2026-12-02T17:59:48+00:00
+runs,B2,lag-llama__zero_shot,zero-shot weights,0.0,0.0,0.0739772838606953,0.0739772838606953,cuda,2026-12-02T17:58:12+00:00
+runs,B2,moirai11__full,fine-tuned weights,25.0,125.0,0.033045736892669736,0.03139922024819687,cuda,2026-12-02T01:58:50+00:00
+runs,B2,moirai11__zero_shot,zero-shot weights,0.0,0.0,0.033045736892669736,0.033045736892669736,cuda,2026-12-02T01:58:32+00:00
+runs,B2,moment__head,fine-tuned weights,50.0,150.0,,0.05970569989215289,cuda,2026-12-02T01:28:54+00:00
+runs,B2,timesfm25__context_adapted,"context of 512 steps, chosen on the validation windows (Chapter 3: 2048 steps)",,,0.026307762491785645,0.024346855664188292,,2026-12-01T04:00:04+00:00
+runs,B2,timesfm25__lora,fine-tuned weights,25.0,125.0,0.026307762491785645,0.026268869879877886,cuda,2026-12-01T03:59:42+00:00
+runs,B2,timesfm25__zero_shot,zero-shot weights,0.0,0.0,0.026307762491785645,0.026307762491785645,cuda,2026-12-01T03:58:38+00:00
+runs,B2,toto1__full,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.030460307944668065,0.030460307944668065,cuda,2026-12-02T04:44:15+00:00
+runs,B2,toto1__zero_shot,zero-shot weights,0.0,0.0,0.030460307944668065,0.030460307944668065,cuda,2026-12-02T04:43:29+00:00
+runs,B2,ttm__bitfit,fine-tuned weights,0.0,100.0,0.03216300846097712,0.03216300846097712,cuda,2026-12-02T00:52:10+00:00
+runs,B2,ttm__full,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.03216300846097712,0.03216300846097712,cuda,2026-12-02T00:52:16+00:00
+runs,B2,ttm__full_last1y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.03216301274040381,0.03216301274040381,cpu,2026-11-22T02:59:06+00:00
+runs,B2,ttm__full_last2y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.03216301274040381,0.03216301274040381,cpu,2026-11-22T02:47:07+00:00
+runs,B2,ttm__full_last5y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.03216301274040381,0.03216301274040381,cpu,2026-11-22T03:00:12+00:00
+runs,B2,ttm__head,fine-tuned weights,25.0,125.0,0.03216300846097712,0.030517602332642602,cuda,2026-12-02T00:52:02+00:00
+runs,B2,ttm__head_last1y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.03216301274040381,0.03216301274040381,cpu,2026-11-22T02:58:49+00:00
+runs,B2,ttm__head_last2y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.03216301274040381,0.03216301274040381,cpu,2026-11-22T02:46:50+00:00
+runs,B2,ttm__head_last5y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.03216301274040381,0.03216301274040381,cpu,2026-11-22T02:59:55+00:00
+runs,B2,ttm__lpft,zero-shot weights: no training step lowered the validation loss,0.0,200.0,0.03216300846097712,0.03216300846097712,cuda,2026-12-02T00:52:25+00:00
+runs,B2,ttm__zero_shot,zero-shot weights,0.0,0.0,0.03216300846097712,0.03216300846097712,cuda,2026-12-02T00:51:58+00:00
+runs,D1,chronos-bolt__bias_corrected,,,,,,,2026-11-26T17:57:44+00:00
+runs,D1,chronos-bolt__bitfit,fine-tuned weights,150.0,250.0,0.16792935214359858,0.16150859411259738,cuda,2026-11-24T02:58:01+00:00
+runs,D1,chronos-bolt__context_adapted,"context of 1024 steps, chosen on the validation windows (Chapter 3: 2048 steps)",,,0.16792935214359858,0.1654809157957826,,2026-11-24T03:02:58+00:00
+runs,D1,chronos-bolt__dora,fine-tuned weights,150.0,250.0,0.16792935214359858,0.1626729098725204,cuda,2026-11-24T02:59:02+00:00
+runs,D1,chronos-bolt__full,fine-tuned weights,150.0,250.0,0.1679293717924771,0.16326833338555252,cuda,2026-11-26T17:56:07+00:00
+runs,D1,chronos-bolt__full_l2sp,fine-tuned weights,150.0,250.0,0.16792935214359858,0.1645161522541269,cuda,2026-11-24T02:59:57+00:00
+runs,D1,chronos-bolt__full_last1y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.1679293717924771,0.1679293717924771,cuda,2026-11-27T04:26:37+00:00
+runs,D1,chronos-bolt__full_last2y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.1679293717924771,0.1679293717924771,cuda,2026-11-27T04:26:54+00:00
+runs,D1,chronos-bolt__full_last5y,fine-tuned weights,50.0,150.0,0.1679293717924771,0.1637509459815891,cuda,2026-11-27T04:27:18+00:00
+runs,D1,chronos-bolt__full_lr3e-5,fine-tuned weights,50.0,150.0,0.1679293717924771,0.16361279834268747,cuda,2026-11-27T04:32:01+00:00
+runs,D1,chronos-bolt__full_lr3e-6,fine-tuned weights,175.0,275.0,0.1679293717924771,0.1642206294217374,cuda,2026-11-27T04:31:36+00:00
+runs,D1,chronos-bolt__full_replay,,50.0,150.0,,,,2026-11-28T05:49:10+00:00
+runs,D1,chronos-bolt__global,,25.0,125.0,,,,2026-11-28T05:52:24+00:00
+runs,D1,chronos-bolt__head,fine-tuned weights,25.0,125.0,0.16792935214359858,0.16828745658745728,cuda,2026-11-24T02:57:33+00:00
+runs,D1,chronos-bolt__last2,fine-tuned weights,75.0,175.0,0.16792935214359858,0.16694030450868352,cuda,2026-11-24T02:57:43+00:00
+runs,D1,chronos-bolt__lora,fine-tuned weights,150.0,250.0,0.16792935214359858,0.16279244617688576,cuda,2026-11-24T02:58:26+00:00
+runs,D1,chronos-bolt__lora_last1y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.1679293717924771,0.1679293717924771,cuda,2026-11-27T04:27:34+00:00
+runs,D1,chronos-bolt__lora_last2y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.1679293717924771,0.1679293717924771,cuda,2026-11-27T04:27:50+00:00
+runs,D1,chronos-bolt__lora_last5y,fine-tuned weights,75.0,175.0,0.1679293717924771,0.16283779969822287,cuda,2026-11-27T04:28:16+00:00
+runs,D1,chronos-bolt__lora_lr1e-3,fine-tuned weights,25.0,125.0,0.1679293717924771,0.16341636124459757,cuda,2026-11-27T04:34:07+00:00
+runs,D1,chronos-bolt__lora_lr3e-5,fine-tuned weights,250.0,350.0,0.1679293717924771,0.16408159730245803,cuda,2026-11-27T04:33:47+00:00
+runs,D1,chronos-bolt__lora_lr3e-6,fine-tuned weights,400.0,400.0,0.1679293717924771,0.16718201020492787,cuda,2026-11-27T04:32:58+00:00
+runs,D1,chronos-bolt__lora_r2,fine-tuned weights,250.0,350.0,0.1679293717924771,0.16330219556311504,cuda,2026-11-27T04:34:57+00:00
+runs,D1,chronos-bolt__lora_r32,fine-tuned weights,75.0,175.0,0.1679293717924771,0.16177455215917225,cuda,2026-11-27T04:35:23+00:00
+runs,D1,chronos-bolt__lpft,fine-tuned weights,75.0,220.0,0.16792935214359858,0.16811441470661262,cuda,2026-11-24T03:00:11+00:00
+runs,D1,chronos-bolt__wise_ft,,,,,,,
+runs,D1,chronos-bolt__zero_shot,zero-shot weights,0.0,0.0,0.1679293717924771,0.1679293717924771,cuda,2026-11-26T17:55:29+00:00
+runs,D1,chronos2__full,zero-shot weights: the fine-tuned model did not lower the validation WQL,200.0,200.0,0.16408764142824156,0.1645300499153108,cuda,2026-11-24T03:08:29+00:00
+runs,D1,chronos2__lora,zero-shot weights: the fine-tuned model did not lower the validation WQL,175.0,200.0,0.16408764142824156,0.16412119075472528,cuda,2026-11-24T03:05:50+00:00
+runs,D1,chronos2__zero_shot,zero-shot weights,0.0,0.0,0.16408764142824156,0.16408764142824156,cuda,2026-11-24T03:05:01+00:00
+runs,D1,lag-llama__full,zero-shot weights: the fine-tuned model did not lower the validation WQL,50.0,250.0,0.18986050008597094,0.19022394318880065,cuda,2026-11-26T21:28:40+00:00
+runs,D1,lag-llama__full_last1y,zero-shot weights: the fine-tuned model did not lower the validation WQL,50.0,250.0,0.18986050008597094,0.2992589471109646,cuda,2026-11-26T21:30:07+00:00
+runs,D1,lag-llama__full_last2y,zero-shot weights: the fine-tuned model did not lower the validation WQL,150.0,350.0,0.18986050008597094,0.1899963522397215,cuda,2026-11-26T21:30:53+00:00
+runs,D1,lag-llama__full_last5y,zero-shot weights: the fine-tuned model did not lower the validation WQL,50.0,250.0,0.18986050008597094,0.19612998004902593,cuda,2026-11-26T21:31:35+00:00
+runs,D1,lag-llama__zero_shot,zero-shot weights,0.0,0.0,0.18986050008597094,0.18986050008597094,cuda,2026-11-26T21:27:55+00:00
+runs,D1,moirai11__full,fine-tuned weights,50.0,150.0,0.16871981301679978,0.17039231538019858,cuda,2026-11-26T20:47:13+00:00
+runs,D1,moirai11__head,fine-tuned weights,175.0,275.0,0.16871981301679978,0.16148493454326804,cuda,2026-11-26T20:47:30+00:00
+runs,D1,moirai11__zero_shot,zero-shot weights,0.0,0.0,0.16871981301679978,0.16871981301679978,cuda,2026-11-26T20:46:59+00:00
+runs,D1,moment__full,fine-tuned weights,125.0,225.0,,0.21117123402229204,cuda,2026-11-26T20:23:36+00:00
+runs,D1,moment__head,fine-tuned weights,25.0,125.0,,0.24337392904353233,cuda,2026-11-26T20:21:03+00:00
+runs,D1,timesfm25__bitfit,fine-tuned weights,75.0,175.0,0.1666912770070041,0.16576440287625066,cuda,2026-11-26T19:46:17+00:00
+runs,D1,timesfm25__context_adapted,"context of 1024 steps, chosen on the validation windows (Chapter 3: 2048 steps)",,,0.1666912770070041,0.16531135115798756,,2026-11-26T19:47:46+00:00
+runs,D1,timesfm25__lora,fine-tuned weights,75.0,175.0,0.1666912770070041,0.16519681896121083,cuda,2026-11-26T19:44:59+00:00
+runs,D1,timesfm25__zero_shot,zero-shot weights,0.0,0.0,0.1666912770070041,0.1666912770070041,cuda,2026-11-26T19:43:45+00:00
+runs,D1,toto1__full,fine-tuned weights,25.0,125.0,0.17071523248027196,0.16296640916991886,cuda,2026-11-26T21:00:35+00:00
+runs,D1,toto1__zero_shot,zero-shot weights,0.0,0.0,0.17071523248027196,0.17071523248027196,cuda,2026-11-26T21:00:14+00:00
+runs,D1,ttm__bitfit,fine-tuned weights,150.0,250.0,0.21124169698601705,0.20733866310921273,cuda,2026-11-26T20:00:49+00:00
+runs,D1,ttm__full,fine-tuned weights,150.0,250.0,0.21124169698601705,0.20672708323800765,cuda,2026-11-26T20:01:02+00:00
+runs,D1,ttm__full_last1y,fine-tuned weights,25.0,125.0,0.21124169698601705,0.2128839442939187,cuda,2026-11-27T04:28:57+00:00
+runs,D1,ttm__full_last2y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.21124169698601705,0.21124169709396598,cuda,2026-11-27T04:29:05+00:00
+runs,D1,ttm__full_last5y,fine-tuned weights,75.0,175.0,0.21124169698601705,0.20831116021952098,cuda,2026-11-27T04:29:17+00:00
+runs,D1,ttm__head,fine-tuned weights,75.0,175.0,0.21124169698601705,0.20631067243884943,cuda,2026-11-26T20:00:36+00:00
+runs,D1,ttm__head_last1y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.21124169698601705,0.21124169709396598,cuda,2026-11-27T04:28:31+00:00
+runs,D1,ttm__head_last2y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.21124169698601705,0.21124169709396598,cuda,2026-11-27T04:28:37+00:00
+runs,D1,ttm__head_last5y,fine-tuned weights,75.0,175.0,0.21124169698601705,0.2053758915208455,cuda,2026-11-27T04:28:46+00:00
+runs,D1,ttm__lpft,fine-tuned weights,145.0,245.0,0.21124169698601705,0.20890775947123497,cuda,2026-11-26T20:01:13+00:00
+runs,D1,ttm__zero_shot,zero-shot weights,0.0,0.0,0.21124169698601705,0.21124169698601705,cuda,2026-11-26T20:00:30+00:00
+runs,D2,chronos-bolt__residual_adapters,,,,,,,2026-11-28T17:46:27+00:00
+runs,D2,chronos2__lora,fine-tuned weights,200.0,200.0,0.17319599973033903,0.17189960733896165,cuda,2026-11-24T03:07:13+00:00
+runs,D2,chronos2__zero_shot,zero-shot weights,0.0,0.0,0.17319599973033903,0.17319599973033903,cuda,2026-11-24T03:05:04+00:00
+runs,D2,moirai11_cov__full,fine-tuned weights,50.0,150.0,0.26536485748144634,0.1611030706176468,cuda,2026-11-29T02:07:15+00:00
+runs,D2,moirai11_cov__head,fine-tuned weights,400.0,400.0,0.26536485748144634,0.19148692918551385,cuda,2026-11-29T02:08:28+00:00
+runs,D2,moirai11_cov__zero_shot,zero-shot weights,0.0,0.0,0.26536485748144634,0.26536485748144634,cuda,2026-11-29T02:06:22+00:00
+runs,D2,ttm__residual_adapters,,,,,,,2026-11-28T17:46:57+00:00
+runs,D2,ttm_exog__full,fine-tuned weights,150.0,250.0,0.21124169092396858,0.20744373504669253,cuda,2026-11-28T19:44:09+00:00
+runs,D2,ttm_exog__head,fine-tuned weights,100.0,200.0,0.21124169092396858,0.2061770228772116,cuda,2026-11-28T19:43:49+00:00
+runs,D2,ttm_exog__new_layers,fine-tuned weights,100.0,200.0,0.21124169092396858,0.2069747892302649,cuda,2026-11-28T19:43:36+00:00
+runs,D2,ttm_exog__zero_shot,zero-shot weights,0.0,0.0,0.21124169092396858,0.21124169092396858,cuda,2026-11-28T19:43:20+00:00
+runs,D3,chronos-bolt__bias_corrected,,,,,,,2026-11-26T17:58:03+00:00
+runs,D3,chronos-bolt__bitfit,fine-tuned weights,100.0,200.0,0.09667100453592732,0.0780139910356341,cuda,2026-11-24T03:00:42+00:00
+runs,D3,chronos-bolt__context_adapted,"context of 120 steps, chosen on the validation windows (Chapter 3: all rows)",,,0.09667100453592732,0.09031938877069805,,2026-11-24T03:03:06+00:00
+runs,D3,chronos-bolt__dora,fine-tuned weights,125.0,225.0,0.09667100453592732,0.07523315857333164,cuda,2026-11-24T03:01:50+00:00
+runs,D3,chronos-bolt__full,fine-tuned weights,100.0,200.0,0.0966709848683647,0.07731007106934634,cuda,2026-11-26T17:58:03+00:00
+runs,D3,chronos-bolt__full_l2sp,fine-tuned weights,100.0,200.0,0.09667100453592732,0.07438679904062202,cuda,2026-11-24T03:02:30+00:00
+runs,D3,chronos-bolt__full_last10y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.0966709848683647,0.0966709848683647,cuda,2026-11-27T04:29:30+00:00
+runs,D3,chronos-bolt__full_last20y,fine-tuned weights,25.0,125.0,0.0966709848683647,0.09080996748528516,cuda,2026-11-27T04:29:45+00:00
+runs,D3,chronos-bolt__full_lr3e-5,fine-tuned weights,75.0,175.0,0.0966709848683647,0.07929243129841072,cuda,2026-11-27T04:36:23+00:00
+runs,D3,chronos-bolt__full_lr3e-6,fine-tuned weights,275.0,375.0,0.0966709848683647,0.07730747836468005,cuda,2026-11-27T04:36:03+00:00
+runs,D3,chronos-bolt__full_replay,,125.0,225.0,,,,2026-11-28T05:51:08+00:00
+runs,D3,chronos-bolt__head,fine-tuned weights,25.0,125.0,0.09667100453592732,0.08983389254647024,cuda,2026-11-24T03:00:20+00:00
+runs,D3,chronos-bolt__last2,fine-tuned weights,100.0,200.0,0.09667100453592732,0.08673680481330145,cuda,2026-11-24T03:00:29+00:00
+runs,D3,chronos-bolt__lora,fine-tuned weights,250.0,350.0,0.09667100453592732,0.07407547387256427,cuda,2026-11-24T03:01:16+00:00
+runs,D3,chronos-bolt__lora_last10y,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.0966709848683647,0.0966709848683647,cuda,2026-11-27T04:29:59+00:00
+runs,D3,chronos-bolt__lora_last20y,fine-tuned weights,50.0,150.0,0.0966709848683647,0.08628522909578401,cuda,2026-11-27T04:30:18+00:00
+runs,D3,chronos-bolt__lora_lr1e-3,fine-tuned weights,50.0,150.0,0.0966709848683647,0.07897827451535995,cuda,2026-11-27T04:38:15+00:00
+runs,D3,chronos-bolt__lora_lr3e-5,fine-tuned weights,375.0,400.0,0.0966709848683647,0.07988545716307296,cuda,2026-11-27T04:37:56+00:00
+runs,D3,chronos-bolt__lora_lr3e-6,fine-tuned weights,400.0,400.0,0.0966709848683647,0.09415415241474896,cuda,2026-11-27T04:37:09+00:00
+runs,D3,chronos-bolt__lora_r2,fine-tuned weights,325.0,400.0,0.0966709848683647,0.07621670408444518,cuda,2026-11-27T04:39:01+00:00
+runs,D3,chronos-bolt__lora_r32,fine-tuned weights,100.0,200.0,0.0966709848683647,0.07523086653872936,cuda,2026-11-27T04:39:25+00:00
+runs,D3,chronos-bolt__lpft,fine-tuned weights,195.0,295.0,0.09667100453592732,0.07911358727128093,cuda,2026-11-24T03:02:49+00:00
+runs,D3,chronos-bolt__wise_ft,,,,,,,
+runs,D3,chronos-bolt__zero_shot,zero-shot weights,0.0,0.0,0.0966709848683647,0.0966709848683647,cuda,2026-11-26T17:57:45+00:00
+runs,D3,chronos2__full,fine-tuned weights,175.0,200.0,0.10722555026575345,0.09921460585252437,cuda,2026-11-24T03:09:03+00:00
+runs,D3,chronos2__lora,fine-tuned weights,200.0,200.0,0.10722555026575345,0.10513465998323927,cuda,2026-11-24T03:06:31+00:00
+runs,D3,chronos2__zero_shot,zero-shot weights,0.0,0.0,0.10722555026575345,0.10722555026575345,cuda,2026-11-24T03:05:02+00:00
+runs,D3,lag-llama__full,fine-tuned weights,100.0,300.0,0.14387901156105412,0.09320360187749303,cuda,2026-11-26T21:29:25+00:00
+runs,D3,lag-llama__zero_shot,zero-shot weights,0.0,0.0,0.14387901156105412,0.14387901156105412,cuda,2026-11-26T21:28:58+00:00
+runs,D3,moirai11__full,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.10591481595151467,0.10591481595151467,cuda,2026-11-26T20:47:46+00:00
+runs,D3,moirai11__head,fine-tuned weights,100.0,200.0,0.10591481595151467,0.10555262297388687,cuda,2026-11-26T20:48:00+00:00
+runs,D3,moirai11__zero_shot,zero-shot weights,0.0,0.0,0.10591481595151467,0.10591481595151467,cuda,2026-11-26T20:47:32+00:00
+runs,D3,moment__full,fine-tuned weights,150.0,250.0,,0.13211678765566479,cuda,2026-11-26T20:27:59+00:00
+runs,D3,moment__head,fine-tuned weights,125.0,225.0,,0.24770765260077082,cuda,2026-11-26T20:24:17+00:00
+runs,D3,timesfm25__bitfit,fine-tuned weights,50.0,150.0,0.10910309313962668,0.10656295724227985,cuda,2026-11-26T19:47:40+00:00
+runs,D3,timesfm25__context_adapted,"context of 120 steps, chosen on the validation windows (Chapter 3: all rows)",,,0.10910309313962668,0.10044642837202851,,2026-11-26T19:47:51+00:00
+runs,D3,timesfm25__lora,fine-tuned weights,50.0,150.0,0.10910309313962668,0.10716470367853538,cuda,2026-11-26T19:47:04+00:00
+runs,D3,timesfm25__zero_shot,zero-shot weights,0.0,0.0,0.10910309313962668,0.10910309313962668,cuda,2026-11-26T19:46:18+00:00
+runs,D3,toto1__full,fine-tuned weights,50.0,150.0,0.11832760897959664,0.1038139613353548,cuda,2026-11-26T21:01:23+00:00
+runs,D3,toto1__zero_shot,zero-shot weights,0.0,0.0,0.11832760897959664,0.11832761123187,cuda,2026-11-26T21:00:39+00:00
+runs,D3,ttm__bitfit,fine-tuned weights,50.0,150.0,0.13593057101035477,0.10348217118439301,cuda,2026-11-26T20:01:22+00:00
+runs,D3,ttm__full,fine-tuned weights,75.0,175.0,0.13593057101035477,0.10776397255330555,cuda,2026-11-26T20:01:28+00:00
+runs,D3,ttm__full_last10y,fine-tuned weights,175.0,275.0,0.13593057101035477,0.0904995160161156,cuda,2026-11-27T04:30:45+00:00
+runs,D3,ttm__full_last20y,fine-tuned weights,50.0,150.0,0.13593057101035477,0.12377327418607662,cuda,2026-11-27T04:30:52+00:00
+runs,D3,ttm__head,fine-tuned weights,75.0,175.0,0.13593057101035477,0.11696797309375678,cuda,2026-11-26T20:01:18+00:00
+runs,D3,ttm__head_last10y,fine-tuned weights,200.0,300.0,0.13593057101035477,0.09446798971270638,cuda,2026-11-27T04:30:27+00:00
+runs,D3,ttm__head_last20y,fine-tuned weights,25.0,125.0,0.13593057101035477,0.10947367705082897,cuda,2026-11-27T04:30:32+00:00
+runs,D3,ttm__lpft,fine-tuned weights,145.0,245.0,0.13593057101035477,0.10350682009295277,cuda,2026-11-26T20:01:34+00:00
+runs,D3,ttm__zero_shot,zero-shot weights,0.0,0.0,0.13593057101035477,0.13593057101035477,cuda,2026-11-26T20:01:14+00:00
+runs,D4,chronos-bolt__residual_adapters,,,,,,,2026-11-28T17:46:45+00:00
+runs,D4,chronos2__lora,fine-tuned weights,200.0,200.0,0.11484531388486698,0.11328964069677959,cuda,2026-11-24T03:07:54+00:00
+runs,D4,chronos2__zero_shot,zero-shot weights,0.0,0.0,0.11484531388486698,0.11484531388486698,cuda,2026-11-24T03:05:06+00:00
+runs,D4,moirai11_cov__full,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.10629401051535536,0.10629401051535536,cuda,2026-11-29T02:08:53+00:00
+runs,D4,moirai11_cov__head,zero-shot weights: no training step lowered the validation loss,0.0,100.0,0.10629401051535536,0.10629401051535536,cuda,2026-11-29T02:09:05+00:00
+runs,D4,moirai11_cov__zero_shot,zero-shot weights,0.0,0.0,0.10629401051535536,0.10629401051535536,cuda,2026-11-29T02:08:30+00:00
+runs,D4,ttm__residual_adapters,,,,,,,2026-11-28T17:47:02+00:00
+runs,D4,ttm_exog__full,fine-tuned weights,75.0,175.0,0.13593056903194567,0.10509868010391642,cuda,2026-11-28T19:44:30+00:00
+runs,D4,ttm_exog__head,fine-tuned weights,50.0,150.0,0.13593056903194567,0.11557942029122646,cuda,2026-11-28T19:44:23+00:00
+runs,D4,ttm_exog__new_layers,fine-tuned weights,250.0,350.0,0.13593056903194567,0.10204732106567746,cuda,2026-11-28T19:44:18+00:00
+runs,D4,ttm_exog__zero_shot,zero-shot weights,0.0,0.0,0.13593056903194567,0.13593056903194567,cuda,2026-11-28T19:44:11+00:00
+runs_robust,B1,chronos-bolt__full,,0.0,100.0,,,,2026-12-03T01:13:23+00:00
+runs_robust,B1,chronos-bolt__lora,,25.0,125.0,,,,2026-12-03T01:14:01+00:00
+runs_robust,B2,chronos-bolt__bitfit,,0.0,100.0,,,,2026-12-03T01:14:56+00:00
+runs_robust,B2,chronos-bolt__full,,0.0,100.0,,,,2026-12-03T01:14:22+00:00
+runs_robust,D1,chronos-bolt__full,,150.0,250.0,,,,2026-11-28T05:48:01+00:00
+runs_robust,D1,chronos-bolt__full_l2sp,,150.0,250.0,,,,2026-11-28T05:51:58+00:00
+runs_robust,D1,chronos-bolt__lora,,150.0,250.0,,,,2026-11-28T05:48:41+00:00
+runs_robust,D3,chronos-bolt__full,,100.0,200.0,,,,2026-11-28T05:49:49+00:00
+runs_robust,D3,chronos-bolt__lora,,250.0,350.0,,,,2026-11-28T05:50:29+00:00
+runs_own,B1,chronos-bolt__bitfit_own,"the method's own weights: best trained step, no zero-shot fallback (illustration)",100.0,200.0,0.028231822969961722,0.02920183880810982,cuda,2026-11-29T02:39:00+00:00
+runs_own,B1,chronos-bolt__dora_own,"the method's own weights: best trained step, no zero-shot fallback (illustration)",25.0,125.0,0.028231822969961722,0.028031438685146143,cuda,2026-11-29T02:39:29+00:00
+runs_own,B1,chronos-bolt__full_l2sp_own,"the method's own weights: best trained step, no zero-shot fallback (illustration)",50.0,150.0,0.028231822969961722,0.0285551567202396,cuda,2026-11-29T02:39:53+00:00
+runs_own,B1,chronos-bolt__full_own,"the method's own weights: best trained step, no zero-shot fallback (illustration)",50.0,150.0,0.028231822969961722,0.028555461557370744,cuda,2026-11-29T02:39:39+00:00
+runs_own,B1,chronos-bolt__head_own,"the method's own weights: best trained step, no zero-shot fallback (illustration)",125.0,225.0,0.028231822969961722,0.028310202766411108,cuda,2026-11-29T02:38:43+00:00
+runs_own,B1,chronos-bolt__last2_own,"the method's own weights: best trained step, no zero-shot fallback (illustration)",25.0,125.0,0.028231822969961722,0.027898135613404103,cuda,2026-11-29T02:38:49+00:00
+runs_own,B1,chronos-bolt__lora_own,"the method's own weights: best trained step, no zero-shot fallback (illustration)",25.0,125.0,0.028231822969961722,0.028056406988451677,cuda,2026-11-29T02:39:12+00:00
+runs_own,B1,chronos-bolt__lpft_own,"the method's own weights: best trained step, no zero-shot fallback (illustration)",195.0,295.0,0.028231822969961722,0.029386090619805162,cuda,2026-11-29T02:40:08+00:00

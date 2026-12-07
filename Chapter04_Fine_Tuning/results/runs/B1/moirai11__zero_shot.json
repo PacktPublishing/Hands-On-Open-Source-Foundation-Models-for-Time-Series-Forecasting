@@ -1,0 +1,63 @@
+{
+ "strategy": "zero_shot",
+ "spec": {
+  "kind": "none"
+ },
+ "parameters": {
+  "total": 13827528,
+  "trainable": 0,
+  "share_percent": 0.0
+ },
+ "train": {
+  "val_loss_zero_shot": 2.7596487998962402,
+  "best_val_loss": 2.7596487998962402,
+  "best_step": 0,
+  "steps_run": 0,
+  "stopped_early": false,
+  "seconds": 0.0,
+  "peak_mem_mb": 122.9,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 2.7596487998962402,
+    "lr": 0.0
+   }
+  ]
+ },
+ "validation_wql": {
+  "zero_shot": 0.029615826763375562,
+  "fine_tuned": 0.029615826763375562
+ },
+ "kept": "zero-shot weights",
+ "model": "moirai11",
+ "name": "Moirai-1.1",
+ "checkpoint": "Salesforce/moirai-1.1-R-small",
+ "dataset": "B1",
+ "label": "moirai11__zero_shot",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "B1",
+  "grain": "daily",
+  "training rows": "2006-02-08 to 2024-05-02 (4,500)",
+  "validation": "5 x 30 steps, 2024-05-03 to 2024-12-09",
+  "cut (first test day)": "2024-12-10",
+  "rows before the cut": 9063
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 0.3,
+ "n_forecast_rows": 1005,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.4.1+cu121",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-12-02T01:58:13+00:00"
+}

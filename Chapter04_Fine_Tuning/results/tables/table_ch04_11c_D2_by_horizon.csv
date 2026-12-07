@@ -1,0 +1,7 @@
+horizon,MASE · Moirai-1.1 + covariates · zero-shot,MASE · Moirai-1.1 + covariates · full fine-tune,MASE · Moirai-1.1 + covariates · head only,MASE · Seasonal naive,MASE · Naive (RW),RMSE · Moirai-1.1 + covariates · zero-shot,RMSE · Moirai-1.1 + covariates · full fine-tune,RMSE · Moirai-1.1 + covariates · head only,RMSE · Seasonal naive,RMSE · Naive (RW)
+7,0.6422,0.6009,0.515,0.8623,0.769,2.1442,2.2422,1.7673,3.1444,2.5885
+14,0.795,0.7274,0.6717,0.7433,0.5765,2.8877,2.7209,2.4202,2.7311,2.1646
+30,0.9926,0.8543,0.9416,0.897,0.9235,3.5159,3.1694,3.3596,3.4069,3.2969
+60,1.3607,0.8154,1.1897,0.9123,0.8789,4.9134,3.0139,4.1454,3.3785,3.2597
+90,1.5224,0.7529,1.1257,0.8744,1.3223,5.4349,2.8261,4.0747,3.2313,4.719
+mean,1.0626,0.7502,0.8888,0.8578,0.894,3.7792,2.7945,3.1534,3.1784,3.2057

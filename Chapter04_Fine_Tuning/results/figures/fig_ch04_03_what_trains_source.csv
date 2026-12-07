@@ -1,0 +1,4 @@
+,input block,"attention q, k, v, o",QK-norm and query scale,feed-forward,RMSNorm scales,point head,quantile head
+bitfit,0.2126,0.0,66.6667,0.0,100.0,0.0,0.0
+lora,0.0,1.25,0.0,0.0,0.0,0.0,0.0
+full,100.0,100.0,100.0,100.0,100.0,100.0,100.0

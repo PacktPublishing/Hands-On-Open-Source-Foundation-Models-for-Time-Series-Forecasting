@@ -1,0 +1,51 @@
+dataset,model,horizon,MASE change %
+B1,Chronos-Bolt (small),7,-0.197
+B1,Chronos-Bolt (small),14,-1.452
+B1,Chronos-Bolt (small),30,-0.334
+B1,Chronos-Bolt (small),60,-0.528
+B1,Chronos-Bolt (small),90,-1.177
+B1,TimesFM-2.5,7,8.871
+B1,TimesFM-2.5,14,11.694
+B1,TimesFM-2.5,30,9.643
+B1,TimesFM-2.5,60,18.46
+B1,TimesFM-2.5,90,6.948
+B1,MOMENT-1 (small),7,124.443
+B1,MOMENT-1 (small),14,32.02
+B1,MOMENT-1 (small),30,-20.442
+B1,MOMENT-1 (small),60,-12.258
+B1,MOMENT-1 (small),90,-5.779
+B1,Moirai-1.1 (small),7,4.48
+B1,Moirai-1.1 (small),14,21.515
+B1,Moirai-1.1 (small),30,4.424
+B1,Moirai-1.1 (small),60,-5.676
+B1,Moirai-1.1 (small),90,-9.599
+B1,Lag-Llama,7,-26.613
+B1,Lag-Llama,14,-13.981
+B1,Lag-Llama,30,17.047
+B1,Lag-Llama,60,110.198
+B1,Lag-Llama,90,117.123
+B2,Chronos-Bolt (small),7,-14.126
+B2,Chronos-Bolt (small),14,-12.077
+B2,Chronos-Bolt (small),30,-18.769
+B2,Chronos-Bolt (small),60,-9.577
+B2,Chronos-Bolt (small),90,-9.551
+B2,TimesFM-2.5,7,8.147
+B2,TimesFM-2.5,14,-1.146
+B2,TimesFM-2.5,30,-6.176
+B2,TimesFM-2.5,60,-0.581
+B2,TimesFM-2.5,90,-10.011
+B2,TTM-r2,7,-7.618
+B2,TTM-r2,14,0.749
+B2,TTM-r2,30,-3.027
+B2,TTM-r2,60,-0.0
+B2,TTM-r2,90,0.0
+B2,MOMENT-1 (small),7,293.401
+B2,MOMENT-1 (small),14,38.981
+B2,MOMENT-1 (small),30,28.974
+B2,MOMENT-1 (small),60,9.271
+B2,MOMENT-1 (small),90,60.22
+B2,Moirai-1.1 (small),7,72.056
+B2,Moirai-1.1 (small),14,59.393
+B2,Moirai-1.1 (small),30,55.764
+B2,Moirai-1.1 (small),60,31.936
+B2,Moirai-1.1 (small),90,22.335

@@ -1,0 +1,66 @@
+{
+ "strategy": "zero_shot",
+ "spec": {
+  "kind": "none"
+ },
+ "parameters": {
+  "total": 231289280,
+  "trainable": 0,
+  "share_percent": 0.0
+ },
+ "train": {
+  "val_loss_zero_shot": 0.08941332250833511,
+  "best_val_loss": 0.08941332250833511,
+  "best_step": 0,
+  "steps_run": 0,
+  "stopped_early": false,
+  "seconds": 0.3,
+  "peak_mem_mb": 1831.8,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 0.08941332250833511,
+    "lr": 0.0
+   }
+  ]
+ },
+ "validation_wql": {
+  "zero_shot": 0.028966286138518954,
+  "fine_tuned": 0.028966286138518954
+ },
+ "kept": "zero-shot weights",
+ "model": "timesfm25",
+ "name": "TimesFM-2.5",
+ "checkpoint": "google/timesfm-2.5-200m-transformers",
+ "dataset": "B1",
+ "label": "timesfm25__zero_shot",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "B1",
+  "grain": "daily",
+  "training rows": "2006-02-08 to 2024-05-02 (4,500)",
+  "validation": "5 x 30 steps, 2024-05-03 to 2024-12-09",
+  "cut (first test day)": "2024-12-10",
+  "rows before the cut": 9063
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 0.9,
+ "n_forecast_rows": 1005,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-12-01T03:57:46+00:00"
+}

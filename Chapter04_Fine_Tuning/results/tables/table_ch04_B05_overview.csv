@@ -1,0 +1,7 @@
+dataset,model,MASE,RMSE,RMSSE,ME,WQL,coverage_80,MASE vs Naive (RW) %,RMSE vs Naive (RW) %
+B1,MOMENT-1 (small) · head only,11.828,11.9117,7.6723,4.0902,,,19.0142,15.0828
+B1,Naive (RW),9.9383,10.3505,6.6801,2.4103,,,0.0,0.0
+B1,Chronos-Bolt (small),11.2409,11.4546,7.3858,1.76,,,13.1066,10.6668
+B2,MOMENT-1 (small) · head only,6.6309,0.2667,4.8176,0.1075,,,98.2595,82.841
+B2,Naive (RW),3.3446,0.1459,2.6122,0.0524,,,0.0,0.0
+B2,Chronos-Bolt (small),4.1116,0.1755,3.1508,0.0908,,,22.9335,20.2865

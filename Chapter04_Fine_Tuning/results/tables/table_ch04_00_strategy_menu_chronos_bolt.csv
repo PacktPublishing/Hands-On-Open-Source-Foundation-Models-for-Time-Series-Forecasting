@@ -1,0 +1,10 @@
+strategy,trainable weights,share of the network %,note,weights + gradients + optimiser (MB)
+zero_shot,0,0.0,forecasting only,182
+head,2526336,5.2943,,211
+last2,10918016,22.8803,,307
+bitfit,22656,0.0475,,182
+lora,610816,1.2639,,191
+dora,648256,1.3403,,192
+full,47718016,100.0,,728
+full_l2sp,47718016,100.0,,728
+lpft,2526336,5.2943,phase 1 (head); phase 2 trains every weight,211

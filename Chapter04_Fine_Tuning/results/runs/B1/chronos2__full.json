@@ -1,0 +1,100 @@
+{
+ "strategy": "full",
+ "spec": {
+  "kind": "full"
+ },
+ "parameters": {
+  "total": 119477664,
+  "trainable": 119477664,
+  "share_percent": 100.0
+ },
+ "train": {
+  "val_loss_zero_shot": null,
+  "best_val_loss": 3.686666250228882,
+  "best_step": 125,
+  "steps_run": 200,
+  "seconds": 106.4,
+  "peak_mem_mb": null,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 25,
+    "train_loss": 3.3467535400390624,
+    "val_loss": 3.7739734649658203
+   },
+   {
+    "step": 50,
+    "train_loss": 3.5433551025390626,
+    "val_loss": 3.74768328666687
+   },
+   {
+    "step": 75,
+    "train_loss": 3.6077252197265626,
+    "val_loss": 3.7385811805725098
+   },
+   {
+    "step": 100,
+    "train_loss": 3.5000372314453125,
+    "val_loss": 3.715440511703491
+   },
+   {
+    "step": 125,
+    "train_loss": 3.305378112792969,
+    "val_loss": 3.686666250228882
+   },
+   {
+    "step": 150,
+    "train_loss": 3.52775146484375,
+    "val_loss": 3.6942079067230225
+   },
+   {
+    "step": 175,
+    "train_loss": 3.41790771484375,
+    "val_loss": 3.6958858966827393
+   },
+   {
+    "step": 200,
+    "train_loss": 3.6095767211914063,
+    "val_loss": 3.6957359313964844
+   }
+  ],
+  "route": "Chronos2Pipeline.fit"
+ },
+ "validation_wql": {
+  "zero_shot": 0.027974420115349563,
+  "fine_tuned": 0.03061884913611278
+ },
+ "kept": "zero-shot weights: the fine-tuned model did not lower the validation WQL",
+ "model": "chronos2",
+ "name": "Chronos-2",
+ "checkpoint": "amazon/chronos-2",
+ "dataset": "B1",
+ "label": "chronos2__full",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "B1",
+  "grain": "daily",
+  "training rows": "2006-02-08 to 2024-05-02 (4,500)",
+  "validation": "5 x 30 steps, 2024-05-03 to 2024-12-09",
+  "cut (first test day)": "2024-12-10",
+  "rows before the cut": 9063
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 0.4,
+ "n_forecast_rows": 1005,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-12-01T03:32:05+00:00"
+}

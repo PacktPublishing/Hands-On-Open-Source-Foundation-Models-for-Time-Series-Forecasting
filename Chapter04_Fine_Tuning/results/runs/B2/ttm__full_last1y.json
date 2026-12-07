@@ -1,0 +1,176 @@
+{
+  "strategy": "full",
+  "spec": {
+    "kind": "full"
+  },
+  "parameters": {
+    "total": 1605036,
+    "trainable": 1605036,
+    "share_percent": 100.0
+  },
+  "train": {
+    "val_loss_zero_shot": 0.16012853384017944,
+    "best_val_loss": 0.16012853384017944,
+    "best_step": 0,
+    "steps_run": 100,
+    "stopped_early": true,
+    "seconds": 16.5,
+    "peak_mem_mb": 24.6,
+    "amp": "fp32",
+    "curve": [
+      {
+        "step": 0,
+        "train_loss": null,
+        "val_loss": 0.16012853384017944,
+        "lr": 0.0
+      },
+      {
+        "step": 25,
+        "train_loss": 0.18917483627796172,
+        "val_loss": 0.2041957527399063,
+        "lr": 6.500000000000001e-05
+      },
+      {
+        "step": 50,
+        "train_loss": 0.04511121615767479,
+        "val_loss": 0.20094771683216095,
+        "lr": 9.982876141412856e-05
+      },
+      {
+        "step": 75,
+        "train_loss": 0.01896746389567852,
+        "val_loss": 0.22990863025188446,
+        "lr": 9.791726278367022e-05
+      },
+      {
+        "step": 100,
+        "train_loss": 0.012251186892390251,
+        "val_loss": 0.2417982816696167,
+        "lr": 9.397114317029975e-05
+      }
+    ],
+    "branches": {
+      "48": {
+        "val_loss_zero_shot": 0.16012853384017944,
+        "best_val_loss": 0.16012853384017944,
+        "best_step": 0,
+        "steps_run": 100,
+        "stopped_early": true,
+        "seconds": 8.4,
+        "peak_mem_mb": 24.6,
+        "amp": "fp32",
+        "curve": [
+          {
+            "step": 0,
+            "train_loss": null,
+            "val_loss": 0.16012853384017944,
+            "lr": 0.0
+          },
+          {
+            "step": 25,
+            "train_loss": 0.18917483627796172,
+            "val_loss": 0.2041957527399063,
+            "lr": 6.500000000000001e-05
+          },
+          {
+            "step": 50,
+            "train_loss": 0.04511121615767479,
+            "val_loss": 0.20094771683216095,
+            "lr": 9.982876141412856e-05
+          },
+          {
+            "step": 75,
+            "train_loss": 0.01896746389567852,
+            "val_loss": 0.22990863025188446,
+            "lr": 9.791726278367022e-05
+          },
+          {
+            "step": 100,
+            "train_loss": 0.012251186892390251,
+            "val_loss": 0.2417982816696167,
+            "lr": 9.397114317029975e-05
+          }
+        ]
+      },
+      "96": {
+        "val_loss_zero_shot": 0.17440223693847656,
+        "best_val_loss": 0.17440223693847656,
+        "best_step": 0,
+        "steps_run": 100,
+        "stopped_early": true,
+        "seconds": 8.1,
+        "peak_mem_mb": 20.8,
+        "amp": "fp32",
+        "curve": [
+          {
+            "step": 0,
+            "train_loss": null,
+            "val_loss": 0.17440223693847656,
+            "lr": 0.0
+          },
+          {
+            "step": 25,
+            "train_loss": 0.4958345115184784,
+            "val_loss": 0.21570080518722534,
+            "lr": 6.500000000000001e-05
+          },
+          {
+            "step": 50,
+            "train_loss": 0.17411136656999587,
+            "val_loss": 0.3212917745113373,
+            "lr": 9.982876141412856e-05
+          },
+          {
+            "step": 75,
+            "train_loss": 0.07015656366944313,
+            "val_loss": 0.3551124334335327,
+            "lr": 9.791726278367022e-05
+          },
+          {
+            "step": 100,
+            "train_loss": 0.035839499980211256,
+            "val_loss": 0.32040324807167053,
+            "lr": 9.397114317029975e-05
+          }
+        ]
+      }
+    }
+  },
+  "validation_wql": {
+    "zero_shot": 0.03216301274040381,
+    "fine_tuned": 0.03216301274040381
+  },
+  "kept": "zero-shot weights: no training step lowered the validation loss",
+  "model": "ttm",
+  "name": "TTM-r2",
+  "checkpoint": "ibm-granite/granite-timeseries-ttm-r2",
+  "dataset": "B2",
+  "label": "ttm__full_last1y",
+  "mode": "full",
+  "device": "cpu",
+  "protocol": {
+    "dataset": "B2",
+    "grain": "daily",
+    "training rows": "2023-05-04 to 2024-05-06 (252)",
+    "validation": "5 x 30 steps, 2024-05-07 to 2024-12-11",
+    "cut (first test day)": "2024-12-12",
+    "rows before the cut": 9550
+  },
+  "covariates": {
+    "known_future": [],
+    "past_only": []
+  },
+  "forecast_seconds": 0.1,
+  "n_forecast_rows": 5025,
+  "nan_forecasts": 0,
+  "versions": {
+    "python": "3.12.3",
+    "torch": "2.11.0+cpu",
+    "transformers": "5.20.0",
+    "peft": "0.22.0",
+    "chronos": "2.3.2",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3"
+  },
+  "finished_utc": "2026-11-22T02:59:06+00:00"
+}

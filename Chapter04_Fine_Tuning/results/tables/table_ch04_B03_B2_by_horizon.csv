@@ -1,0 +1,7 @@
+horizon,MASE · TimesFM-2.5 · zero-shot,MASE · TimesFM-2.5 · LoRA,"MASE · TimesFM-2.5 · zero-shot, context chosen on validation",MASE · Naive (RW),RMSE · TimesFM-2.5 · zero-shot,RMSE · TimesFM-2.5 · LoRA,"RMSE · TimesFM-2.5 · zero-shot, context chosen on validation",RMSE · Naive (RW)
+7,1.9237,1.9096,2.0805,1.9822,0.0805,0.0798,0.0871,0.0832
+14,2.6526,2.6424,2.6221,2.5568,0.1103,0.1098,0.1096,0.1063
+30,4.018,3.99,3.7698,3.7501,0.1801,0.1789,0.1696,0.1687
+60,4.5019,4.4718,4.4758,4.1612,0.2017,0.2002,0.1957,0.1859
+90,5.568,5.4869,5.0106,4.2726,0.2333,0.2301,0.2123,0.1854
+mean,3.7328,3.7001,3.5918,3.3446,0.1612,0.1598,0.1549,0.1459

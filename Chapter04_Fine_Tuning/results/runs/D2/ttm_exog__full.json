@@ -1,0 +1,274 @@
+{
+ "strategy": "full",
+ "spec": {
+  "kind": "full"
+ },
+ "parameters": {
+  "total": 1614162,
+  "trainable": 1614162,
+  "share_percent": 100.0
+ },
+ "train": {
+  "val_loss_zero_shot": 0.3361377418041229,
+  "best_val_loss": 0.2995566427707672,
+  "best_step": 150,
+  "steps_run": 250,
+  "stopped_early": true,
+  "seconds": 18.9,
+  "peak_mem_mb": 461.1,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 0.3361377418041229,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 0.2994289040565491,
+    "val_loss": 0.31801241636276245,
+    "lr": 6.500000000000001e-05
+   },
+   {
+    "step": 50,
+    "train_loss": 0.2990020191669464,
+    "val_loss": 0.30733099579811096,
+    "lr": 9.982876141412856e-05
+   },
+   {
+    "step": 75,
+    "train_loss": 0.2886029815673828,
+    "val_loss": 0.3019677400588989,
+    "lr": 9.791726278367022e-05
+   },
+   {
+    "step": 100,
+    "train_loss": 0.28589698135852815,
+    "val_loss": 0.3116023540496826,
+    "lr": 9.397114317029975e-05
+   },
+   {
+    "step": 125,
+    "train_loss": 0.2846523779630661,
+    "val_loss": 0.3031911849975586,
+    "lr": 8.817748015645558e-05
+   },
+   {
+    "step": 150,
+    "train_loss": 0.2877581757307053,
+    "val_loss": 0.2995566427707672,
+    "lr": 8.081093963579707e-05
+   },
+   {
+    "step": 175,
+    "train_loss": 0.27779524922370913,
+    "val_loss": 0.3113449811935425,
+    "lr": 7.222075445642904e-05
+   },
+   {
+    "step": 200,
+    "train_loss": 0.28239950180053713,
+    "val_loss": 0.3179130554199219,
+    "lr": 6.281416799501188e-05
+   },
+   {
+    "step": 225,
+    "train_loss": 0.27323842108249663,
+    "val_loss": 0.3107496500015259,
+    "lr": 5.303712756855988e-05
+   },
+   {
+    "step": 250,
+    "train_loss": 0.2684939658641815,
+    "val_loss": 0.31598395109176636,
+    "lr": 4.3353142970386564e-05
+   }
+  ],
+  "branches": {
+   "48": {
+    "val_loss_zero_shot": 0.3361377418041229,
+    "best_val_loss": 0.2995566427707672,
+    "best_step": 150,
+    "steps_run": 250,
+    "stopped_early": true,
+    "seconds": 11.7,
+    "peak_mem_mb": 461.1,
+    "amp": "fp32",
+    "curve": [
+     {
+      "step": 0,
+      "train_loss": null,
+      "val_loss": 0.3361377418041229,
+      "lr": 0.0
+     },
+     {
+      "step": 25,
+      "train_loss": 0.2994289040565491,
+      "val_loss": 0.31801241636276245,
+      "lr": 6.500000000000001e-05
+     },
+     {
+      "step": 50,
+      "train_loss": 0.2990020191669464,
+      "val_loss": 0.30733099579811096,
+      "lr": 9.982876141412856e-05
+     },
+     {
+      "step": 75,
+      "train_loss": 0.2886029815673828,
+      "val_loss": 0.3019677400588989,
+      "lr": 9.791726278367022e-05
+     },
+     {
+      "step": 100,
+      "train_loss": 0.28589698135852815,
+      "val_loss": 0.3116023540496826,
+      "lr": 9.397114317029975e-05
+     },
+     {
+      "step": 125,
+      "train_loss": 0.2846523779630661,
+      "val_loss": 0.3031911849975586,
+      "lr": 8.817748015645558e-05
+     },
+     {
+      "step": 150,
+      "train_loss": 0.2877581757307053,
+      "val_loss": 0.2995566427707672,
+      "lr": 8.081093963579707e-05
+     },
+     {
+      "step": 175,
+      "train_loss": 0.27779524922370913,
+      "val_loss": 0.3113449811935425,
+      "lr": 7.222075445642904e-05
+     },
+     {
+      "step": 200,
+      "train_loss": 0.28239950180053713,
+      "val_loss": 0.3179130554199219,
+      "lr": 6.281416799501188e-05
+     },
+     {
+      "step": 225,
+      "train_loss": 0.27323842108249663,
+      "val_loss": 0.3107496500015259,
+      "lr": 5.303712756855988e-05
+     },
+     {
+      "step": 250,
+      "train_loss": 0.2684939658641815,
+      "val_loss": 0.31598395109176636,
+      "lr": 4.3353142970386564e-05
+     }
+    ]
+   },
+   "96": {
+    "val_loss_zero_shot": 0.34890487790107727,
+    "best_val_loss": 0.32052546739578247,
+    "best_step": 50,
+    "steps_run": 150,
+    "stopped_early": true,
+    "seconds": 7.2,
+    "peak_mem_mb": 426.6,
+    "amp": "fp32",
+    "curve": [
+     {
+      "step": 0,
+      "train_loss": null,
+      "val_loss": 0.34890487790107727,
+      "lr": 0.0
+     },
+     {
+      "step": 25,
+      "train_loss": 0.32463968157768247,
+      "val_loss": 0.329287052154541,
+      "lr": 6.500000000000001e-05
+     },
+     {
+      "step": 50,
+      "train_loss": 0.31627004981040957,
+      "val_loss": 0.32052546739578247,
+      "lr": 9.982876141412856e-05
+     },
+     {
+      "step": 75,
+      "train_loss": 0.3129388964176178,
+      "val_loss": 0.32470157742500305,
+      "lr": 9.791726278367022e-05
+     },
+     {
+      "step": 100,
+      "train_loss": 0.30131558179855344,
+      "val_loss": 0.34981390833854675,
+      "lr": 9.397114317029975e-05
+     },
+     {
+      "step": 125,
+      "train_loss": 0.30291435062885286,
+      "val_loss": 0.3289822041988373,
+      "lr": 8.817748015645558e-05
+     },
+     {
+      "step": 150,
+      "train_loss": 0.3026296293735504,
+      "val_loss": 0.347438782453537,
+      "lr": 8.081093963579707e-05
+     }
+    ]
+   }
+  }
+ },
+ "validation_wql": {
+  "zero_shot": 0.21124169092396858,
+  "fine_tuned": 0.20744373504669253
+ },
+ "kept": "fine-tuned weights",
+ "model": "ttm_exog",
+ "name": "TTM-r2 with exogenous mixing",
+ "checkpoint": "ibm-granite/granite-timeseries-ttm-r2",
+ "dataset": "D2",
+ "label": "ttm_exog__full",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "D2",
+  "grain": "daily",
+  "training rows": "2012-10-14 to 2025-02-07 (4,500)",
+  "validation": "5 x 30 steps, 2025-02-08 to 2025-07-07",
+  "cut (first test day)": "2025-07-08",
+  "rows before the cut": 9550
+ },
+ "covariates": {
+  "known_future": [
+   "fourier_sin_1",
+   "fourier_cos_1",
+   "fourier_sin_2",
+   "fourier_cos_2",
+   "daylength_h"
+  ],
+  "past_only": [
+   "wav_d1_2",
+   "wav_d3_4",
+   "wav_d5_6",
+   "wav_d7_8",
+   "wav_s8",
+   "nao",
+   "ao"
+  ]
+ },
+ "forecast_seconds": 0.1,
+ "n_forecast_rows": 1005,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-11-28T19:44:09+00:00"
+}

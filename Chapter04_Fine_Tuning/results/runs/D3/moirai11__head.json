@@ -1,0 +1,113 @@
+{
+ "strategy": "head",
+ "spec": {
+  "kind": "head"
+ },
+ "parameters": {
+  "strategy": "head",
+  "total": 13827528,
+  "trainable": 2956800,
+  "share_percent": 21.3834
+ },
+ "train": {
+  "val_loss_zero_shot": 40.598899841308594,
+  "best_val_loss": 40.54969787597656,
+  "best_step": 100,
+  "steps_run": 200,
+  "stopped_early": true,
+  "seconds": 12.6,
+  "peak_mem_mb": 249.6,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 40.598899841308594,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 39.700616607666014,
+    "val_loss": 40.977638244628906,
+    "lr": 0.0006500000000000001
+   },
+   {
+    "step": 50,
+    "train_loss": 39.13678009033203,
+    "val_loss": 41.006263732910156,
+    "lr": 0.0009982876141412856
+   },
+   {
+    "step": 75,
+    "train_loss": 38.94093734741211,
+    "val_loss": 41.31934356689453,
+    "lr": 0.000979172627836702
+   },
+   {
+    "step": 100,
+    "train_loss": 38.842342681884766,
+    "val_loss": 40.54969787597656,
+    "lr": 0.0009397114317029974
+   },
+   {
+    "step": 125,
+    "train_loss": 38.57259292602539,
+    "val_loss": 40.71519470214844,
+    "lr": 0.0008817748015645558
+   },
+   {
+    "step": 150,
+    "train_loss": 38.395189666748045,
+    "val_loss": 40.71628952026367,
+    "lr": 0.0008081093963579707
+   },
+   {
+    "step": 175,
+    "train_loss": 38.30391708374023,
+    "val_loss": 40.849769592285156,
+    "lr": 0.0007222075445642904
+   },
+   {
+    "step": 200,
+    "train_loss": 38.081474609375,
+    "val_loss": 40.7411003112793,
+    "lr": 0.0006281416799501187
+   }
+  ]
+ },
+ "learning_rate": 0.001,
+ "validation_wql": {
+  "zero_shot": 0.10591481595151467,
+  "fine_tuned": 0.10555262297388687
+ },
+ "kept": "fine-tuned weights",
+ "model": "moirai11",
+ "name": "Moirai-1.1",
+ "checkpoint": "Salesforce/moirai-1.1-R-small",
+ "dataset": "D3",
+ "label": "moirai11__head",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "D3",
+  "grain": "monthly",
+  "training rows": "1982-01-01 to 2020-07-01 (463)",
+  "validation": "3 x 12 steps, 2020-08-01 to 2023-07-01",
+  "cut (first test day)": "2023-08-01",
+  "rows before the cut": 499
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 0.2,
+ "n_forecast_rows": 570,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.4.1+cu121",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-11-26T20:48:00+00:00"
+}

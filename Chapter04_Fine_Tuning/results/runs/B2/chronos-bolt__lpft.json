@@ -1,0 +1,206 @@
+{
+ "strategy": "lpft",
+ "spec": {
+  "kind": "lpft",
+  "head_share": 0.3
+ },
+ "parameters": {
+  "strategy": "full",
+  "total": 47718016,
+  "trainable": 47718016,
+  "share_percent": 100.0
+ },
+ "train": {
+  "val_loss_zero_shot": 2.475229024887085,
+  "best_val_loss": 2.475229024887085,
+  "best_step": 0,
+  "steps_run": 200,
+  "stopped_early": true,
+  "seconds": 20.6,
+  "peak_mem_mb": 1606.1,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 2.475229024887085,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 23.1992858505249,
+    "val_loss": 3.790593147277832,
+    "lr": 0.0009682063859020701
+   },
+   {
+    "step": 50,
+    "train_loss": 23.60188129425049,
+    "val_loss": 2.8168976306915283,
+    "lr": 0.000751959631090208
+   },
+   {
+    "step": 75,
+    "train_loss": 21.777987174987793,
+    "val_loss": 2.8182027339935303,
+    "lr": 0.0004335314297038656
+   },
+   {
+    "step": 100,
+    "train_loss": 19.796484031677245,
+    "val_loss": 2.5933847427368164,
+    "lr": 0.00017403048486417869
+   },
+   {
+    "step": 125,
+    "train_loss": 21.60407527923584,
+    "val_loss": 2.6533303260803223,
+    "lr": 9.285714285714288e-06
+   },
+   {
+    "step": 150,
+    "train_loss": 20.007650451660155,
+    "val_loss": 2.707146167755127,
+    "lr": 9.831809111275055e-06
+   },
+   {
+    "step": 175,
+    "train_loss": 20.146139869689943,
+    "val_loss": 2.671077013015747,
+    "lr": 9.24938692485602e-06
+   },
+   {
+    "step": 200,
+    "train_loss": 19.90557529449463,
+    "val_loss": 2.6845226287841797,
+    "lr": 8.305704108364301e-06
+   }
+  ]
+ },
+ "phases": {
+  "head": {
+   "val_loss_zero_shot": 2.475229024887085,
+   "best_val_loss": 2.475229024887085,
+   "best_step": 0,
+   "steps_run": 100,
+   "stopped_early": true,
+   "seconds": 5.4,
+   "peak_mem_mb": 517.6,
+   "amp": "fp32",
+   "curve": [
+    {
+     "step": 0,
+     "train_loss": null,
+     "val_loss": 2.475229024887085,
+     "lr": 0.0
+    },
+    {
+     "step": 25,
+     "train_loss": 23.1992858505249,
+     "val_loss": 3.790593147277832,
+     "lr": 0.0009682063859020701
+    },
+    {
+     "step": 50,
+     "train_loss": 23.60188129425049,
+     "val_loss": 2.8168976306915283,
+     "lr": 0.000751959631090208
+    },
+    {
+     "step": 75,
+     "train_loss": 21.777987174987793,
+     "val_loss": 2.8182027339935303,
+     "lr": 0.0004335314297038656
+    },
+    {
+     "step": 100,
+     "train_loss": 19.796484031677245,
+     "val_loss": 2.5933847427368164,
+     "lr": 0.00017403048486417869
+    }
+   ]
+  },
+  "all": {
+   "val_loss_zero_shot": 2.475229024887085,
+   "best_val_loss": 2.475229024887085,
+   "best_step": 0,
+   "steps_run": 100,
+   "stopped_early": true,
+   "seconds": 15.2,
+   "peak_mem_mb": 1606.1,
+   "amp": "fp32",
+   "curve": [
+    {
+     "step": 0,
+     "train_loss": null,
+     "val_loss": 2.475229024887085,
+     "lr": 0.0
+    },
+    {
+     "step": 25,
+     "train_loss": 21.60407527923584,
+     "val_loss": 2.6533303260803223,
+     "lr": 9.285714285714288e-06
+    },
+    {
+     "step": 50,
+     "train_loss": 20.007650451660155,
+     "val_loss": 2.707146167755127,
+     "lr": 9.831809111275055e-06
+    },
+    {
+     "step": 75,
+     "train_loss": 20.146139869689943,
+     "val_loss": 2.671077013015747,
+     "lr": 9.24938692485602e-06
+    },
+    {
+     "step": 100,
+     "train_loss": 19.90557529449463,
+     "val_loss": 2.6845226287841797,
+     "lr": 8.305704108364301e-06
+    }
+   ]
+  }
+ },
+ "learning_rate": {
+  "head": 0.001,
+  "all": 1e-05
+ },
+ "validation_wql": {
+  "zero_shot": 0.02837977509626552,
+  "fine_tuned": 0.02837977509626552
+ },
+ "kept": "zero-shot weights: no training step lowered the validation loss",
+ "model": "chronos-bolt",
+ "name": "Chronos-Bolt",
+ "checkpoint": "amazon/chronos-bolt-small",
+ "dataset": "B2",
+ "label": "chronos-bolt__lpft",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "B2",
+  "grain": "daily",
+  "training rows": "2006-05-15 to 2024-05-06 (4,500)",
+  "validation": "5 x 30 steps, 2024-05-07 to 2024-12-11",
+  "cut (first test day)": "2024-12-12",
+  "rows before the cut": 9550
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 0.7,
+ "n_forecast_rows": 5025,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-12-01T03:27:56+00:00"
+}

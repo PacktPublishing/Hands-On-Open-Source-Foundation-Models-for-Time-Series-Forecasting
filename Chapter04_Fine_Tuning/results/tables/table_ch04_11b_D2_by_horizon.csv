@@ -1,0 +1,7 @@
+horizon,MASE · TTM-r2 + covariates · zero-shot,MASE · TTM-r2 + covariates · new mixing layers only,MASE · TTM-r2 + covariates · head only,MASE · TTM-r2 + covariates · full fine-tune,MASE · Seasonal naive,MASE · Naive (RW),RMSE · TTM-r2 + covariates · zero-shot,RMSE · TTM-r2 + covariates · new mixing layers only,RMSE · TTM-r2 + covariates · head only,RMSE · TTM-r2 + covariates · full fine-tune,RMSE · Seasonal naive,RMSE · Naive (RW)
+7,0.5097,0.517,0.5231,0.5011,0.8623,0.769,1.8928,1.9359,1.8353,1.8231,3.1444,2.5885
+14,0.5703,0.5735,0.5636,0.5612,0.7433,0.5765,2.1681,2.1606,2.0769,2.1211,2.7311,2.1646
+30,0.8033,0.7594,0.7867,0.7798,0.897,0.9235,2.9654,2.7977,2.8697,2.8294,3.4069,3.2969
+60,0.775,0.7326,0.7248,0.7563,0.9123,0.8789,2.8702,2.7169,2.7031,2.809,3.3785,3.2597
+90,0.7197,0.685,0.7045,0.7037,0.8744,1.3223,2.701,2.566,2.6126,2.6378,3.2313,4.719
+mean,0.6756,0.6535,0.6605,0.6604,0.8578,0.894,2.5195,2.4354,2.4195,2.4441,3.1784,3.2057

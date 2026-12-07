@@ -1,0 +1,182 @@
+{
+ "strategy": "head",
+ "spec": {
+  "kind": "head"
+ },
+ "parameters": {
+  "total": 1605036,
+  "trainable": 536514,
+  "share_percent": 33.4269
+ },
+ "train": {
+  "val_loss_zero_shot": 0.2196391224861145,
+  "best_val_loss": 0.2196391224861145,
+  "best_step": 0,
+  "steps_run": 100,
+  "stopped_early": true,
+  "seconds": 4.8,
+  "peak_mem_mb": 35.4,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 0.2196391224861145,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 0.7149220371246338,
+    "val_loss": 0.2960888743400574,
+    "lr": 0.0006500000000000001
+   },
+   {
+    "step": 50,
+    "train_loss": 0.6413275218009948,
+    "val_loss": 0.35971349477767944,
+    "lr": 0.0009982876141412856
+   },
+   {
+    "step": 75,
+    "train_loss": 0.5122091603279114,
+    "val_loss": 0.725450873374939,
+    "lr": 0.000979172627836702
+   },
+   {
+    "step": 100,
+    "train_loss": 0.5905458021163941,
+    "val_loss": 0.5710843801498413,
+    "lr": 0.0009397114317029974
+   }
+  ],
+  "branches": {
+   "48": {
+    "val_loss_zero_shot": 0.2196391224861145,
+    "best_val_loss": 0.2196391224861145,
+    "best_step": 0,
+    "steps_run": 100,
+    "stopped_early": true,
+    "seconds": 3.0,
+    "peak_mem_mb": 35.4,
+    "amp": "fp32",
+    "curve": [
+     {
+      "step": 0,
+      "train_loss": null,
+      "val_loss": 0.2196391224861145,
+      "lr": 0.0
+     },
+     {
+      "step": 25,
+      "train_loss": 0.7149220371246338,
+      "val_loss": 0.2960888743400574,
+      "lr": 0.0006500000000000001
+     },
+     {
+      "step": 50,
+      "train_loss": 0.6413275218009948,
+      "val_loss": 0.35971349477767944,
+      "lr": 0.0009982876141412856
+     },
+     {
+      "step": 75,
+      "train_loss": 0.5122091603279114,
+      "val_loss": 0.725450873374939,
+      "lr": 0.000979172627836702
+     },
+     {
+      "step": 100,
+      "train_loss": 0.5905458021163941,
+      "val_loss": 0.5710843801498413,
+      "lr": 0.0009397114317029974
+     }
+    ]
+   },
+   "96": {
+    "val_loss_zero_shot": 0.3305865526199341,
+    "best_val_loss": 0.23211944103240967,
+    "best_step": 25,
+    "steps_run": 125,
+    "stopped_early": true,
+    "seconds": 1.8,
+    "peak_mem_mb": 38.5,
+    "amp": "fp32",
+    "curve": [
+     {
+      "step": 0,
+      "train_loss": null,
+      "val_loss": 0.3305865526199341,
+      "lr": 0.0
+     },
+     {
+      "step": 25,
+      "train_loss": 1.5263111877441407,
+      "val_loss": 0.23211944103240967,
+      "lr": 0.0006500000000000001
+     },
+     {
+      "step": 50,
+      "train_loss": 1.3343083739280701,
+      "val_loss": 0.3043215870857239,
+      "lr": 0.0009982876141412856
+     },
+     {
+      "step": 75,
+      "train_loss": 1.3387771844863892,
+      "val_loss": 0.4258655309677124,
+      "lr": 0.000979172627836702
+     },
+     {
+      "step": 100,
+      "train_loss": 1.2194797134399413,
+      "val_loss": 0.37131941318511963,
+      "lr": 0.0009397114317029974
+     },
+     {
+      "step": 125,
+      "train_loss": 1.2726262140274047,
+      "val_loss": 0.3577629029750824,
+      "lr": 0.0008817748015645558
+     }
+    ]
+   }
+  }
+ },
+ "validation_wql": {
+  "zero_shot": 0.03468117892926772,
+  "fine_tuned": 0.03468118240049388
+ },
+ "kept": "fine-tuned weights",
+ "model": "ttm",
+ "name": "TTM-r2",
+ "checkpoint": "ibm-granite/granite-timeseries-ttm-r2",
+ "dataset": "B1",
+ "label": "ttm__head",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "B1",
+  "grain": "daily",
+  "training rows": "2006-02-08 to 2024-05-02 (4,500)",
+  "validation": "5 x 30 steps, 2024-05-03 to 2024-12-09",
+  "cut (first test day)": "2024-12-10",
+  "rows before the cut": 9063
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 0.0,
+ "n_forecast_rows": 1005,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-12-02T00:51:30+00:00"
+}

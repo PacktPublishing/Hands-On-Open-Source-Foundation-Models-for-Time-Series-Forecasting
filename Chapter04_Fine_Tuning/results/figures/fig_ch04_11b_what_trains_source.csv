@@ -1,0 +1,4 @@
+,backbone,decoder,decoder channel mixing (new),head,forecast channel mixer (new)
+new_layers,0.0,0.0,100.0,0.0,100.0
+head,0.0,100.0,100.0,100.0,100.0
+full,100.0,100.0,100.0,100.0,100.0

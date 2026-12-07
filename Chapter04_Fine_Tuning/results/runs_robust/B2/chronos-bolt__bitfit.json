@@ -1,0 +1,109 @@
+{
+ "strategy": "bitfit",
+ "spec": {
+  "kind": "bitfit"
+ },
+ "parameters": {
+  "strategy": "bitfit",
+  "total": 47718016,
+  "trainable": 22656,
+  "share_percent": 0.0475
+ },
+ "train": {
+  "val_loss_zero_shot": 2.475229024887085,
+  "best_val_loss": 2.475229024887085,
+  "best_step": 0,
+  "steps_run": 100,
+  "stopped_early": true,
+  "seconds": 10.2,
+  "peak_mem_mb": 1033.3,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 2.475229024887085,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 23.00734073638916,
+    "val_loss": 2.598388195037842,
+    "lr": 0.0006500000000000001
+   },
+   {
+    "step": 50,
+    "train_loss": 23.53017864227295,
+    "val_loss": 2.6108109951019287,
+    "lr": 0.0009982876141412856
+   },
+   {
+    "step": 75,
+    "train_loss": 21.838148078918458,
+    "val_loss": 2.498380422592163,
+    "lr": 0.000979172627836702
+   },
+   {
+    "step": 100,
+    "train_loss": 19.71920227050781,
+    "val_loss": 2.6267125606536865,
+    "lr": 0.0009397114317029974
+   }
+  ]
+ },
+ "learning_rate": 0.001,
+ "model": "chronos-bolt",
+ "name": "Chronos-Bolt",
+ "label": "chronos-bolt__bitfit",
+ "trained_on": [
+  "B2"
+ ],
+ "mode": "full",
+ "replay": null,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "max_abs_difference_to_stored_run": 8.881784197001252e-16,
+ "wise_ft": {
+  "grid": [
+   {
+    "alpha": 0.0,
+    "validation_score": 0.02837977509626552,
+    "label": "chronos-bolt__wise_a000"
+   },
+   {
+    "alpha": 0.25,
+    "validation_score": 0.02837977509626552,
+    "label": "chronos-bolt__wise_a025"
+   },
+   {
+    "alpha": 0.5,
+    "validation_score": 0.02837977509626552,
+    "label": "chronos-bolt__wise_a050"
+   },
+   {
+    "alpha": 0.75,
+    "validation_score": 0.02837977509626552,
+    "label": "chronos-bolt__wise_a075"
+   },
+   {
+    "alpha": 1.0,
+    "validation_score": 0.02837977509626552,
+    "label": "chronos-bolt__wise_a100"
+   }
+  ],
+  "chosen_alpha": 0.0
+ },
+ "score_on": [
+  "D1",
+  "D3",
+  "B1"
+ ],
+ "finished_utc": "2026-12-03T01:14:56+00:00"
+}

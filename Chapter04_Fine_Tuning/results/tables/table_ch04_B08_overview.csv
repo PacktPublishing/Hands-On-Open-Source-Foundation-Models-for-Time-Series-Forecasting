@@ -1,0 +1,5 @@
+dataset,model,MASE,RMSE,RMSSE,ME,WQL,coverage_80,MASE vs Lag-Llama · zero-shot %,RMSE vs Lag-Llama · zero-shot %
+B1,Lag-Llama · zero-shot,10.7338,10.8706,7.0119,3.223,0.0888,0.7411,0.0,0.0
+B1,Lag-Llama · full fine-tune,16.2461,16.1882,10.4815,2.5338,0.1488,0.3042,51.3548,48.9177
+B2,Lag-Llama · zero-shot,14.6465,0.5703,10.497,0.4464,0.1012,0.3954,0.0,0.0
+B2,Lag-Llama · full fine-tune,14.6465,0.5703,10.497,0.4464,0.1012,0.3954,0.0,0.0

@@ -1,0 +1,17 @@
+dataset,model,runs,"training seconds, median","training seconds, longest run","memory growth MB, largest"
+D1,Chronos-Bolt (small),8,18.6,35.3,1919.0
+D1,Chronos-2,2,36.25,41.7,
+D1,Lag-Llama,1,15.0,15.0,
+D1,Moirai-1.1 (small),2,13.55,14.4,459.3
+D1,MOMENT-1 (small),2,84.55,143.4,973.7
+D1,TimesFM-2.5,2,74.0,75.5,3599.4
+D1,Toto-1.0,1,15.4,15.4,4081.3
+D1,TTM-r2,4,11.05,11.5,64.1
+D3,Chronos-Bolt (small),8,17.5,31.4,1612.2
+D3,Chronos-2,2,34.8,39.1,
+D3,Lag-Llama,1,13.7,13.7,
+D3,Moirai-1.1 (small),2,12.399999999999999,12.6,1037.4
+D3,MOMENT-1 (small),2,124.0,213.6,819.9
+D3,TimesFM-2.5,2,39.650000000000006,44.2,2602.1
+D3,Toto-1.0,1,39.2,39.2,4079.1
+D3,TTM-r2,4,4.1,5.3,64.1

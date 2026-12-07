@@ -1,0 +1,117 @@
+{
+ "strategy": "last2",
+ "spec": {
+  "kind": "last_k",
+  "k": 2
+ },
+ "parameters": {
+  "strategy": "last_k",
+  "total": 47718016,
+  "trainable": 10918016,
+  "share_percent": 22.8803
+ },
+ "train": {
+  "val_loss_zero_shot": 4.210009574890137,
+  "best_val_loss": 3.796769380569458,
+  "best_step": 100,
+  "steps_run": 200,
+  "stopped_early": true,
+  "seconds": 7.8,
+  "peak_mem_mb": 595.4,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 4.210009574890137,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 22.3165433883667,
+    "val_loss": 3.9954967498779297,
+    "lr": 1.95e-05
+   },
+   {
+    "step": 50,
+    "train_loss": 22.77742588043213,
+    "val_loss": 3.81835675239563,
+    "lr": 2.9948628424238566e-05
+   },
+   {
+    "step": 75,
+    "train_loss": 21.202719078063964,
+    "val_loss": 4.545040130615234,
+    "lr": 2.9375178835101065e-05
+   },
+   {
+    "step": 100,
+    "train_loss": 19.295537757873536,
+    "val_loss": 3.796769380569458,
+    "lr": 2.8191342951089922e-05
+   },
+   {
+    "step": 125,
+    "train_loss": 18.91010585784912,
+    "val_loss": 4.367071628570557,
+    "lr": 2.6453244046936674e-05
+   },
+   {
+    "step": 150,
+    "train_loss": 17.27072021484375,
+    "val_loss": 4.262442111968994,
+    "lr": 2.4243281890739122e-05
+   },
+   {
+    "step": 175,
+    "train_loss": 17.075185661315917,
+    "val_loss": 4.817537784576416,
+    "lr": 2.166622633692871e-05
+   },
+   {
+    "step": 200,
+    "train_loss": 16.97892036437988,
+    "val_loss": 4.079160690307617,
+    "lr": 1.8844250398503562e-05
+   }
+  ]
+ },
+ "learning_rate": 3e-05,
+ "validation_wql": {
+  "zero_shot": 0.09667100453592732,
+  "fine_tuned": 0.08673680481330145
+ },
+ "kept": "fine-tuned weights",
+ "model": "chronos-bolt",
+ "name": "Chronos-Bolt",
+ "checkpoint": "amazon/chronos-bolt-small",
+ "dataset": "D3",
+ "label": "chronos-bolt__last2",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "D3",
+  "grain": "monthly",
+  "training rows": "1982-01-01 to 2020-07-01 (463)",
+  "validation": "3 x 12 steps, 2020-08-01 to 2023-07-01",
+  "cut (first test day)": "2023-08-01",
+  "rows before the cut": 499
+ },
+ "covariates": {
+  "known_future": [],
+  "past_only": []
+ },
+ "forecast_seconds": 0.1,
+ "n_forecast_rows": 570,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.20.0",
+  "peft": "0.22.0",
+  "chronos": "2.3.2",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-11-24T03:00:29+00:00"
+}

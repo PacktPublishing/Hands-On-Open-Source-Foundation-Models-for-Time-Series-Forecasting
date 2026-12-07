@@ -1,0 +1,175 @@
+{
+ "strategy": "head",
+ "spec": {
+  "kind": "head"
+ },
+ "parameters": {
+  "strategy": "head",
+  "total": 13827528,
+  "trainable": 2956800,
+  "share_percent": 21.3834
+ },
+ "train": {
+  "val_loss_zero_shot": 2.98345947265625,
+  "best_val_loss": 2.612398624420166,
+  "best_step": 400,
+  "steps_run": 400,
+  "stopped_early": false,
+  "seconds": 68.7,
+  "peak_mem_mb": 466.3,
+  "amp": "fp32",
+  "curve": [
+   {
+    "step": 0,
+    "train_loss": null,
+    "val_loss": 2.98345947265625,
+    "lr": 0.0
+   },
+   {
+    "step": 25,
+    "train_loss": 3.0534965991973877,
+    "val_loss": 2.8315720558166504,
+    "lr": 0.0006500000000000001
+   },
+   {
+    "step": 50,
+    "train_loss": 2.957257013320923,
+    "val_loss": 2.8893144130706787,
+    "lr": 0.0009982876141412856
+   },
+   {
+    "step": 75,
+    "train_loss": 2.916479215621948,
+    "val_loss": 2.742460250854492,
+    "lr": 0.000979172627836702
+   },
+   {
+    "step": 100,
+    "train_loss": 2.8441206359863282,
+    "val_loss": 2.6993672847747803,
+    "lr": 0.0009397114317029974
+   },
+   {
+    "step": 125,
+    "train_loss": 2.832750883102417,
+    "val_loss": 2.7451961040496826,
+    "lr": 0.0008817748015645558
+   },
+   {
+    "step": 150,
+    "train_loss": 2.8104035663604736,
+    "val_loss": 2.670454740524292,
+    "lr": 0.0008081093963579707
+   },
+   {
+    "step": 175,
+    "train_loss": 2.761262226104736,
+    "val_loss": 2.6443562507629395,
+    "lr": 0.0007222075445642904
+   },
+   {
+    "step": 200,
+    "train_loss": 2.7480725860595703,
+    "val_loss": 2.632781982421875,
+    "lr": 0.0006281416799501187
+   },
+   {
+    "step": 225,
+    "train_loss": 2.7258966064453123,
+    "val_loss": 2.6259849071502686,
+    "lr": 0.0005303712756855989
+   },
+   {
+    "step": 250,
+    "train_loss": 2.7341035175323487,
+    "val_loss": 2.636399030685425,
+    "lr": 0.0004335314297038656
+   },
+   {
+    "step": 275,
+    "train_loss": 2.7171612930297853,
+    "val_loss": 2.627577781677246,
+    "lr": 0.00034221312404423486
+   },
+   {
+    "step": 300,
+    "train_loss": 2.7115025234222414,
+    "val_loss": 2.6158359050750732,
+    "lr": 0.0002607455756410573
+   },
+   {
+    "step": 325,
+    "train_loss": 2.7065153694152833,
+    "val_loss": 2.622049331665039,
+    "lr": 0.00019299099686894422
+   },
+   {
+    "step": 350,
+    "train_loss": 2.708777484893799,
+    "val_loss": 2.618420362472534,
+    "lr": 0.00014216149583350755
+   },
+   {
+    "step": 375,
+    "train_loss": 2.707203302383423,
+    "val_loss": 2.6230971813201904,
+    "lr": 0.00011066679679603
+   },
+   {
+    "step": 400,
+    "train_loss": 2.68693528175354,
+    "val_loss": 2.612398624420166,
+    "lr": 0.0001
+   }
+  ]
+ },
+ "learning_rate": 0.001,
+ "validation_wql": {
+  "zero_shot": 0.26536485748144634,
+  "fine_tuned": 0.19148692918551385
+ },
+ "kept": "fine-tuned weights",
+ "model": "moirai11_cov",
+ "name": "Moirai-1.1",
+ "checkpoint": "Salesforce/moirai-1.1-R-small",
+ "dataset": "D2",
+ "label": "moirai11_cov__head",
+ "mode": "full",
+ "device": "cuda",
+ "protocol": {
+  "dataset": "D2",
+  "grain": "daily",
+  "training rows": "2012-10-14 to 2025-02-07 (4,500)",
+  "validation": "5 x 30 steps, 2025-02-08 to 2025-07-07",
+  "cut (first test day)": "2025-07-08",
+  "rows before the cut": 9550
+ },
+ "covariates": {
+  "known_future": [
+   "fourier_sin_1",
+   "fourier_cos_1",
+   "fourier_sin_2",
+   "fourier_cos_2",
+   "daylength_h"
+  ],
+  "past_only": [
+   "wav_d1_2",
+   "wav_d3_4",
+   "wav_d5_6",
+   "wav_d7_8",
+   "wav_s8",
+   "nao",
+   "ao"
+  ]
+ },
+ "forecast_seconds": 1.6,
+ "n_forecast_rows": 1005,
+ "nan_forecasts": 0,
+ "versions": {
+  "python": "3.12.13",
+  "torch": "2.4.1+cu121",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3"
+ },
+ "finished_utc": "2026-11-29T02:08:28+00:00"
+}
