@@ -292,32 +292,62 @@ that the covariate table matches each model adapter; and that every notebook's c
 ## Folder layout
 
 ```
-00_ ... 04_*.ipynb          data and pre-forecast analysis
-05a_ ... 09b_*.ipynb        zero-shot foundation models, one notebook per environment
-10_baselines.ipynb          statistical, machine-learning and deep-learning baselines
-11_evaluation.ipynb         metrics, paper-style tables, horizons, covariates, scorecard
-12_robustness_mcb_murphy.ipynb   MCB tests and Murphy diagrams
-bonus/                      the same notebooks (05a to 12) for B1 and B2
-chapter_listings/           the code listings written for the chapter text (Listings 3.1 to 3.5)
-src/ch03_dataprep/          shared code of Notebooks 00 to 04
-src/ch03_zeroshot/          shared code of Notebooks 05a to 12: model adapters (models/), runner, data plans,
-                            baselines, metrics, tables, robustness, architecture figures (architectures, diagrams)
-input_timeseries/           the frozen datasets, snapshot manifest and data dictionary
-data/splits/                split manifest and one JSON file per dataset
-data/model_checkpoint_dates.csv   dates of each foundation model's weights on Hugging Face
-data/model_configs/         released configuration of each model, used to check the architecture figures
-results/forecasts/          stored forecasts, one CSV per dataset and model (long format)
-results/runs/               run logs: seconds, peak memory, covariates read, notes
-results/tables/             metric tables; paper/ holds the paper-style tables as CSV, Excel and LaTeX
-results/figures/            figures, including architectures/ (PNG, plus a vector PDF of each for print), robustness/ and robustness_bonus/
-requirements/               one pinned file per environment (lock/ has the full resolved lists)
-requirements-dataprep.txt   environment of Notebooks 00 to 04, 11 and 12
-requirements-colab.txt      the packages Colab lacks for Notebooks 00 to 04
-scripts/                    command-line runners (run_zero_shot.py, run_baselines.py), calibrate_wca_null.py,
-                            make_covariate_figure.py and make_mcb_figure.py (figures of the chapter) and
-                            set_repo_path.py (see MAINTAINING.md at the repository root)
-tests/                      pytest checks
+Chapter03_Zero_Shot_Forecasting/
+├── README.md                          this file
+├── 00_ ... 04_*.ipynb                 data and pre-forecast analysis
+├── 05a_ ... 09b_*.ipynb               zero-shot foundation models, one notebook per environment
+├── 10_baselines.ipynb                 statistical, machine-learning and deep-learning baselines
+├── 11_evaluation.ipynb                metrics, paper-style tables, horizons, covariates, scorecard
+├── 12_robustness_mcb_murphy.ipynb     MCB tests and Murphy diagrams
+├── bonus/                             the same notebooks (05a to 12) for B1 and B2
+├── chapter_listings/                  the code listings of the chapter text (Listings 3.1 to 3.5)
+├── src/
+│   ├── ch03_dataprep/                 shared code of Notebooks 00 to 04
+│   └── ch03_zeroshot/                 shared code of Notebooks 05a to 12: model adapters (models/),
+│                                      runner, data plans, baselines, metrics, tables, robustness and
+│                                      architecture figures (architectures, diagrams)
+├── input_timeseries/                  the frozen datasets, snapshot manifest and data dictionary
+├── data/
+│   ├── splits/                        split manifest and one JSON file per dataset
+│   ├── model_checkpoint_dates.csv     dates of each foundation model's weights on Hugging Face
+│   ├── model_configs/                 released model configurations, used to check the architecture figures
+│   └── raw/, rebuild/                 downloads and the rebuilt snapshot of Notebook 00 (not in git)
+├── results/
+│   ├── forecasts/                     stored forecasts, one CSV per dataset and model (long format)
+│   ├── runs/                          run logs: seconds, peak memory, covariates read, notes
+│   ├── tuning/, orders/               tuning results and fitted orders of the baselines (Notebook 10)
+│   ├── tables/                        metric tables; paper/ has the paper-style tables (CSV, Excel, LaTeX)
+│   └── figures/                       figures of Notebooks 00 to 04 and of the chapter (fig_ch03_*)
+│       ├── architectures/             one figure per model: PNG, plus a vector PDF for print
+│       ├── robustness/                MCB and Murphy figures of Notebook 12
+│       └── robustness_bonus/          the same for B1 and B2
+├── requirements/                      one pinned file per environment (lock/ has the full resolved lists)
+├── requirements-dataprep.txt          environment of Notebooks 00 to 04, 11 and 12
+├── requirements-colab.txt             the packages Colab lacks for Notebooks 00 to 04
+├── scripts/
+│   ├── run_zero_shot.py               runs the models of Notebooks 05a to 09b from the command line
+│   ├── run_baselines.py               runs the baselines of Notebook 10 from the command line
+│   ├── calibrate_wca_null.py          null calibration of Notebook 02's coherence rule
+│   ├── make_covariate_figure.py       the chapter's figure of covariate gains
+│   ├── make_mcb_figure.py             the chapter's MCB figure (pooled, and each target counted once)
+│   └── set_repo_path.py               points the Colab badges and clone command at the repository
+│                                      (see MAINTAINING.md at the repository root)
+└── tests/                             pytest checks
 ```
+
+The notebooks run in order, and each step reads what the steps before it wrote:
+
+```
+data/raw/ (downloads) ─► 00 ─► data/rebuild/input_timeseries/, compared with input_timeseries/
+input_timeseries/ ─► 01 to 04 ─► data/splits/ (Notebook 04), results/tables/, results/figures/
+input_timeseries/ + data/splits/ ─► 05a to 09b, 10 ─► results/forecasts/, results/runs/
+                                                      (10 also writes results/tuning/ and results/orders/)
+results/forecasts/ ─► 11 ─► results/tables/ (scores_per_forecast.csv, scorecard, paper/)
+results/tables/ + results/forecasts/ ─► 12 ─► results/figures/robustness/
+results/tables/scores_per_forecast.csv ─► scripts/make_*_figure.py ─► results/figures/fig_ch03_*
+```
+
+The bonus notebooks follow the same path for B1 and B2.
 
 ## Data sources and licences
 
