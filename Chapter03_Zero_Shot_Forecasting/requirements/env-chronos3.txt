@@ -3,7 +3,7 @@
 # the version behind the published Chronos-2 and Chronos-Bolt results. The other pins are env-core's.
 # Tested on Linux x86-64, CPU only (7 Dec 2026). Full resolved set: requirements/lock/env-chronos3.lock.txt
 # On Colab the notebook's setup cell installs this file but keeps Colab's own torch (with CUDA).
-torch==2.11.0
+torch==2.13.0
 chronos-forecasting==3.0.0
 transformers==5.20.0
 huggingface-hub==1.33.0

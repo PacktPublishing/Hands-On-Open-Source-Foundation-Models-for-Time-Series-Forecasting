@@ -1,7 +1,7 @@
 # env-baselines (Python 3.12): Notebook 10. statsmodels, statsforecast and Darts baselines, tuned with Optuna.
 # Tested on Linux x86-64, CPU only (4 Nov 2026). Full resolved set: requirements/lock/env-baselines.lock.txt
 # On Colab the notebook's setup cell installs this file but keeps Colab's own torch (with CUDA).
-torch==2.11.0
+torch==2.13.0
 u8darts[torch]==0.41.0
 lightgbm==4.7.0
 xgboost==3.4.1
