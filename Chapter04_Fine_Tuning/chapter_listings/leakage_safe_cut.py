@@ -1,4 +1,5 @@
-"""Chapter 4, Listing 4.5: the leakage-safe cut, validation windows and training rows of one dataset.
+"""Chapter 4, extra example (not printed in the chapter): the leakage-safe cut, validation windows and
+training rows of one dataset.
 
 Run from the chapter folder in any Chapter 4 environment:
     .venv-ft-core/bin/python chapter_listings/leakage_safe_cut.py D3

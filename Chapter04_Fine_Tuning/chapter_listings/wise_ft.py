@@ -1,4 +1,5 @@
-"""Chapter 4, Listing 4.4: WiSE-FT, mixing the pretrained and fine-tuned weights after training.
+"""Chapter 4, extra example (not printed in the chapter): WiSE-FT, mixing the pretrained and fine-tuned
+weights after training.
 
 Run from the chapter folder in the env-ft-core environment:
     .venv-ft-core/bin/python chapter_listings/wise_ft.py

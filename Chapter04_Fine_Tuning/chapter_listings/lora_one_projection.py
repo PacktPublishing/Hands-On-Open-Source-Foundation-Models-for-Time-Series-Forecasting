@@ -1,4 +1,5 @@
-"""Chapter 4, Listing 4.3: LoRA on one attention projection of Chronos-Bolt, W' = W + (alpha / r) B A.
+"""Chapter 4, section "Family 3: Parameter-efficient fine-tuning", which names this script: LoRA on one
+attention projection of Chronos-Bolt, W' = W + (alpha / r) B A, the chapter's LoRA equation.
 
 Run from the chapter folder in the env-ft-core environment:
     .venv-ft-core/bin/python chapter_listings/lora_one_projection.py

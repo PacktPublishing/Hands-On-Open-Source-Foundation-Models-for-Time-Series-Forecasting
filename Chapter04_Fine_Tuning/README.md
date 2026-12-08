@@ -209,7 +209,8 @@ Chapter04_Fine_Tuning/
 ├── 00_ ... 14_*.ipynb                 the chapter's notebooks (11b and 11c: covariate fine-tuning on D2 and D4)
 ├── bonus/                             B01 to B13: Notebooks 01 to 13 for the bonus datasets B1 and B2
 ├── configs/finetune.yaml              protocol, trainer and strategy settings; fingerprints of Chapter 3's data
-├── chapter_listings/                  the chapter's code listings, each a script that prints its output
+├── chapter_listings/                  first_fine_tune.py, the code printed in the chapter; lora_one_projection.py,
+│                                      which the chapter names; three extra examples; each prints its output
 ├── src/ch04_finetune/                 shared code of the notebooks
 │   ├── bridge.py                      finds Chapter 3's folder and checks its data
 │   ├── protocol.py, windows.py        the cut, the validation and test windows, the training windows
@@ -231,6 +232,8 @@ Chapter04_Fine_Tuning/
 │   ├── run_robust.py                  forgetting, WiSE-FT, replay and global runs
 │   ├── run_adapt.py                   context adaptation and residual covariate adapters
 │   ├── compare_results.py             compare a re-run with the stored results
+│   ├── make_chapter_tables.py         Tables 4.2 and 4.3 of the chapter (results/tables/table_ch04_chapter_*)
+│   ├── make_chapter_figures.py        Figures 4.1, 4.2, 4.4 and 4.5 of the chapter, as printed in the book
 │   └── reference/                     the stored results in brief (runs, scores, deployed runs)
 ├── requirements/                      one pinned file per environment
 ├── results/
@@ -264,6 +267,7 @@ results/forecasts/ ─► 11, B11 ─► covariate-adapter and ensemble forecast
 results/forecasts/ + Chapter 3's results/ ─► 12, B12 ─► results/tables/table_ch04_12_*, table_ch04_B12_*
 results/tables/ ─► 13, B13 ─► the evidence table and the decision guide
 results/runs/B1/, results/forecasts/B1/ ─► 14 ─► results/runs_own/, results/forecasts_own/
+results/tables/, results/figures/ ─► scripts/make_chapter_*.py ─► the chapter's Tables 4.2 and 4.3 and its plots
 ```
 
 Recompute stored runs from the command line, for example:
@@ -273,6 +277,18 @@ python scripts/run_finetune.py --model chronos-bolt --strategies zero_shot lora 
 python scripts/run_robust.py --train D1 --strategy full --wise --score-on D3 B1 B2
 python scripts/run_adapt.py --what residual --model chronos-bolt --datasets D2 D4
 ```
+
+The chapter's tables and plots come from the stored results through two scripts, which train nothing (Chapter 3's
+folder must sit beside this one):
+
+```bash
+python scripts/make_chapter_tables.py    # Tables 4.2 and 4.3 -> results/tables/table_ch04_chapter_*.csv
+python scripts/make_chapter_figures.py   # Figures 4.1, 4.2, 4.4, 4.5 -> results/figures/fig_ch04_*.pdf and .png
+```
+
+`chapter_listings/first_fine_tune.py` is the code of the chapter's section *Your first fine-tune*, and
+`chapter_listings/lora_one_projection.py` checks the chapter's LoRA equation on one projection; the other three
+scripts there are short extra examples (Chronos-2's own LoRA fit, the leakage-safe cut and WiSE-FT).
 
 Run the tests with `python -m pytest -q tests` (in `env-ft-core`).
 

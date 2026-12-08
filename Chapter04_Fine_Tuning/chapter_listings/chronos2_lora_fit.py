@@ -1,4 +1,4 @@
-"""Chapter 4, Listing 4.2: LoRA fine-tuning of Chronos-2 with its own fit method.
+"""Chapter 4, extra example (not printed in the chapter): LoRA fine-tuning of Chronos-2 with its own fit method.
 
 Run from the chapter folder in the env-ft-core environment (a few minutes on a CPU):
     .venv-ft-core/bin/python chapter_listings/chronos2_lora_fit.py

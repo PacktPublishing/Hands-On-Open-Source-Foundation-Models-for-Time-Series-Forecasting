@@ -1,0 +1,9 @@
+model,D1 zero-shot,D1 deployed,D1 strategy,D2 zero-shot,D2 deployed,D2 strategy,D3 zero-shot,D3 deployed,D3 strategy,D4 zero-shot,D4 deployed,D4 strategy,B1 zero-shot,B1 deployed,B1 strategy,B2 zero-shot,B2 deployed,B2 strategy
+Chronos-Bolt (small),0.672,0.661,BitFit,0.672,0.661,BitFit,2.562,3.065,LoRA,2.562,3.065,LoRA,11.241,11.161,LoRA,4.112,3.6,context
+Chronos-2,0.691,0.691,zero-shot,0.691,0.691,LoRA,3.249,3.274,full,3.239,3.217,LoRA,10.112,10.112,zero-shot,3.835,3.835,zero-shot
+TimesFM-2.5,0.681,0.672,LoRA,0.681,0.672,LoRA,3.334,2.83,context,3.334,2.83,context,9.789,10.886,context,3.733,3.592,context
+TTM-r2,0.676,0.658,head,0.676,0.661,head,3.114,3.568,BitFit,3.114,3.322,new layers,9.963,9.963,zero-shot,3.69,3.633,head
+MOMENT-1 (small),,0.693,full,,0.693,full,,5.811,full,,5.811,full,,11.828,head,,6.631,head
+Moirai-1.1 (small),0.716,0.726,head,1.063,0.75,full,2.995,3.421,head,3.004,3.004,zero-shot,9.945,10.013,full,4.029,5.881,full
+Toto-1.0,0.712,0.686,full,0.712,0.686,full,3.385,3.309,full,3.385,3.309,full,10.019,10.019,zero-shot,4.719,4.719,zero-shot
+Lag-Llama,0.964,0.964,zero-shot,0.964,0.964,zero-shot,3.978,5.337,full,3.978,5.337,full,10.734,16.246,full,14.647,14.647,zero-shot

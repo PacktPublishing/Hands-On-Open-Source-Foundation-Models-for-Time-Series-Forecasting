@@ -1,0 +1,13 @@
+family,strategy,trained weights,D1,D3,B1,B2
+,Zero-shot,0,0.672,2.562,11.241,4.112
+Family 1: adapting without training,Bias correction,0,0.683,3.971,11.232,4.66
+Family 1: adapting without training,Context length chosen on validation,0,0.673,2.613,11.241,3.6
+Family 2: training the head,Head only,2526336,0.686,3.789,11.241,4.112
+Family 2: training the head,"LP-FT (head, then every weight)",47718016,0.689,3.283,11.241,4.112
+Family 2: training the head,Head and the last two decoder blocks,10918016,0.68,2.83,,
+Family 3: parameter-efficient fine-tuning,BitFit,22656,0.661,2.604,11.241,4.112
+Family 3: parameter-efficient fine-tuning,LoRA,610816,0.672,3.065,11.161,4.112
+Family 3: parameter-efficient fine-tuning,DoRA,648256,0.672,2.609,,
+Family 4: full fine-tuning and its anchors,Full fine-tuning,47718016,0.67,2.791,11.241,4.112
+Family 4: full fine-tuning and its anchors,Full with L2-SP,47718016,0.672,3.015,,
+Family 4: full fine-tuning and its anchors,Full with replay,47718016,0.664,2.776,,
