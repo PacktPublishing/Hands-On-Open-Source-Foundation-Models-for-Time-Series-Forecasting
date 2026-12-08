@@ -1,7 +1,7 @@
 # env-ft-lagllama (Python 3.12): Chapter 4, Notebook 08 (and B08). Chapter 3's env-lagllama; fine-tuning uses the
 # same LagLlamaEstimator with ckpt_path and the GluonTS/Lightning trainer.
 # On torch >= 2.6 the adapter sets TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD=1 to unpickle the checkpoint.
-torch==2.11.0
+torch==2.13.0
 gluonts[torch]==0.14.4
 lightning==2.1.4
 pytorch-lightning==2.1.4

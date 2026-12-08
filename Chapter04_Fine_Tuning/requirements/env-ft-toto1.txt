@@ -1,7 +1,7 @@
 # env-ft-toto1 (Python 3.12): Chapter 4, Notebook 07 (and B07). Chapter 3's env-toto1 plus Lightning, which
 # toto-ts 0.2.0's fine-tuning module (TotoForFinetuning) needs. toto-ts is installed without its dependencies.
 # huggingface-hub must stay below 1.0: with hub 1.x, Toto.from_pretrained raises a TypeError.
-torch==2.11.0
+torch==2.13.0
 gluonts[torch]==0.16.2
 rotary-embedding-torch==0.8.6
 jaxtyping==0.2.29
