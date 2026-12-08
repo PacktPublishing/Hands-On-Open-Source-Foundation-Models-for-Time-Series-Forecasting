@@ -19,7 +19,7 @@ numpy==2.4.6
 pandas==2.3.3
 scipy==1.17.1
 statsmodels==0.15.0
-pyarrow==25.0.1
+pyarrow==23.0.1
 pyyaml==6.0.3
 psutil==7.2.2
 matplotlib==3.11.2
