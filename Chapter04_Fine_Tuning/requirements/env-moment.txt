@@ -6,7 +6,7 @@
 # tokenizers and sentencepiece (transformers 4.33.3 refuses to load next to a newer tokenizers, and with
 # sentencepiece installed it loads its T5 tokenizer code, which needs tokenizers).
 torch==2.4.1
-transformers==4.33.3
+transformers==5.10.1
 huggingface-hub==0.24.0
 safetensors==0.4.5
 tokenizers==0.13.3
