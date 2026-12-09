@@ -3,7 +3,7 @@
 # On Colab the notebook's setup cell installs this file but keeps Colab's own torch (with CUDA).
 # toto-2 is Datadog's package (import name toto2); the umbrella package toto-models needs pip >= 26.
 toto-2==2.0.0
-torch==2.11.0
+torch==2.13.0
 numpy==2.5.4
 pandas==2.3.3
 scipy==1.18.1

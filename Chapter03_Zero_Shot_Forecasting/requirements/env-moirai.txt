@@ -3,7 +3,7 @@
 # On Colab, uni2ts's torch<2.5 makes pip replace Colab's torch with 2.4.1 (CUDA 12.1 build); the setup cell then
 # restarts the session once so that Python loads it.
 uni2ts==2.0.0
-torch==2.4.1
+torch==2.13.0
 numpy==1.26.4
 pandas==2.3.3
 scipy==1.11.4

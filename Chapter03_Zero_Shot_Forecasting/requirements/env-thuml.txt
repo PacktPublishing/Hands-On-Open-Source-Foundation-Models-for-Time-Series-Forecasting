@@ -2,7 +2,7 @@
 # Tested on Linux x86-64, CPU only (3 Nov 2026). Full resolved set: requirements/lock/env-thuml.lock.txt
 # On Colab the notebook's setup cell installs this file but keeps Colab's own torch (with CUDA).
 # Their modelling code is loaded from the Hugging Face Hub (trust_remote_code); Timer fails on transformers 4.57.
-torch==2.4.1
+torch==2.13.0
 transformers==4.40.1
 accelerate==1.15.0
 huggingface-hub==0.36.2
