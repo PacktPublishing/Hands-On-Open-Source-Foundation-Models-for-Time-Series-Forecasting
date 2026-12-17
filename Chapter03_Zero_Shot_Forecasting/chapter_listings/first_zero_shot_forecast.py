@@ -1,4 +1,4 @@
-"""Chapter 3, Listing 3.1: a first zero-shot forecast with Chronos-Bolt.
+"""Chapter 3, section "Understanding zero-shot forecasting": a first zero-shot forecast with Chronos-Bolt.
 
 Run from the chapter folder in the env-core environment:
     .venv-core/bin/python chapter_listings/first_zero_shot_forecast.py

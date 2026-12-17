@@ -1,0 +1,17 @@
+# Separate Python 3.12 environment. For Linux CPU, preinstall the CPU build of torch.
+# The installed Lag-Llama project is the original authors' code at this commit.
+lag-llama @ https://github.com/time-series-foundation-models/lag-llama/archive/df7531a83a19b3c6a0222d703ca9bf59ef7a6ab9.tar.gz#sha256=d1c9dc41fd3ede1905c9adb61105ae01ce33c520ab64da1057125c19ab1cbb5c
+torch==2.15.0
+numpy==1.26.4
+pandas==2.1.4
+scipy==1.14.1
+gluonts==0.14.4
+lightning==2.1.4
+pytorch-lightning==2.1.4
+torchmetrics==1.3.2
+pydantic==1.10.26
+setuptools==80.9.0
+# Upstream includes experiment tracking as a dependency. This lab never logs to it.
+wandb==0.17.9
+huggingface-hub==0.36.2
+matplotlib==3.10.8

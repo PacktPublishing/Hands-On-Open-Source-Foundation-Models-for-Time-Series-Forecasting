@@ -1,0 +1,61 @@
+{
+  "model_id": "amazon/chronos-t5-small",
+  "revision": "a971ba21945c4f1796b17a91fe69214b5f4ad472",
+  "file_sha256": {
+    "config.json": "76b7445a93491851e434733a138b67e26eda4375f83e08f80a07383c6b3f571a",
+    "generation_config.json": "8f6833851ce53496a43ef87a975c766f7a3049e2d598ecef609a526ca6308534",
+    "model.safetensors": "9c8b6fde5300f72b01c173153bf9288fa0a200614275bf0585071ad71a6a3d43"
+  },
+  "source": "https://huggingface.co/amazon/chronos-t5-small/tree/a971ba21945c4f1796b17a91fe69214b5f4ad472",
+  "checkpoint_license": "Apache-2.0",
+  "data_sha256": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+  "target": "OT",
+  "units": "degrees Celsius",
+  "seed": 20261120,
+  "exclusive_origin": 11520,
+  "last_input_timestamp": "2017-10-23 23:00:00",
+  "first_forecast_timestamp": "2017-10-24 00:00:00",
+  "context_length": 128,
+  "sample_count": 128,
+  "horizon": 12,
+  "temperature": 1.0,
+  "top_k": 50,
+  "top_p": 1.0,
+  "model_input": "single historical target, no future values, pretrained weights frozen",
+  "mean_absolute_scale": 10.159092903137207,
+  "numerical_grid_spacing_normalized": 0.00733184814453125,
+  "numerical_grid_spacing_c": 0.07448492645198712,
+  "max_abs_reconstruction_error_c": 0.036785125732421875,
+  "encoder_shape_per_layer": [
+    1,
+    8,
+    129,
+    129
+  ],
+  "encoder_block_indices_zero_based": [
+    0,
+    5
+  ],
+  "head_index_zero_based": 0,
+  "mean_weight_to_later_observed_keys": [
+    0.6057232618331909,
+    0.7479971647262573
+  ],
+  "EOS_token_id": 1,
+  "quantiles": "marginal sample quantiles, linear interpolation",
+  "pretraining_overlap_with_ETTh1": "unknown",
+  "device": "CPU float32",
+  "threads": 2,
+  "environment": {
+    "torch": "2.15.0+cpu",
+    "transformers": "4.57.6",
+    "chronos-forecasting": "2.3.2",
+    "huggingface-hub": "0.36.2",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8"
+  },
+  "python": "3.12.14",
+  "completed_utc": "2026-11-20T08:50:34.250315+00:00",
+  "local_elapsed_seconds_including_load_and_plot": 7.908
+}

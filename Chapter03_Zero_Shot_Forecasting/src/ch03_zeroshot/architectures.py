@@ -71,7 +71,8 @@ MATH = {
                r"divided by $\sqrt{d_k}$. The group attention in the figure uses the same unscaled form, without "
                "the rotation."),
     r"drope": (r"$\mathrm{softmax}\left(\tilde{Q}\tilde{K}^{\top}\right)V$",
-              r"**Attention with dynamic rotary positions** (DRoPE) rotates the queries and keys by an angle "
+              r"**Attention with instance-adaptive rotary positions** (IARoPE, renamed DRoPE in the revised report) "
+              r"rotates the queries and keys by an angle "
               r"proportional to their position before comparing them, written $\tilde{Q}$ and $\tilde{K}$; the "
               "rotation frequencies adapt to each series:",
               "Each score then depends on the distance between the two tokens. As in T5, the scores are not "
@@ -94,11 +95,13 @@ MATH = {
                   r"This is the scaling of μP (maximal update parametrisation), which keeps the scores stable as the network "
                   r"gets wider. $M$ is "
                   "causal in time attention; variate attention has no mask."),
-    r"anyvar": (r"$q_{i,m}^{\top}R_{i-j}\,k_{j,n}+u_{mn}$",
+    r"anyvar": (r"$\frac{q_{i,m}^{\top}R_{i-j}\,k_{j,n}}{\sqrt{d_k}}+u_{mn}$",
                r"**Any-variate attention** scores the query at time $i$ of variate $m$ against the key at time $j$ "
                r"of variate $n$ as",
-               r"The rotary matrix $R_{i-j}$ (RoPE) encodes the distance in time, and the learned bias $u_{mn}$, which is "
-               r"$u_1$ when $m=n$ and $u_2$ otherwise, says whether the two tokens belong to the same variate or not. "
+               r"The rotary matrix $R_{i-j}$ (RoPE) encodes the distance in time, and $d_k$ is the width of each head. "
+               r"The learned bias $u_{mn}$, which is $u_1$ when $m=n$ and $u_2$ otherwise (one pair for each head in "
+               r"each layer), says whether the two tokens belong to the same variate or not. It is added after the "
+               r"scaling, so it is not divided by $\sqrt{d_k}$. "
                r"The variates are told apart "
                "without putting them in any order. A softmax over the keys turns the scores into weights (in "
                "Moirai-MoE, only over earlier time steps)."),
@@ -141,10 +144,11 @@ MATH = {
                   r"for each point, the set $S(h)$, and weight them with its gates $g_k$; a shared expert "
                   r"$E_{\mathrm{sh}}$ processes every point, weighted by a sigmoid gate:",
                   ""),
-    r"gatedemb": (r"$h_i=\mathrm{SiLU}(W_gp_i)\odot W_ep_i$",
-                 "The **gated patch embedding** multiplies two linear maps of the patch element by element, one of "
-                 "them passed through SiLU:",
-                 r"The Timer paper writes a plain linear map $W_ep_i$; the released checkpoint adds the gate."),
+    r"linpatch": (r"$h_i=W_ep_i$",
+                 r"The **linear patch embedding** maps each patch with one learned matrix $W_e$, without a bias, to a "
+                 r"vector of width $d$:",
+                 "This is the map the Timer paper writes, and the released checkpoint uses it too (its "
+                 "TimerPatchEmbedding). Timer's gates are in its SwiGLU feed-forward layers, not in the embedding."),
     r"robust": (r"$\tilde{x}_t=\frac{x_t-\mathrm{Med}(x)}{\mathrm{IQR}(x)}$",
                "**Robust standardisation** subtracts the median of the context and divides by its interquartile "
                "range:",
@@ -209,7 +213,7 @@ _RULES = [  # (key, test on the lower-case label), checked in this order
     ("robust", lambda s: s.startswith("robust scaling")),
     ("std", lambda s: any(w in s for w in ("standardis", "normalis", "revin", "running (causal) mean",
                                            "patch-wise scaling", "z-score"))),
-    ("gatedemb", lambda s: "gated embedding" in s),
+    ("linpatch", lambda s: "linear patch embedding" in s),
     ("pointemb", lambda s: "point-wise" in s and "embedding" in s),
     ("linemb", lambda s: "linear" in s and "embedding" in s),
     ("embed", lambda s: ("embedding" in s and not any(w in s for w in ("role", "[mask]"))) or "tokenizer" in s),
@@ -927,7 +931,7 @@ _add("timer", Spec("timer", "Timer base (Tsinghua, 84M): GPT-style next-patch pr
     title="Timer", inp="one univariate context (up to 2,880 steps)", out="next 96 steps; repeat to extend", items=[
         Box("Instance normalisation (context mean, sd)"),
         Box("Non-overlapping patch\ntokens, P = 96", name="tok"),
-        Box("Gated embedding (96 → 1024)", name="emb"),
+        Box("Linear patch embedding (96 → 1024)", name="emb"),
         Block([Res([Box("Causal self-attention (RoPE)", "dark")]), Box("LayerNorm (post)"),
                Res([Box("Feed forward (SwiGLU, 2048)", "mid")]), Box("LayerNorm (post)")], repeat="8",
               name="block"),
@@ -936,8 +940,8 @@ _add("timer", Spec("timer", "Timer base (Tsinghua, 84M): GPT-style next-patch pr
     ])], notes=[
         Note("tok", "Single-series sequence format:\nevery series is one sequence\nof patch tokens", "left"),
         Note("head", "Trained like a language model:\npredict token i+1 from tokens 1..i\n(MSE loss)", "right"),
-        Note("emb", "The released checkpoint gates the embedding and normalises after each residual "
-                    "add (post-LayerNorm); the paper writes a plain linear embedding", "right")]),
+        Note("emb", "The released checkpoint embeds each patch with one linear map, as in the paper, "
+                    "and normalises after each residual add (post-LayerNorm)", "right")]),
     overview=("Timer applies the GPT recipe to time series. Patches of 96 steps are the tokens, a decoder-only "
               "transformer is trained to predict the next token, and long horizons come from generating one token "
               "after another. The 84M checkpoint is univariate and returns a point forecast."),
@@ -945,8 +949,9 @@ _add("timer", Spec("timer", "Timer base (Tsinghua, 84M): GPT-style next-patch pr
                 "most of the cost is in the wide layers."),
     facts=[("next token prediction on non-overlapping patch tokens, decoder-only", "Liu et al. 2024, Sec. 3.3 Eq. 3"),
            ("MSE loss; linear output W_d", "Sec. 3.3 Eq. 3-4"),
-           ("checkpoint: gated embedding SiLU(W_g s) ⊙ (W_e s), post-LayerNorm blocks, final LayerNorm, gated SiLU FFN",
-            "modeling_timer.py (TimerPointEmbedding, TimerDecoderLayer, TimerModel)"),
+           ("checkpoint: linear patch embedding W_e s without bias, post-LayerNorm blocks, final LayerNorm, "
+            "gated SiLU FFN",
+            "modeling_timer.py (TimerPatchEmbedding, TimerDecoderLayer, TimerModel)"),
            ("hidden 1024, 8 layers, 8 heads, FFN 2048, token 96, RoPE",
             "config.json; loaded weights (84.1M parameters)")],
     config={"hidden_size": 1024, "num_hidden_layers": 8, "num_attention_heads": 8, "input_token_len": 96})
@@ -992,14 +997,14 @@ _add("kairos", Spec("kairos", "Kairos (ShanghaiTech and Ant Group, 50M): mixture
             name="router"),
         Fan(["32", "64", "128", "null", "null"], "plain", name="gran", caption="top-3 of 5: patch sizes or null"),
         Box("Fuse: expand to the finest patch, weighted sum"),
-        Block([Res([Box("RMSNorm"), Box("Self-attention with DRoPE\n(instance-adaptive frequencies)", "accent",
+        Block([Res([Box("RMSNorm"), Box("Self-attention with IARoPE\n(instance-adaptive frequencies)", "accent",
                                         name="drope", math="drope")]),
                Res([Box("RMSNorm"), Box("Feed forward (ReLU, 2048)", "mid")])], repeat="6", name="enc"),
         Box("Encoder states", name="enc_out")]),
     Column(title="Multi-patch decoder", inp="(no input values: the tokens are learned)",
            out="2 patches × 64 steps × 9 quantiles per pass", items=[
         Box("2 learnable forecast tokens, one per future patch", name="ftok"),
-        Block([Res([Box("RMSNorm"), Box("Self-attention (DRoPE)", "dark", math="-")]),
+        Block([Res([Box("RMSNorm"), Box("Self-attention (IARoPE)", "dark", math="-")]),
                Res([Box("RMSNorm"), Box("Cross-attention to\nencoder states", "dark", name="xattn", math="-")]),
                Res([Box("RMSNorm"), Box("Feed forward (ReLU, 2048)", "mid")])], repeat="6", second=True, name="dec"),
         Box("Residual MLP head (512 → 2048 → 64 × 9)")])],
@@ -1007,13 +1012,15 @@ _add("kairos", Spec("kairos", "Kairos (ShanghaiTech and Ant Group, 50M): mixture
     notes=[Note("router", "Smooth stretches get coarse\npatches, busy ones fine patches", "left"),
            Note("drope", "Rotary frequencies scaled by an\nMLP of the series' spectrum;\npositions count real time steps", "left")]),
     overview=("Kairos adapts the way it cuts a series into tokens to each series. A router decides, segment by "
-              "segment, which patch sizes to use, and 'null' experts let it use fewer of them. Its dynamic rotary "
-              "embeddings (DRoPE) adapt their frequencies to the series' spectrum and to the mix of patch sizes. A "
+              "segment, which patch sizes to use, and 'null' experts let it use fewer of them. Its instance-adaptive "
+              "rotary embeddings (IARoPE, renamed DRoPE in the revised report) adapt their frequencies to the "
+              "series' spectrum and to the mix of patch sizes. A "
               "decoder with learnable forecast tokens predicts several future patches in parallel."),
     complexity=("Encoder attention costs O(N² · d) over the fused tokens, and the decoder's cross-attention O(J · N ·"
                 " d) for J forecast tokens."),
     facts=[("Mixture-of-Size encoder with top-K granularity routing and null experts", "Feng et al. 2025, Sec. 3.2"),
-           ("DRoPE: instance-adaptive frequencies from FFT features + granularity-aware positions", "Sec. 3.3 Eq. 5-6"),
+           ("IARoPE (DRoPE in the revised report): instance-adaptive frequencies from FFT features + "
+            "granularity-aware positions", "Sec. 3.3 Eq. 5-6"),
            ("multi-patch decoder with learnable forecast tokens via cross-attention", "Sec. 3.4"),
            ("T5-style 6 + 6 layers, d_model 512, 8 heads, FFN 2048 (ReLU), segment 128, patch sizes 128/64/32, "
             "2 null experts, top-3 routing, 2 decoder segments of 64, 9 quantiles",

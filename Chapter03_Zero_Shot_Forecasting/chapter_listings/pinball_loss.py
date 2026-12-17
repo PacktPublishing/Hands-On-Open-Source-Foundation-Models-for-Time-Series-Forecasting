@@ -1,4 +1,5 @@
-"""Chapter 3, Listing 3.3: the pinball (quantile) loss.
+"""Printed in Chapter 2, section "Quantile heads: percentiles from the pinball loss": the pinball (quantile) loss.
+The same code is in Chapter02_Model_Anatomy/chapter_listings/.
 
 Run from the chapter folder in the env-core environment (or any environment with torch):
     .venv-core/bin/python chapter_listings/pinball_loss.py

@@ -10,6 +10,17 @@ and deep-learning baselines (Notebook 10), then evaluate the point forecasts wit
 datasets B1 and B2 have their own copies of Notebooks 05a to 12 in [`bonus/`](bonus/). The chapter stops at point
 forecasts; probabilistic evaluation comes later in the book.
 
+Chapter 2 comes first. Its folder, [`Chapter02_Model_Anatomy`](../Chapter02_Model_Anatomy/), opens 21 of these 23
+checkpoints from the inside on one window of ETTh1 and explains the six stages they share; this folder runs them on
+the book's datasets without any training and measures which designs pay off.
+
+**How the notebooks follow the chapter.** Notebooks 00 to 04 belong to the section *Preparing the data: datasets,
+forecastability and leakage-safe splits*. The architecture figures and the maths cells of Notebooks 05a to 09b go
+with *Where the 23 models differ: the mathematics of their design choices* and *A field guide to the architectures of
+23 open-weight foundation models*. Notebooks 05a to 12 produce the results of *Deriving, evaluating and
+stress-testing zero-shot forecasts*, and Notebooks 11 and 12 the evidence behind *Choosing a model: a decision guide
+built on evidence*.
+
 ## Notebooks
 
 **Data and pre-forecast analysis**
@@ -41,16 +52,17 @@ forecasts; probabilistic evaluation comes later in the book.
 Bonus notebooks (B1 WTI crude oil, B2 US Treasury yields): [B05a](bonus/B05a_zero_shot_chronos_timesfm_tirex.ipynb), [B05b](bonus/B05b_zero_shot_timestral_ibm_t0_tabpfn.ipynb), [B06](bonus/B06_zero_shot_moirai.ipynb), [B07a](bonus/B07a_zero_shot_toto2.ipynb), [B07b](bonus/B07b_zero_shot_toto1.ipynb), [B08](bonus/B08_zero_shot_sundial_timer_timemoe.ipynb), [B09a](bonus/B09a_zero_shot_kairos.ipynb), [B09b](bonus/B09b_zero_shot_lag_llama.ipynb),
 [B10](bonus/B10_baselines.ipynb), [B11](bonus/B11_evaluation.ipynb), [B12](bonus/B12_robustness_mcb_murphy.ipynb).
 
-**Bonus: Chronos-3 (in this repository only).** Amazon released Chronos-3 in December 2026, after the chapter was
-written. Two extra notebooks run its five sizes (25M to 1.5B parameters) zero-shot on the chapter's splits and place
+**Bonus: Chronos-3 (notebooks in this repository only).** Amazon released Chronos-3 in December 2026, after the
+chapter's experiments were run. Two extra notebooks run its five sizes (25M to 1.5B parameters) zero-shot on the chapter's splits and place
 them among the chapter's models: [01 · Chronos-3 on D1 to D4](bonus/chronos3/01_chronos3_zero_shot_D1_D4.ipynb) and
 [02 · Chronos-3 on B1 and B2](bonus/chronos3/02_chronos3_zero_shot_B1_B2.ipynb). They use their own environment
 (`env-chronos3`, below) and write only to `results/bonus_chronos3/`, so the chapter's tables and the numbers in the
 book do not change.
 
-> **Note:** the Chronos-3 notebooks are bonus material. The book's main text does not cover Chronos-3, and none of
-> the chapter's tables, figures or conclusions include it. The notebooks show where a model released after the
-> chapter stands against the chapter's models, on the same data and with the same evaluation.
+> **Note:** the Chronos-3 notebooks are bonus material. The chapter's field guide describes Chronos-3 briefly and
+> how it differs from Chronos-2, but none of the chapter's tables, figures or conclusions include it. The notebooks
+> show where a model released after the chapter's experiments stands against the chapter's models, on the same data
+> and with the same evaluation.
 
 Both Chronos-3 notebooks were tested on Google Colab with a T4 GPU (runtime 2026.07) and `FULL_RUN = True`. There
 the full runs took about 5.3 minutes of forecasting for D1 to D4 and 1.2 minutes for B1 and B2, against about 38
@@ -268,16 +280,20 @@ reproducible. Set `OVERWRITE_SNAPSHOT = True` in its first code cell only if you
 ## Code listings from the chapter
 
 The listings written for the chapter text are in `chapter_listings/`, with the same code as the book. Run them from
-this folder in the environment given below; each prints the output shown in the chapter. The other listings in the
-chapter are excerpts of `src/`, and their captions name the file.
+this folder in the environment given below; each prints the output shown in the chapter. The other code in the
+chapter is taken from `src/`, and the book names the file above each excerpt.
 
-| Listing | File | What it does | Environment | Run time on a CPU |
+| File | Section of Chapter 3 | What it does | Environment | Run time on a CPU |
 |---|---|---|---|---|
-| 3.1 | [`first_zero_shot_forecast.py`](chapter_listings/first_zero_shot_forecast.py) | Chronos-Bolt (small) forecasts the next 30 days of D1 from its last 2,048 days, with the 10%, 50% and 90% quantiles (downloads 191 MB of weights the first time) | `env-core` | about 10 s |
-| 3.2 | [`causal_attention.py`](chapter_listings/causal_attention.py) | one causal attention head with `nn.MultiheadAttention`, checked against the attention equation | `env-core` | about 1 s |
-| 3.3 | [`pinball_loss.py`](chapter_listings/pinball_loss.py) | the pinball (quantile) loss on a two-step example | `env-core` | about 1 s |
-| 3.4 | [`timestral_covariates.py`](chapter_listings/timestral_covariates.py) | Timestral-5M forecasts the last 30 days of D2 with its past-only and known-future covariates | `env-core` | about 20 s |
-| 3.5 | [`moirai_moe_metals.py`](chapter_listings/moirai_moe_metals.py) | Moirai-MoE (small) forecasts the last six months of the five metal prices of D3 jointly, as 100 sample paths | `env-moirai` | about 1.5 min |
+| [`first_zero_shot_forecast.py`](chapter_listings/first_zero_shot_forecast.py) | Understanding zero-shot forecasting | Chronos-Bolt (small) forecasts the next 30 days of D1 from its last 2,048 days, with the 10%, 50% and 90% quantiles (downloads 191 MB of weights the first time) | `env-core` | about 10 s |
+| [`timestral_covariates.py`](chapter_listings/timestral_covariates.py) | A field guide to the architectures | Timestral-5M forecasts the last 30 days of D2 with its past-only and known-future covariates | `env-core` | about 20 s |
+| [`moirai_moe_metals.py`](chapter_listings/moirai_moe_metals.py) | A field guide to the architectures | Moirai-MoE (small) forecasts the last six months of the five metal prices of D3 jointly, as 100 sample paths | `env-moirai` | about 1.5 min |
+| [`causal_attention.py`](chapter_listings/causal_attention.py) | now printed in Chapter 2 | one causal attention head with `nn.MultiheadAttention`, checked against the attention equation | `env-core` | about 1 s |
+| [`pinball_loss.py`](chapter_listings/pinball_loss.py) | now printed in Chapter 2 | the pinball (quantile) loss on a two-step example | `env-core` | about 1 s |
+
+The attention and pinball-loss listings moved to Chapter 2, which introduces both ideas; the same code is in
+[`Chapter02_Model_Anatomy/chapter_listings/`](../Chapter02_Model_Anatomy/chapter_listings/), and the copies here
+are kept so that the commands below keep working.
 
 ```bash
 .venv-core/bin/python chapter_listings/first_zero_shot_forecast.py
@@ -319,7 +335,7 @@ Chapter03_Zero_Shot_Forecasting/
 ├── 12_robustness_mcb_murphy.ipynb     MCB tests and Murphy diagrams
 ├── bonus/                             the same notebooks (05a to 12) for B1 and B2
 │   └── chronos3/                      bonus: Chronos-3 (December 2026) on D1 to D4 and on B1, B2
-├── chapter_listings/                  the code listings of the chapter text (Listings 3.1 to 3.5)
+├── chapter_listings/                  the code listings of the chapter text (two now printed in Chapter 2)
 ├── src/
 │   ├── ch03_dataprep/                 shared code of Notebooks 00 to 04
 │   └── ch03_zeroshot/                 shared code of Notebooks 05a to 12: model adapters (models/),
