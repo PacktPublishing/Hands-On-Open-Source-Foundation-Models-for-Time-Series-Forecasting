@@ -1,0 +1,22 @@
+{
+  "context_start": "2017-10-18 16:00:00",
+  "context_end": "2017-10-23 23:00:00",
+  "origin_exclusive": 11520,
+  "target": "OT",
+  "history": 128,
+  "mode": "recomputed from checkpoint input projection",
+  "sha256_data": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+  "checkpoint_url": "https://huggingface.co/Salesforce/moirai-1.0-R-small/resolve/f5bd5d01f0d67de856107d43abdd637380aae0a3/model.safetensors",
+  "checkpoint_sha256": "eaafeb166a3dfcf5728ab52a9ccc5392a23333b42a41a14e5528089ece3ef377",
+  "uni2ts_revision": "cfd46d4510ed8896f263116f32928eede05b0a75",
+  "hidden_width": 384,
+  "patch_sizes": [
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "context_mean": 10.159093715250492,
+  "scope": "learned input embedding only, one fully observed variate; no forecast"
+}

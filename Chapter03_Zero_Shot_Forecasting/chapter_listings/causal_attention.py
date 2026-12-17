@@ -1,4 +1,5 @@
-"""Chapter 3, Listing 3.2: one causal attention head with PyTorch's built-in module.
+"""Printed in Chapter 2, section "Attention: queries, keys, values and masks": one causal attention head with
+PyTorch's built-in module. The same code is in Chapter02_Model_Anatomy/chapter_listings/.
 
 Run from the chapter folder in the env-core environment (or any environment with torch):
     .venv-core/bin/python chapter_listings/causal_attention.py

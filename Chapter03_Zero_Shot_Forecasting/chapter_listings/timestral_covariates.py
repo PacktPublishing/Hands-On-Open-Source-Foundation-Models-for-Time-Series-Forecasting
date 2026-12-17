@@ -1,4 +1,4 @@
-"""Chapter 3, Listing 3.4: Timestral with past-only and known-future covariates.
+"""Chapter 3, section "A field guide to the architectures": Timestral with past-only and known-future covariates.
 
 Run from the chapter folder in the env-core environment:
     .venv-core/bin/python chapter_listings/timestral_covariates.py

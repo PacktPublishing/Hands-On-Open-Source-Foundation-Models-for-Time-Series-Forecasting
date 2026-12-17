@@ -1,4 +1,4 @@
-"""Chapter 3, Listing 3.5: Moirai-MoE forecasting five metal prices jointly.
+"""Chapter 3, section "A field guide to the architectures": Moirai-MoE forecasting five metal prices jointly.
 
 Run from the chapter folder in the env-moirai environment:
     .venv-moirai/bin/python chapter_listings/moirai_moe_metals.py

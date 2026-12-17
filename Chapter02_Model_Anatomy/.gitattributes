@@ -1,0 +1,7 @@
+# Preserve the pinned upstream CSV bytes, including on Windows checkouts.
+data/ETTh1.csv -text
+*.npy binary
+*.npz binary
+*.pdf binary
+*.png binary
+results/chapter01/chronos_t5_small_forecasts.csv -text
