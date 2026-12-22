@@ -1,0 +1,279 @@
+{
+  "datasets": {
+    "ETTh1": {
+      "domain": "energy",
+      "frequency": "hourly",
+      "series": 7,
+      "shortest": 17420,
+      "longest": 17420,
+      "values": 121940,
+      "span": "Jul 2016 to Jun 2018",
+      "season": 24,
+      "horizon": 96,
+      "in Chronos training data": "no",
+      "licence": "CC BY-ND 4.0"
+    },
+    "ETTh2": {
+      "domain": "energy",
+      "frequency": "hourly",
+      "series": 7,
+      "shortest": 17420,
+      "longest": 17420,
+      "values": 121940,
+      "span": "Jul 2016 to Jun 2018",
+      "season": 24,
+      "horizon": 96,
+      "in Chronos training data": "no",
+      "licence": "CC BY-ND 4.0"
+    },
+    "M4 hourly": {
+      "domain": "various",
+      "frequency": "hourly",
+      "series": 414,
+      "shortest": 748,
+      "longest": 1008,
+      "values": 373372,
+      "span": "\u2013",
+      "season": 24,
+      "horizon": 48,
+      "in Chronos training data": "yes",
+      "licence": "CC BY 4.0"
+    },
+    "Hospital": {
+      "domain": "healthcare",
+      "frequency": "monthly",
+      "series": 767,
+      "shortest": 84,
+      "longest": 84,
+      "values": 64428,
+      "span": "Jan 2000 to Dec 2006",
+      "season": 12,
+      "horizon": 12,
+      "in Chronos training data": "no",
+      "licence": "CC BY 4.0"
+    },
+    "Tourism monthly": {
+      "domain": "tourism",
+      "frequency": "monthly",
+      "series": 366,
+      "shortest": 91,
+      "longest": 333,
+      "values": 109280,
+      "span": "Jan 1979 to Sep 2007",
+      "season": 12,
+      "horizon": 24,
+      "in Chronos training data": "no",
+      "licence": "CC BY 4.0"
+    }
+  },
+  "filled_days": {
+    "ETTh1": {
+      "days": 726,
+      "days with any column constant all day": 21,
+      "days with every column constant": 14,
+      "of those, the 31st of a month": 14,
+      "31st days in the record": 14
+    },
+    "ETTh2": {
+      "days": 726,
+      "days with any column constant all day": 223,
+      "days with every column constant": 14,
+      "of those, the 31st of a month": 14,
+      "31st days in the record": 14
+    }
+  },
+  "acf_ETTh1": {
+    "1": 0.993078,
+    "12": 0.929622,
+    "24": 0.927911,
+    "48": 0.88055,
+    "168": 0.840381,
+    "336": 0.800108
+  },
+  "acf_ETTh2": {
+    "1": 0.993148,
+    "12": 0.805097,
+    "24": 0.929545,
+    "48": 0.879659,
+    "168": 0.810698,
+    "336": 0.786958
+  },
+  "mstl": {
+    "ETTh1": {
+      "trend": 0.936857,
+      "season 24": 0.22753,
+      "season 168": 0.257182,
+      "range of season 24 (\u00b0C)": 7.523527,
+      "range of season 168 (\u00b0C)": 9.139104
+    },
+    "ETTh2": {
+      "trend": 0.929739,
+      "season 24": 0.564906,
+      "season 168": 0.20637,
+      "range of season 24 (\u00b0C)": 17.684606,
+      "range of season 168 (\u00b0C)": 9.379405
+    }
+  },
+  "stationarity": {
+    "ETTh1 | level": {
+      "ADF statistic": -3.127798,
+      "ADF p-value": 0.024563,
+      "ADF lags": 37,
+      "KPSS statistic": 7.304477,
+      "KPSS p-value": "< 0.01",
+      "KPSS lags": 56,
+      "verdict": "tests disagree: slow drift or a near unit root"
+    },
+    "ETTh1 | first difference": {
+      "ADF statistic": -17.707266,
+      "ADF p-value": 0.0,
+      "ADF lags": 37,
+      "KPSS statistic": 0.028676,
+      "KPSS p-value": "> 0.10",
+      "KPSS lags": 21,
+      "verdict": "stationary (both tests agree)"
+    },
+    "ETTh1 | daily difference": {
+      "ADF statistic": -15.374845,
+      "ADF p-value": 0.0,
+      "ADF lags": 37,
+      "KPSS statistic": 0.039177,
+      "KPSS p-value": "> 0.10",
+      "KPSS lags": 52,
+      "verdict": "stationary (both tests agree)"
+    },
+    "ETTh2 | level": {
+      "ADF statistic": -3.202272,
+      "ADF p-value": 0.019854,
+      "ADF lags": 29,
+      "KPSS statistic": 4.677041,
+      "KPSS p-value": "< 0.01",
+      "KPSS lags": 55,
+      "verdict": "tests disagree: slow drift or a near unit root"
+    },
+    "ETTh2 | first difference": {
+      "ADF statistic": -17.150995,
+      "ADF p-value": 0.0,
+      "ADF lags": 37,
+      "KPSS statistic": 0.011281,
+      "KPSS p-value": "> 0.10",
+      "KPSS lags": 16,
+      "verdict": "stationary (both tests agree)"
+    },
+    "ETTh2 | daily difference": {
+      "ADF statistic": -14.374383,
+      "ADF p-value": 0.0,
+      "ADF lags": 37,
+      "KPSS statistic": 0.055171,
+      "KPSS p-value": "> 0.10",
+      "KPSS lags": 51,
+      "verdict": "stationary (both tests agree)"
+    }
+  },
+  "load_correlation": {
+    "ETTh1 | HUFL": {
+      "lag 0 h": 0.199779,
+      "lag 1 h": 0.186955,
+      "lag 24 h": 0.189883,
+      "lag 168 h": 0.167471
+    },
+    "ETTh1 | HULL": {
+      "lag 0 h": 0.601444,
+      "lag 1 h": 0.607175,
+      "lag 24 h": 0.584818,
+      "lag 168 h": 0.530042
+    },
+    "ETTh1 | MUFL": {
+      "lag 0 h": 0.150241,
+      "lag 1 h": 0.13628,
+      "lag 24 h": 0.143883,
+      "lag 168 h": 0.122357
+    },
+    "ETTh1 | MULL": {
+      "lag 0 h": 0.52353,
+      "lag 1 h": 0.527911,
+      "lag 24 h": 0.510232,
+      "lag 168 h": 0.458701
+    },
+    "ETTh1 | LUFL": {
+      "lag 0 h": 0.315764,
+      "lag 1 h": 0.317162,
+      "lag 24 h": 0.29674,
+      "lag 168 h": 0.284269
+    },
+    "ETTh1 | LULL": {
+      "lag 0 h": 0.283408,
+      "lag 1 h": 0.286925,
+      "lag 24 h": 0.279456,
+      "lag 168 h": 0.297996
+    },
+    "ETTh2 | HUFL": {
+      "lag 0 h": 0.011595,
+      "lag 1 h": 0.005059,
+      "lag 24 h": -0.017747,
+      "lag 168 h": -0.025554
+    },
+    "ETTh2 | HULL": {
+      "lag 0 h": 0.103105,
+      "lag 1 h": 0.094228,
+      "lag 24 h": 0.055815,
+      "lag 168 h": 0.000598
+    },
+    "ETTh2 | MUFL": {
+      "lag 0 h": 0.246418,
+      "lag 1 h": 0.244758,
+      "lag 24 h": 0.240172,
+      "lag 168 h": 0.267233
+    },
+    "ETTh2 | MULL": {
+      "lag 0 h": 0.349448,
+      "lag 1 h": 0.342032,
+      "lag 24 h": 0.303559,
+      "lag 168 h": 0.229794
+    },
+    "ETTh2 | LUFL": {
+      "lag 0 h": -0.320112,
+      "lag 1 h": -0.325828,
+      "lag 24 h": -0.324029,
+      "lag 168 h": -0.355904
+    },
+    "ETTh2 | LULL": {
+      "lag 0 h": -0.169416,
+      "lag 1 h": -0.170628,
+      "lag 24 h": -0.171348,
+      "lag 168 h": -0.168368
+    }
+  },
+  "monash": {
+    "M4 hourly": {
+      "series": 414,
+      "median_length": 960.0,
+      "smallest_mean": 13.74375,
+      "largest_mean": 524855.04,
+      "strength_q10": 0.66824,
+      "strength_median": 0.94927,
+      "strength_q90": 0.999908,
+      "largest / smallest mean": 38188.634106
+    },
+    "Hospital": {
+      "series": 767,
+      "median_length": 72.0,
+      "smallest_mean": 9.541667,
+      "largest_mean": 11000.888889,
+      "strength_q10": 0.116186,
+      "strength_median": 0.336879,
+      "strength_q90": 0.606854,
+      "largest / smallest mean": 1152.931587
+    },
+    "Tourism monthly": {
+      "series": 366,
+      "median_length": 306.0,
+      "smallest_mean": 41.899676,
+      "largest_mean": 253432.571429,
+      "strength_q10": 0.342517,
+      "strength_median": 0.723955,
+      "strength_q90": 0.950589,
+      "largest / smallest mean": 6048.556775
+    }
+  }
+}

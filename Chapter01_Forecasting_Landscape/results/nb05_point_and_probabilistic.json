@@ -1,0 +1,1065 @@
+{
+  "scores": {
+    "ETTh1": {
+      "Naive": {
+        "MAE": 2.175972,
+        "RMSE": 2.599387,
+        "sMAPE (%)": 22.549809,
+        "MASE": 0.907456,
+        "RMSSE": 0.791524,
+        "CRPS (\u00b0C)": 1.965525,
+        "WQL": 0.198968,
+        "coverage 80%": 0.975694,
+        "width 80% (\u00b0C)": 14.669465,
+        "interval score 80%": 14.955714
+      },
+      "Seasonal naive": {
+        "MAE": 2.286819,
+        "RMSE": 2.67676,
+        "sMAPE (%)": 23.112942,
+        "MASE": 0.9539,
+        "RMSSE": 0.815252,
+        "CRPS (\u00b0C)": 1.823719,
+        "WQL": 0.186004,
+        "coverage 80%": 0.965278,
+        "width 80% (\u00b0C)": 11.235011,
+        "interval score 80%": 11.722552
+      },
+      "AutoETS": {
+        "MAE": 2.175984,
+        "RMSE": 2.599399,
+        "sMAPE (%)": 22.54992,
+        "MASE": 0.907461,
+        "RMSSE": 0.791528,
+        "CRPS (\u00b0C)": 1.96616,
+        "WQL": 0.199032,
+        "coverage 80%": 0.975694,
+        "width 80% (\u00b0C)": 14.678965,
+        "interval score 80%": 14.964659
+      },
+      "Holt-Winters damped": {
+        "MAE": 2.068665,
+        "RMSE": 2.434256,
+        "sMAPE (%)": 21.198882,
+        "MASE": 0.863134,
+        "RMSSE": 0.74153,
+        "CRPS (\u00b0C)": 1.642771,
+        "WQL": 0.169361,
+        "coverage 80%": 0.583333,
+        "width 80% (\u00b0C)": 4.805259,
+        "interval score 80%": 9.80435
+      },
+      "AutoTheta": {
+        "MAE": 2.050092,
+        "RMSE": 2.431451,
+        "sMAPE (%)": 21.078746,
+        "MASE": 0.854989,
+        "RMSSE": 0.74041,
+        "CRPS (\u00b0C)": 1.795972,
+        "WQL": 0.182357,
+        "coverage 80%": 0.972222,
+        "width 80% (\u00b0C)": 12.913763,
+        "interval score 80%": 13.140103
+      },
+      "MSTL + ETS": {
+        "MAE": 2.626143,
+        "RMSE": 3.023193,
+        "sMAPE (%)": 27.858076,
+        "MASE": 1.094688,
+        "RMSSE": 0.92024,
+        "CRPS (\u00b0C)": 1.954887,
+        "WQL": 0.197466,
+        "coverage 80%": 0.923611,
+        "width 80% (\u00b0C)": 10.964548,
+        "interval score 80%": 11.604741
+      },
+      "TBATS": {
+        "MAE": 2.034899,
+        "RMSE": 2.355116,
+        "sMAPE (%)": 21.022791,
+        "MASE": 0.848553,
+        "RMSSE": 0.717096,
+        "CRPS (\u00b0C)": 1.489286,
+        "WQL": 0.151652,
+        "coverage 80%": 0.899306,
+        "width 80% (\u00b0C)": 7.338306,
+        "interval score 80%": 8.137375
+      },
+      "AutoARIMA, 12 weeks": {
+        "MAE": 2.174565,
+        "RMSE": 2.583134,
+        "sMAPE (%)": 22.441498,
+        "MASE": 0.906758,
+        "RMSSE": 0.786486,
+        "CRPS (\u00b0C)": 1.867572,
+        "WQL": 0.189311,
+        "coverage 80%": 0.940972,
+        "width 80% (\u00b0C)": 12.729563,
+        "interval score 80%": 13.345329
+      },
+      "LightGBM global, levels, recursive": {
+        "MAE": 1.540653,
+        "RMSE": 1.818372,
+        "sMAPE (%)": 16.005677,
+        "MASE": 0.642979,
+        "RMSSE": 0.554029,
+        "CRPS (\u00b0C)": 1.217794,
+        "WQL": 0.124286,
+        "coverage 80%": 0.826389,
+        "width 80% (\u00b0C)": 5.737886,
+        "interval score 80%": 7.584485
+      },
+      "LightGBM global, standardised, recursive": {
+        "MAE": 2.771778,
+        "RMSE": 3.065628,
+        "sMAPE (%)": 27.567299,
+        "MASE": 1.155994,
+        "RMSSE": 0.933489,
+        "CRPS (\u00b0C)": 2.066726,
+        "WQL": 0.212958,
+        "coverage 80%": 0.628472,
+        "width 80% (\u00b0C)": 6.869324,
+        "interval score 80%": 10.80375
+      },
+      "LightGBM global, differenced, recursive": {
+        "MAE": 2.287037,
+        "RMSE": 2.590301,
+        "sMAPE (%)": 23.549147,
+        "MASE": 0.953449,
+        "RMSSE": 0.788519,
+        "CRPS (\u00b0C)": 1.672355,
+        "WQL": 0.170185,
+        "coverage 80%": 0.743056,
+        "width 80% (\u00b0C)": 6.281345,
+        "interval score 80%": 8.386353
+      },
+      "LightGBM local, levels, recursive": {
+        "MAE": 2.113986,
+        "RMSE": 2.474439,
+        "sMAPE (%)": 21.687981,
+        "MASE": 0.881954,
+        "RMSSE": 0.753683,
+        "CRPS (\u00b0C)": 1.682785,
+        "WQL": 0.171345,
+        "coverage 80%": 0.743056,
+        "width 80% (\u00b0C)": 6.609253,
+        "interval score 80%": 10.41645
+      },
+      "LightGBM global, levels, direct": {
+        "MAE": 2.039216,
+        "RMSE": 2.524935,
+        "sMAPE (%)": 21.085437,
+        "MASE": 0.850152,
+        "RMSSE": 0.768672,
+        "CRPS (\u00b0C)": null,
+        "WQL": null,
+        "coverage 80%": null,
+        "width 80% (\u00b0C)": null,
+        "interval score 80%": null
+      },
+      "N-BEATS (interpretable)": {
+        "MAE": 1.631133,
+        "RMSE": 1.94566,
+        "sMAPE (%)": 17.106969,
+        "MASE": 0.680469,
+        "RMSSE": 0.592588,
+        "CRPS (\u00b0C)": 1.249216,
+        "WQL": 0.126655,
+        "coverage 80%": 0.65625,
+        "width 80% (\u00b0C)": 3.772931,
+        "interval score 80%": 7.074772
+      },
+      "N-HiTS, global": {
+        "MAE": 1.577077,
+        "RMSE": 1.885496,
+        "sMAPE (%)": 16.515758,
+        "MASE": 0.657826,
+        "RMSSE": 0.574222,
+        "CRPS (\u00b0C)": 1.245371,
+        "WQL": 0.125551,
+        "coverage 80%": 0.652778,
+        "width 80% (\u00b0C)": 3.967514,
+        "interval score 80%": 7.682321
+      },
+      "TFT": {
+        "MAE": 1.932293,
+        "RMSE": 2.224458,
+        "sMAPE (%)": 19.834693,
+        "MASE": 0.805949,
+        "RMSSE": 0.677398,
+        "CRPS (\u00b0C)": 1.408251,
+        "WQL": 0.143606,
+        "coverage 80%": 0.854167,
+        "width 80% (\u00b0C)": 6.003499,
+        "interval score 80%": 7.310549
+      },
+      "DeepAR": {
+        "MAE": 2.182438,
+        "RMSE": 2.686704,
+        "sMAPE (%)": 21.337921,
+        "MASE": 0.910539,
+        "RMSSE": 0.818417,
+        "CRPS (\u00b0C)": 2.039859,
+        "WQL": 0.211802,
+        "coverage 80%": 0.274306,
+        "width 80% (\u00b0C)": 1.152639,
+        "interval score 80%": 18.072906
+      },
+      "AutoARIMA, full history (Zoo)": {
+        "MAE": 1.836773,
+        "RMSE": 2.219506,
+        "sMAPE (%)": 18.955923,
+        "MASE": 0.765974,
+        "RMSSE": 0.675816,
+        "CRPS (\u00b0C)": 1.443503,
+        "WQL": 0.146286,
+        "coverage 80%": 0.951389,
+        "width 80% (\u00b0C)": 8.672011,
+        "interval score 80%": 9.119973
+      },
+      "N-HiTS (Zoo)": {
+        "MAE": 2.021439,
+        "RMSE": 2.377667,
+        "sMAPE (%)": 20.748001,
+        "MASE": 0.842915,
+        "RMSSE": 0.723906,
+        "CRPS (\u00b0C)": 1.491245,
+        "WQL": 0.151913,
+        "coverage 80%": 0.8125,
+        "width 80% (\u00b0C)": 6.587477,
+        "interval score 80%": 7.917984
+      },
+      "Chronos-T5-Small (Zoo)": {
+        "MAE": 2.20925,
+        "RMSE": 2.617079,
+        "sMAPE (%)": 22.907864,
+        "MASE": 0.921308,
+        "RMSSE": 0.796919,
+        "CRPS (\u00b0C)": 1.885468,
+        "WQL": 0.190989,
+        "coverage 80%": 0.336806,
+        "width 80% (\u00b0C)": 2.599844,
+        "interval score 80%": 13.498593
+      }
+    },
+    "ETTh2": {
+      "Naive": {
+        "MAE": 6.09892,
+        "RMSE": 7.474984,
+        "sMAPE (%)": 27.010323,
+        "MASE": 2.001676,
+        "RMSSE": 1.737982,
+        "CRPS (\u00b0C)": 4.732481,
+        "WQL": 0.201694,
+        "coverage 80%": 0.802083,
+        "width 80% (\u00b0C)": 19.567559,
+        "interval score 80%": 28.593237
+      },
+      "Seasonal naive": {
+        "MAE": 4.895003,
+        "RMSE": 6.182846,
+        "sMAPE (%)": 21.8126,
+        "MASE": 1.607292,
+        "RMSSE": 1.438216,
+        "CRPS (\u00b0C)": 3.998542,
+        "WQL": 0.172195,
+        "coverage 80%": 0.847222,
+        "width 80% (\u00b0C)": 18.343999,
+        "interval score 80%": 26.117502
+      },
+      "AutoETS": {
+        "MAE": 6.133111,
+        "RMSE": 7.512637,
+        "sMAPE (%)": 27.175004,
+        "MASE": 2.012873,
+        "RMSSE": 1.746719,
+        "CRPS (\u00b0C)": 4.899037,
+        "WQL": 0.208474,
+        "coverage 80%": 0.590278,
+        "width 80% (\u00b0C)": 12.15726,
+        "interval score 80%": 31.762957
+      },
+      "Holt-Winters damped": {
+        "MAE": 5.141791,
+        "RMSE": 5.897196,
+        "sMAPE (%)": 23.548119,
+        "MASE": 1.688317,
+        "RMSSE": 1.371689,
+        "CRPS (\u00b0C)": 4.168887,
+        "WQL": 0.180944,
+        "coverage 80%": 0.4375,
+        "width 80% (\u00b0C)": 8.4954,
+        "interval score 80%": 26.7688
+      },
+      "AutoTheta": {
+        "MAE": 5.48726,
+        "RMSE": 6.532941,
+        "sMAPE (%)": 24.457397,
+        "MASE": 1.800959,
+        "RMSSE": 1.518983,
+        "CRPS (\u00b0C)": 4.138574,
+        "WQL": 0.176351,
+        "coverage 80%": 0.753472,
+        "width 80% (\u00b0C)": 13.77754,
+        "interval score 80%": 22.931168
+      },
+      "MSTL + ETS": {
+        "MAE": 5.606622,
+        "RMSE": 6.631583,
+        "sMAPE (%)": 24.856701,
+        "MASE": 1.839843,
+        "RMSSE": 1.541851,
+        "CRPS (\u00b0C)": 4.096112,
+        "WQL": 0.175904,
+        "coverage 80%": 0.805556,
+        "width 80% (\u00b0C)": 16.806969,
+        "interval score 80%": 21.604009
+      },
+      "TBATS": {
+        "MAE": 6.166205,
+        "RMSE": 7.046136,
+        "sMAPE (%)": 28.11405,
+        "MASE": 2.023529,
+        "RMSSE": 1.638188,
+        "CRPS (\u00b0C)": 4.541036,
+        "WQL": 0.193849,
+        "coverage 80%": 0.736111,
+        "width 80% (\u00b0C)": 17.723766,
+        "interval score 80%": 25.310368
+      },
+      "AutoARIMA, 12 weeks": {
+        "MAE": 4.246412,
+        "RMSE": 5.248088,
+        "sMAPE (%)": 18.634101,
+        "MASE": 1.394388,
+        "RMSSE": 1.220817,
+        "CRPS (\u00b0C)": 3.259248,
+        "WQL": 0.141509,
+        "coverage 80%": 0.857639,
+        "width 80% (\u00b0C)": 14.20586,
+        "interval score 80%": 19.551884
+      },
+      "LightGBM global, levels, recursive": {
+        "MAE": 5.70493,
+        "RMSE": 6.80644,
+        "sMAPE (%)": 25.474652,
+        "MASE": 1.87228,
+        "RMSSE": 1.582491,
+        "CRPS (\u00b0C)": 4.381207,
+        "WQL": 0.185833,
+        "coverage 80%": 0.489583,
+        "width 80% (\u00b0C)": 10.573214,
+        "interval score 80%": 24.667217
+      },
+      "LightGBM global, standardised, recursive": {
+        "MAE": 4.836416,
+        "RMSE": 6.091889,
+        "sMAPE (%)": 20.757233,
+        "MASE": 1.587013,
+        "RMSSE": 1.416261,
+        "CRPS (\u00b0C)": 3.806869,
+        "WQL": 0.162879,
+        "coverage 80%": 0.576389,
+        "width 80% (\u00b0C)": 10.200678,
+        "interval score 80%": 22.520566
+      },
+      "LightGBM global, differenced, recursive": {
+        "MAE": 4.352682,
+        "RMSE": 5.679435,
+        "sMAPE (%)": 18.615174,
+        "MASE": 1.428531,
+        "RMSSE": 1.32052,
+        "CRPS (\u00b0C)": 3.378587,
+        "WQL": 0.144846,
+        "coverage 80%": 0.645833,
+        "width 80% (\u00b0C)": 11.11091,
+        "interval score 80%": 19.053173
+      },
+      "LightGBM local, levels, recursive": {
+        "MAE": 4.50242,
+        "RMSE": 5.719265,
+        "sMAPE (%)": 19.247277,
+        "MASE": 1.477635,
+        "RMSSE": 1.329758,
+        "CRPS (\u00b0C)": 3.493637,
+        "WQL": 0.150286,
+        "coverage 80%": 0.628472,
+        "width 80% (\u00b0C)": 10.628452,
+        "interval score 80%": 19.922351
+      },
+      "LightGBM global, levels, direct": {
+        "MAE": 5.763299,
+        "RMSE": 7.280217,
+        "sMAPE (%)": 25.25348,
+        "MASE": 1.890811,
+        "RMSSE": 1.692293,
+        "CRPS (\u00b0C)": null,
+        "WQL": null,
+        "coverage 80%": null,
+        "width 80% (\u00b0C)": null,
+        "interval score 80%": null
+      },
+      "N-BEATS (interpretable)": {
+        "MAE": 3.494232,
+        "RMSE": 4.475676,
+        "sMAPE (%)": 15.239482,
+        "MASE": 1.14726,
+        "RMSSE": 1.041015,
+        "CRPS (\u00b0C)": 2.699489,
+        "WQL": 0.117005,
+        "coverage 80%": 0.732639,
+        "width 80% (\u00b0C)": 9.517289,
+        "interval score 80%": 16.074647
+      },
+      "N-HiTS, global": {
+        "MAE": 3.136444,
+        "RMSE": 4.047119,
+        "sMAPE (%)": 13.708295,
+        "MASE": 1.029709,
+        "RMSSE": 0.941268,
+        "CRPS (\u00b0C)": 2.44594,
+        "WQL": 0.105417,
+        "coverage 80%": 0.8125,
+        "width 80% (\u00b0C)": 10.761683,
+        "interval score 80%": 14.101503
+      },
+      "TFT": {
+        "MAE": 3.691094,
+        "RMSE": 4.692672,
+        "sMAPE (%)": 15.882754,
+        "MASE": 1.211453,
+        "RMSSE": 1.091154,
+        "CRPS (\u00b0C)": 2.799341,
+        "WQL": 0.120223,
+        "coverage 80%": 0.84375,
+        "width 80% (\u00b0C)": 12.714686,
+        "interval score 80%": 14.703348
+      },
+      "DeepAR": {
+        "MAE": 6.209165,
+        "RMSE": 7.245498,
+        "sMAPE (%)": 24.747933,
+        "MASE": 2.038476,
+        "RMSSE": 1.685204,
+        "CRPS (\u00b0C)": 5.79692,
+        "WQL": 0.255468,
+        "coverage 80%": 0.121528,
+        "width 80% (\u00b0C)": 2.966353,
+        "interval score 80%": 51.165657
+      },
+      "AutoARIMA, full history (Zoo)": {
+        "MAE": 4.6969,
+        "RMSE": 5.623427,
+        "sMAPE (%)": 21.107641,
+        "MASE": 1.542317,
+        "RMSSE": 1.308132,
+        "CRPS (\u00b0C)": 3.621369,
+        "WQL": 0.156693,
+        "coverage 80%": 0.822917,
+        "width 80% (\u00b0C)": 14.438921,
+        "interval score 80%": 21.95569
+      },
+      "N-HiTS (Zoo)": {
+        "MAE": 3.692097,
+        "RMSE": 4.661931,
+        "sMAPE (%)": 16.103379,
+        "MASE": 1.211913,
+        "RMSSE": 1.08411,
+        "CRPS (\u00b0C)": 2.771735,
+        "WQL": 0.119481,
+        "coverage 80%": 0.770833,
+        "width 80% (\u00b0C)": 11.15833,
+        "interval score 80%": 14.775005
+      },
+      "Chronos-T5-Small (Zoo)": {
+        "MAE": 3.926896,
+        "RMSE": 5.169051,
+        "sMAPE (%)": 16.936359,
+        "MASE": 1.289135,
+        "RMSSE": 1.202169,
+        "CRPS (\u00b0C)": 3.085238,
+        "WQL": 0.133476,
+        "coverage 80%": 0.513889,
+        "width 80% (\u00b0C)": 6.190683,
+        "interval score 80%": 18.954376
+      }
+    }
+  },
+  "rank_agreement": {
+    "ETTh1": {
+      "MAE": {
+        "MAE": 1.0,
+        "RMSE": 0.966667,
+        "sMAPE (%)": 0.980702,
+        "MASE": 0.998246,
+        "RMSSE": 0.966667,
+        "CRPS (\u00b0C)": 0.863158,
+        "WQL": 0.863158,
+        "interval score 80%": 0.670175
+      },
+      "RMSE": {
+        "MAE": 0.966667,
+        "RMSE": 1.0,
+        "sMAPE (%)": 0.929825,
+        "MASE": 0.973684,
+        "RMSSE": 1.0,
+        "CRPS (\u00b0C)": 0.938596,
+        "WQL": 0.938596,
+        "interval score 80%": 0.768421
+      },
+      "sMAPE (%)": {
+        "MAE": 0.980702,
+        "RMSE": 0.929825,
+        "sMAPE (%)": 1.0,
+        "MASE": 0.978947,
+        "RMSSE": 0.929825,
+        "CRPS (\u00b0C)": 0.82807,
+        "WQL": 0.82807,
+        "interval score 80%": 0.64386
+      },
+      "MASE": {
+        "MAE": 0.998246,
+        "RMSE": 0.973684,
+        "sMAPE (%)": 0.978947,
+        "MASE": 1.0,
+        "RMSSE": 0.973684,
+        "CRPS (\u00b0C)": 0.868421,
+        "WQL": 0.868421,
+        "interval score 80%": 0.680702
+      },
+      "RMSSE": {
+        "MAE": 0.966667,
+        "RMSE": 1.0,
+        "sMAPE (%)": 0.929825,
+        "MASE": 0.973684,
+        "RMSSE": 1.0,
+        "CRPS (\u00b0C)": 0.938596,
+        "WQL": 0.938596,
+        "interval score 80%": 0.768421
+      },
+      "CRPS (\u00b0C)": {
+        "MAE": 0.863158,
+        "RMSE": 0.938596,
+        "sMAPE (%)": 0.82807,
+        "MASE": 0.868421,
+        "RMSSE": 0.938596,
+        "CRPS (\u00b0C)": 1.0,
+        "WQL": 1.0,
+        "interval score 80%": 0.887719
+      },
+      "WQL": {
+        "MAE": 0.863158,
+        "RMSE": 0.938596,
+        "sMAPE (%)": 0.82807,
+        "MASE": 0.868421,
+        "RMSSE": 0.938596,
+        "CRPS (\u00b0C)": 1.0,
+        "WQL": 1.0,
+        "interval score 80%": 0.887719
+      },
+      "interval score 80%": {
+        "MAE": 0.670175,
+        "RMSE": 0.768421,
+        "sMAPE (%)": 0.64386,
+        "MASE": 0.680702,
+        "RMSSE": 0.768421,
+        "CRPS (\u00b0C)": 0.887719,
+        "WQL": 0.887719,
+        "interval score 80%": 1.0
+      }
+    },
+    "ETTh2": {
+      "MAE": {
+        "MAE": 1.0,
+        "RMSE": 0.973684,
+        "sMAPE (%)": 0.970175,
+        "MASE": 1.0,
+        "RMSSE": 0.973684,
+        "CRPS (\u00b0C)": 0.985965,
+        "WQL": 0.985965,
+        "interval score 80%": 0.921053
+      },
+      "RMSE": {
+        "MAE": 0.973684,
+        "RMSE": 1.0,
+        "sMAPE (%)": 0.957895,
+        "MASE": 0.973684,
+        "RMSSE": 1.0,
+        "CRPS (\u00b0C)": 0.970175,
+        "WQL": 0.970175,
+        "interval score 80%": 0.905263
+      },
+      "sMAPE (%)": {
+        "MAE": 0.970175,
+        "RMSE": 0.957895,
+        "sMAPE (%)": 1.0,
+        "MASE": 0.970175,
+        "RMSSE": 0.957895,
+        "CRPS (\u00b0C)": 0.952632,
+        "WQL": 0.952632,
+        "interval score 80%": 0.878947
+      },
+      "MASE": {
+        "MAE": 1.0,
+        "RMSE": 0.973684,
+        "sMAPE (%)": 0.970175,
+        "MASE": 1.0,
+        "RMSSE": 0.973684,
+        "CRPS (\u00b0C)": 0.985965,
+        "WQL": 0.985965,
+        "interval score 80%": 0.921053
+      },
+      "RMSSE": {
+        "MAE": 0.973684,
+        "RMSE": 1.0,
+        "sMAPE (%)": 0.957895,
+        "MASE": 0.973684,
+        "RMSSE": 1.0,
+        "CRPS (\u00b0C)": 0.970175,
+        "WQL": 0.970175,
+        "interval score 80%": 0.905263
+      },
+      "CRPS (\u00b0C)": {
+        "MAE": 0.985965,
+        "RMSE": 0.970175,
+        "sMAPE (%)": 0.952632,
+        "MASE": 0.985965,
+        "RMSSE": 0.970175,
+        "CRPS (\u00b0C)": 1.0,
+        "WQL": 1.0,
+        "interval score 80%": 0.95614
+      },
+      "WQL": {
+        "MAE": 0.985965,
+        "RMSE": 0.970175,
+        "sMAPE (%)": 0.952632,
+        "MASE": 0.985965,
+        "RMSSE": 0.970175,
+        "CRPS (\u00b0C)": 1.0,
+        "WQL": 1.0,
+        "interval score 80%": 0.95614
+      },
+      "interval score 80%": {
+        "MAE": 0.921053,
+        "RMSE": 0.905263,
+        "sMAPE (%)": 0.878947,
+        "MASE": 0.921053,
+        "RMSSE": 0.905263,
+        "CRPS (\u00b0C)": 0.95614,
+        "WQL": 0.95614,
+        "interval score 80%": 1.0
+      }
+    }
+  },
+  "coverage_by_level": {
+    "Naive": {
+      "20%": 0.244792,
+      "40%": 0.543403,
+      "60%": 0.767361,
+      "80%": 0.888889
+    },
+    "Seasonal naive": {
+      "20%": 0.25,
+      "40%": 0.546875,
+      "60%": 0.78125,
+      "80%": 0.90625
+    },
+    "AutoETS": {
+      "20%": 0.206597,
+      "40%": 0.477431,
+      "60%": 0.631944,
+      "80%": 0.782986
+    },
+    "Holt-Winters damped": {
+      "20%": 0.133681,
+      "40%": 0.244792,
+      "60%": 0.385417,
+      "80%": 0.510417
+    },
+    "AutoTheta": {
+      "20%": 0.208333,
+      "40%": 0.458333,
+      "60%": 0.651042,
+      "80%": 0.862847
+    },
+    "MSTL + ETS": {
+      "20%": 0.152778,
+      "40%": 0.345486,
+      "60%": 0.616319,
+      "80%": 0.864583
+    },
+    "TBATS": {
+      "20%": 0.112847,
+      "40%": 0.302083,
+      "60%": 0.588542,
+      "80%": 0.817708
+    },
+    "AutoARIMA, 12 weeks": {
+      "20%": 0.227431,
+      "40%": 0.539931,
+      "60%": 0.760417,
+      "80%": 0.899306
+    },
+    "LightGBM global, levels, recursive": {
+      "20%": 0.130208,
+      "40%": 0.272569,
+      "60%": 0.477431,
+      "80%": 0.657986
+    },
+    "LightGBM global, standardised, recursive": {
+      "20%": 0.111111,
+      "40%": 0.211806,
+      "60%": 0.381944,
+      "80%": 0.602431
+    },
+    "LightGBM global, differenced, recursive": {
+      "20%": 0.149306,
+      "40%": 0.298611,
+      "60%": 0.480903,
+      "80%": 0.694444
+    },
+    "LightGBM local, levels, recursive": {
+      "20%": 0.170139,
+      "40%": 0.300347,
+      "60%": 0.493056,
+      "80%": 0.685764
+    },
+    "N-BEATS (interpretable)": {
+      "20%": 0.126736,
+      "40%": 0.260417,
+      "60%": 0.486111,
+      "80%": 0.694444
+    },
+    "N-HiTS, global": {
+      "20%": 0.147569,
+      "40%": 0.336806,
+      "60%": 0.539931,
+      "80%": 0.732639
+    },
+    "TFT": {
+      "20%": 0.164931,
+      "40%": 0.333333,
+      "60%": 0.548611,
+      "80%": 0.848958
+    },
+    "DeepAR": {
+      "20%": 0.027778,
+      "40%": 0.069444,
+      "60%": 0.123264,
+      "80%": 0.197917
+    },
+    "AutoARIMA, full history (Zoo)": {
+      "20%": 0.192708,
+      "40%": 0.442708,
+      "60%": 0.71875,
+      "80%": 0.887153
+    },
+    "N-HiTS (Zoo)": {
+      "20%": 0.15625,
+      "40%": 0.359375,
+      "60%": 0.564236,
+      "80%": 0.791667
+    },
+    "Chronos-T5-Small (Zoo)": {
+      "20%": 0.067708,
+      "40%": 0.164931,
+      "60%": 0.282986,
+      "80%": 0.425347
+    }
+  },
+  "quantile_rank_histograms": {
+    "Seasonal naive": [
+      0.013889,
+      0.067708,
+      0.142361,
+      0.133681,
+      0.107639,
+      0.142361,
+      0.163194,
+      0.092014,
+      0.057292,
+      0.079861
+    ],
+    "TBATS": [
+      0.085069,
+      0.090278,
+      0.085069,
+      0.064236,
+      0.038194,
+      0.074653,
+      0.125,
+      0.201389,
+      0.138889,
+      0.097222
+    ],
+    "AutoARIMA, full history (Zoo)": [
+      0.026042,
+      0.059028,
+      0.133681,
+      0.114583,
+      0.092014,
+      0.100694,
+      0.135417,
+      0.142361,
+      0.109375,
+      0.086806
+    ],
+    "LightGBM global, levels, recursive": [
+      0.098958,
+      0.09375,
+      0.092014,
+      0.048611,
+      0.057292,
+      0.072917,
+      0.09375,
+      0.112847,
+      0.086806,
+      0.243056
+    ],
+    "N-HiTS, global": [
+      0.050347,
+      0.074653,
+      0.114583,
+      0.098958,
+      0.069444,
+      0.078125,
+      0.090278,
+      0.088542,
+      0.118056,
+      0.217014
+    ],
+    "TFT": [
+      0.059028,
+      0.119792,
+      0.104167,
+      0.072917,
+      0.067708,
+      0.097222,
+      0.095486,
+      0.111111,
+      0.180556,
+      0.092014
+    ],
+    "DeepAR": [
+      0.652778,
+      0.045139,
+      0.026042,
+      0.015625,
+      0.017361,
+      0.010417,
+      0.026042,
+      0.027778,
+      0.029514,
+      0.149306
+    ],
+    "Chronos-T5-Small (Zoo)": [
+      0.215278,
+      0.065972,
+      0.032986,
+      0.050347,
+      0.036458,
+      0.03125,
+      0.046875,
+      0.085069,
+      0.076389,
+      0.359375
+    ]
+  },
+  "best_by_window": {
+    "ETTh1, window 1": {
+      "best MASE": "LightGBM global, levels, recursive (0.31)",
+      "best WQL": "LightGBM global, levels, recursive (0.068)"
+    },
+    "ETTh1, window 2": {
+      "best MASE": "N-HiTS, global (0.57)",
+      "best WQL": "N-HiTS, global (0.106)"
+    },
+    "ETTh1, window 3": {
+      "best MASE": "N-HiTS (Zoo) (0.87)",
+      "best WQL": "TBATS (0.153)"
+    },
+    "ETTh2, window 1": {
+      "best MASE": "N-BEATS (interpretable) (0.63)",
+      "best WQL": "N-BEATS (interpretable) (0.064)"
+    },
+    "ETTh2, window 2": {
+      "best MASE": "N-HiTS, global (1.07)",
+      "best WQL": "N-HiTS, global (0.110)"
+    },
+    "ETTh2, window 3": {
+      "best MASE": "TFT (1.34)",
+      "best WQL": "TFT (0.131)"
+    }
+  },
+  "diebold_mariano": [
+    {
+      "data": "ETTh1",
+      "A": "LightGBM global, levels, recursive",
+      "B": "N-HiTS, global",
+      "MAE A - MAE B (\u00b0C)": -0.036423,
+      "DM, lag 0": -0.602189,
+      "p, lag 0": 0.547048,
+      "DM, lag 24": -0.155002,
+      "p, lag 24": 0.87682,
+      "DM, lag 96": -0.19373,
+      "p, lag 96": 0.846387
+    },
+    {
+      "data": "ETTh1",
+      "A": "N-HiTS, global",
+      "B": "N-HiTS (Zoo)",
+      "MAE A - MAE B (\u00b0C)": -0.444363,
+      "DM, lag 0": -10.565113,
+      "p, lag 0": 0.0,
+      "DM, lag 24": -2.77253,
+      "p, lag 24": 0.005562,
+      "DM, lag 96": -2.609052,
+      "p, lag 96": 0.009079
+    },
+    {
+      "data": "ETTh1",
+      "A": "N-HiTS, global",
+      "B": "Chronos-T5-Small (Zoo)",
+      "MAE A - MAE B (\u00b0C)": -0.632173,
+      "DM, lag 0": -14.303945,
+      "p, lag 0": 0.0,
+      "DM, lag 24": -5.259996,
+      "p, lag 24": 0.0,
+      "DM, lag 96": -5.557409,
+      "p, lag 96": 0.0
+    },
+    {
+      "data": "ETTh1",
+      "A": "Chronos-T5-Small (Zoo)",
+      "B": "Seasonal naive",
+      "MAE A - MAE B (\u00b0C)": -0.07757,
+      "DM, lag 0": -1.258859,
+      "p, lag 0": 0.208081,
+      "DM, lag 24": -0.453696,
+      "p, lag 24": 0.650048,
+      "DM, lag 96": -0.444518,
+      "p, lag 96": 0.656668
+    },
+    {
+      "data": "ETTh2",
+      "A": "LightGBM global, levels, recursive",
+      "B": "N-HiTS, global",
+      "MAE A - MAE B (\u00b0C)": 2.568486,
+      "DM, lag 0": 14.97444,
+      "p, lag 0": 0.0,
+      "DM, lag 24": 5.758959,
+      "p, lag 24": 0.0,
+      "DM, lag 96": 5.060531,
+      "p, lag 96": 0.0
+    },
+    {
+      "data": "ETTh2",
+      "A": "N-HiTS, global",
+      "B": "N-HiTS (Zoo)",
+      "MAE A - MAE B (\u00b0C)": -0.555652,
+      "DM, lag 0": -10.785716,
+      "p, lag 0": 0.0,
+      "DM, lag 24": -4.023736,
+      "p, lag 24": 5.7e-05,
+      "DM, lag 96": -4.247209,
+      "p, lag 96": 2.2e-05
+    },
+    {
+      "data": "ETTh2",
+      "A": "N-HiTS, global",
+      "B": "Chronos-T5-Small (Zoo)",
+      "MAE A - MAE B (\u00b0C)": -0.790451,
+      "DM, lag 0": -8.135917,
+      "p, lag 0": 0.0,
+      "DM, lag 24": -4.795617,
+      "p, lag 24": 2e-06,
+      "DM, lag 96": -6.14317,
+      "p, lag 96": 0.0
+    },
+    {
+      "data": "ETTh2",
+      "A": "Chronos-T5-Small (Zoo)",
+      "B": "Seasonal naive",
+      "MAE A - MAE B (\u00b0C)": -0.968108,
+      "DM, lag 0": -7.20671,
+      "p, lag 0": 0.0,
+      "DM, lag 24": -2.417275,
+      "p, lag 24": 0.015637,
+      "DM, lag 96": -1.639764,
+      "p, lag 96": 0.101054
+    }
+  ],
+  "crps_three_ways": {
+    "AutoARIMA, full history (Zoo)": {
+      "all pairs": 1.329772,
+      "sorted samples": 1.329772,
+      "pinball, 128 levels": 1.329772,
+      "pinball, 9 levels": 1.443503,
+      "9 levels / exact": 1.085527
+    },
+    "N-HiTS (Zoo)": {
+      "all pairs": 1.364325,
+      "sorted samples": 1.364325,
+      "pinball, 128 levels": 1.364325,
+      "pinball, 9 levels": 1.491245,
+      "9 levels / exact": 1.093027
+    },
+    "Chronos-T5-Small (Zoo)": {
+      "all pairs": 1.754177,
+      "sorted samples": 1.754177,
+      "pinball, 128 levels": 1.754177,
+      "pinball, 9 levels": 1.885468,
+      "9 levels / exact": 1.074845
+    }
+  },
+  "decision_cost": {
+    "N-HiTS, global": {
+      "plan at the median": 6.865502,
+      "plan at the 0.8 quantile": 4.271734,
+      "hours above the 0.8 quantile": 0.335069,
+      "saving (%)": 37.77973
+    },
+    "TFT": {
+      "plan at the median": 7.954983,
+      "plan at the 0.8 quantile": 4.339127,
+      "hours above the 0.8 quantile": 0.272569,
+      "saving (%)": 45.453978
+    },
+    "TBATS": {
+      "plan at the median": 12.646281,
+      "plan at the 0.8 quantile": 5.265777,
+      "hours above the 0.8 quantile": 0.236111,
+      "saving (%)": 58.361064
+    },
+    "AutoARIMA, full history (Zoo)": {
+      "plan at the median": 9.279574,
+      "plan at the 0.8 quantile": 5.807764,
+      "hours above the 0.8 quantile": 0.196181,
+      "saving (%)": 37.413463
+    },
+    "DeepAR": {
+      "plan at the median": 5.860097,
+      "plan at the 0.8 quantile": 5.816627,
+      "hours above the 0.8 quantile": 0.178819,
+      "saving (%)": 0.74179
+    },
+    "Chronos-T5-Small (Zoo)": {
+      "plan at the median": 8.899079,
+      "plan at the 0.8 quantile": 5.857886,
+      "hours above the 0.8 quantile": 0.435764,
+      "saving (%)": 34.174244
+    },
+    "LightGBM global, levels, recursive": {
+      "plan at the median": 11.452184,
+      "plan at the 0.8 quantile": 6.728178,
+      "hours above the 0.8 quantile": 0.329861,
+      "saving (%)": 41.249829
+    },
+    "Seasonal naive": {
+      "plan at the median": 9.722695,
+      "plan at the 0.8 quantile": 7.474414,
+      "hours above the 0.8 quantile": 0.137153,
+      "saving (%)": 23.124054
+    }
+  }
+}

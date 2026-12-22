@@ -1,58 +1,34 @@
-# Packaging validation — 2026-11-16
+# Validation, version 2: 21 December 2026
 
-The supplied Chapter 1 resources were reorganized for the book repository's
-`ChapterNN_<Topic>` layout. The measured book results were retained; packaging
-did not rerun model training or inference.
+Version 2 adds Notebooks 00 and 02 to 07, extends Notebook 01 (MASE and WQL, the ETTh2 run, why Chronos's intervals
+collapse) and adds ETTh2 and three Monash datasets. The checks below were run on a four-core laptop-class CPU with no
+GPU, in the environment of `requirements/env-ch01.txt` on Python 3.12.
 
 | Check | Outcome |
 |---|---|
-| Clean Python 3.12.14 inspection environment, pinned requirements | Installed; `pip check` passed |
-| Full test suite in a fresh local Git clone | **37 passed** |
-| All default notebook code cells, in order in a fresh process | **10 passed**, with three rich figure outputs |
-| Frozen data, results, and figure files before/after notebook execution | **39 unchanged**, checked by SHA-256 |
-| Notebook and read-only checks in the fresh clone | Git working tree stayed clean |
-| Model/origin sample archives | All **9** combinations verified against ETTh1 targets |
-| Per-origin and aggregate scores, forecast timestamps and intervals | Recomputed and matched retained artifacts |
-| GIFT sources and table | Eight source files hash-verified; 97-configuration aggregation matched |
-| Figure generation | Four teaching illustrations regenerated in temporary destinations; frozen figures unchanged |
-| New run behavior | Separate outputs, failed-model isolation, selected-model status, nonempty/protected-path rejection tested |
-| Root README addition | Additive, idempotent insertion tested; existing rows and CRLF line endings preserved |
-| Notebook path discovery | Repository root, chapter directory, and nested directory tested |
-| Printed `code/run_zoo.py` command | Compatibility wrapper and CLI help checked |
-| Model implementation bodies | AutoARIMA, N-HiTS, Chronos, and Gaussian sampling functions unchanged from supplied code |
-| Model dependency metadata | Linux CPU/Python 3.12 resolution passed for 160 packages |
+| All eight notebooks, run in order, each in a fresh Jupyter kernel (nbclient) | 8 of 8 ran without errors, in 817 seconds in total |
+| A second run of Notebooks 02 to 07 | Forecasts of Notebooks 02, 03 and 04 byte-identical to the first run; the summaries of Notebooks 02, 06 and 07 differ only in measured run times |
+| Rerun of the Zoo with `scripts/run_zoo.py` (ETTh1 and ETTh2) | Samples identical to the stored ones |
+| Test suite (`python -m pytest -q`) | 104 passed |
+| The 39 files of version 1 under `data/`, `results/` and `figures/` | Byte-identical to version 1 |
+| Datasets | ETTh1, ETTh2 and the three Monash files are checked against their SHA-256 digests each time they are loaded |
+| GIFT-Eval result files (commit `ba660bb`) | Checked against `results/gift_ba660bb/SHA256SUMS` each time they are loaded |
+| Maths in the notebook text | Checked by a script for LaTeX commands that the Colab and GitHub renderers do not display |
+| References | Every DOI checked against Crossref and every arXiv identifier against arXiv on 21 December 2026 |
 
-## Execution method and limits
+## What the tests cover
 
-The notebook was evaluated using a fresh-process **IPython InteractiveShell**,
-with all cells sharing one clean namespace and rich display outputs captured
-into the `.ipynb` file. The notebook metadata records this execution method.
+The tests added in version 2 (`tests/test_new_notebooks.py`) check the new scores (sMAPE, the quantile rank used for
+calibration, the Diebold-Mariano test), the Monash split and series counts (414, 767 and 366), which Monash datasets
+Chronos saw in training, the GIFT-Eval panorama values, scoring of point-only forecasts, the nested subsets of
+Notebook 07, the saved forecasts that Notebook 05 reads, and that every notebook has been run, has no error outputs and
+no unfilled text. The tests of version 1 still cover the Zoo's scores, the seasonal naive rule, the saved results and
+the teaching figures.
 
-The repository's ordinary Jupyter/nbclient runner was attempted, but the execution
-environment rejected both TCP and local IPC socket binds before any notebook
-code ran. Therefore normal Jupyter kernel startup and hosted Google Colab
-execution are **not claimed as tested**. The public notebook uses standard
-Python/Jupyter code and contains no environment-specific workaround. Readers
-can run the repository's normal notebook runner on their own machine.
+## Limits
 
-The fresh clone was a **local test repository** containing this chapter and the
-inspected root README, ignore rules, licence, maintenance guide, and notebook
-runner. It was not a published GitHub branch. The Colab badge is prepared for
-`main` and becomes live after the author pushes/merges Chapter 1.
-
-No checkpoint weights were downloaded during these packaging checks. The full
-model environment was resolved from package metadata, not installed and run.
-The optional smaller Chronos generation batch remains outside the original
-executed experiment. These limits are separate from the earlier model execution
-recorded in `results/manifest.json`.
-
-## Preserved evidence
-
-The 39 retained files under `data/`, `results/`, and `figures/` are byte-identical
-to their supplied Chapter 1 counterparts. The original execution and source
-manifests were not rewritten to describe this packaging session. New model
-runs and figure/table regeneration use separate directories and provenance.
-
-For a local recheck, install `requirements-inspect.txt` and follow the commands in
-`README.md`. Full model reruns are optional and use
-`MODEL_ENVIRONMENT.md`.
+Google Colab runs are not part of this record. Run times depend on the machine: Notebooks 06 and 07 print the times
+they measure, and their text describes them in round numbers. The neural models in Notebooks 01, 04 and 07 use fixed
+seeds, so a rerun on the same CPU gives the same forecasts; on another CPU type or on a GPU, small numerical
+differences in training can change the last digits of their scores. Chronos-T5-Small and Chronos-Bolt-Small are pinned
+to a model revision, recorded in `THIRD_PARTY_NOTICES.md`.

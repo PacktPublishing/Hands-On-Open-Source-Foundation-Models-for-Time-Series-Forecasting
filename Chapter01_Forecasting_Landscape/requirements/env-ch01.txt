@@ -1,0 +1,25 @@
+# env-ch01 (Python 3.12 or 3.13): every Chapter 1 notebook (00 to 07).
+# Keeps the model pins of the original Forecasting Zoo run (statsforecast, neuralforecast, chronos-forecasting,
+# transformers) and adds the libraries of the new notebooks. On Colab the setup cell keeps Colab's own torch.
+torch==2.15.0
+statsforecast==2.1.1
+mlforecast==1.1.0
+neuralforecast==3.3.1
+chronos-forecasting==2.3.2
+transformers==4.57.6
+accelerate==1.15.0
+huggingface-hub==0.36.2
+lightgbm==4.7.0
+statsmodels==0.15.0
+scikit-learn==1.7.2
+utilsforecast==0.2.17
+coreforecast==0.0.20
+numpy==2.5.4
+pandas==2.3.3
+scipy==1.18.1
+pyarrow==26.0.0
+matplotlib==3.10.8
+ipykernel==7.4.0
+nbclient==0.11.0
+nbformat==5.11.1
+pytest==9.2.0

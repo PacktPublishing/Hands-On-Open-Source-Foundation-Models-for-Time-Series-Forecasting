@@ -1,0 +1,294 @@
+{
+  "point_scores": {
+    "ETTh1": {
+      "Seasonal naive": {
+        "MAE": 2.286819,
+        "RMSE": 2.67676,
+        "sMAPE %": 23.112942,
+        "MASE": 0.9539,
+        "RMSSE": 0.815252,
+        "naive scale": 2.398777
+      },
+      "AutoARIMA": {
+        "MAE": 1.836773,
+        "RMSE": 2.219506,
+        "sMAPE %": 18.955923,
+        "MASE": 0.765974,
+        "RMSSE": 0.675816,
+        "naive scale": 2.398777
+      },
+      "N-HiTS": {
+        "MAE": 2.021439,
+        "RMSE": 2.377667,
+        "sMAPE %": 20.748001,
+        "MASE": 0.842915,
+        "RMSSE": 0.723906,
+        "naive scale": 2.398777
+      },
+      "Chronos-T5-Small": {
+        "MAE": 2.20925,
+        "RMSE": 2.617079,
+        "sMAPE %": 22.907864,
+        "MASE": 0.921308,
+        "RMSSE": 0.796919,
+        "naive scale": 2.398777
+      }
+    },
+    "ETTh2": {
+      "Seasonal naive": {
+        "MAE": 4.895003,
+        "RMSE": 6.182846,
+        "sMAPE %": 21.8126,
+        "MASE": 1.607292,
+        "RMSSE": 1.438215,
+        "naive scale": 3.04721
+      },
+      "AutoARIMA": {
+        "MAE": 4.6969,
+        "RMSE": 5.623427,
+        "sMAPE %": 21.107641,
+        "MASE": 1.542317,
+        "RMSSE": 1.308132,
+        "naive scale": 3.04721
+      },
+      "N-HiTS": {
+        "MAE": 3.692097,
+        "RMSE": 4.661931,
+        "sMAPE %": 16.103379,
+        "MASE": 1.211913,
+        "RMSSE": 1.08411,
+        "naive scale": 3.04721
+      },
+      "Chronos-T5-Small": {
+        "MAE": 3.926896,
+        "RMSE": 5.169051,
+        "sMAPE %": 16.936359,
+        "MASE": 1.289135,
+        "RMSSE": 1.202169,
+        "naive scale": 3.04721
+      }
+    }
+  },
+  "mase_by_window": {
+    "ETTh1": {
+      "Seasonal naive": {
+        "window 1 (row 11520)": 0.620521,
+        "window 2 (row 11616)": 1.192106,
+        "window 3 (row 11712)": 1.049074
+      },
+      "AutoARIMA": {
+        "window 1 (row 11520)": 0.651515,
+        "window 2 (row 11616)": 0.773267,
+        "window 3 (row 11712)": 0.87314
+      },
+      "N-HiTS": {
+        "window 1 (row 11520)": 0.706672,
+        "window 2 (row 11616)": 0.957072,
+        "window 3 (row 11712)": 0.865001
+      },
+      "Chronos-T5-Small": {
+        "window 1 (row 11520)": 0.782821,
+        "window 2 (row 11616)": 0.928319,
+        "window 3 (row 11712)": 1.052786
+      }
+    },
+    "ETTh2": {
+      "Seasonal naive": {
+        "window 1 (row 11520)": 0.828222,
+        "window 2 (row 11616)": 1.55828,
+        "window 3 (row 11712)": 2.435374
+      },
+      "AutoARIMA": {
+        "window 1 (row 11520)": 0.714333,
+        "window 2 (row 11616)": 1.600533,
+        "window 3 (row 11712)": 2.312084
+      },
+      "N-HiTS": {
+        "window 1 (row 11520)": 0.96917,
+        "window 2 (row 11616)": 1.195733,
+        "window 3 (row 11712)": 1.470838
+      },
+      "Chronos-T5-Small": {
+        "window 1 (row 11520)": 0.899749,
+        "window 2 (row 11616)": 1.275261,
+        "window 3 (row 11712)": 1.692394
+      }
+    }
+  },
+  "probabilistic_scores": {
+    "ETTh1": {
+      "Seasonal naive": {
+        "CRPS": 2.286819,
+        "WQL": 0.234705,
+        "coverage 80%": null,
+        "width 80% (\u00b0C)": null,
+        "coverage 95%": null
+      },
+      "AutoARIMA": {
+        "CRPS": 1.329772,
+        "WQL": 0.146286,
+        "coverage 80%": 0.951389,
+        "width 80% (\u00b0C)": 8.672011,
+        "coverage 95%": 0.989583
+      },
+      "N-HiTS": {
+        "CRPS": 1.364325,
+        "WQL": 0.151913,
+        "coverage 80%": 0.8125,
+        "width 80% (\u00b0C)": 6.587477,
+        "coverage 95%": 0.958333
+      },
+      "Chronos-T5-Small": {
+        "CRPS": 1.754177,
+        "WQL": 0.190989,
+        "coverage 80%": 0.336806,
+        "width 80% (\u00b0C)": 2.599844,
+        "coverage 95%": 0.493056
+      }
+    },
+    "ETTh2": {
+      "Seasonal naive": {
+        "CRPS": 4.895003,
+        "WQL": 0.211783,
+        "coverage 80%": null,
+        "width 80% (\u00b0C)": null,
+        "coverage 95%": null
+      },
+      "AutoARIMA": {
+        "CRPS": 3.324968,
+        "WQL": 0.156693,
+        "coverage 80%": 0.822917,
+        "width 80% (\u00b0C)": 14.438921,
+        "coverage 95%": 0.916667
+      },
+      "N-HiTS": {
+        "CRPS": 2.525786,
+        "WQL": 0.119481,
+        "coverage 80%": 0.770833,
+        "width 80% (\u00b0C)": 11.15833,
+        "coverage 95%": 0.951389
+      },
+      "Chronos-T5-Small": {
+        "CRPS": 2.83891,
+        "WQL": 0.133476,
+        "coverage 80%": 0.513889,
+        "width 80% (\u00b0C)": 6.190683,
+        "coverage 95%": 0.715278
+      }
+    }
+  },
+  "coverage_by_chunk": {
+    "('ETTh1', 'AutoARIMA')": {
+      "coverage, steps 1-64": 0.932292,
+      "coverage, steps 65-96": 0.989583,
+      "width (\u00b0C), steps 1-64": 8.080784,
+      "width (\u00b0C), steps 65-96": 9.854464
+    },
+    "('ETTh1', 'N-HiTS')": {
+      "coverage, steps 1-64": 0.75,
+      "coverage, steps 65-96": 0.9375,
+      "width (\u00b0C), steps 1-64": 5.976248,
+      "width (\u00b0C), steps 65-96": 7.809934
+    },
+    "('ETTh1', 'Chronos-T5-Small')": {
+      "coverage, steps 1-64": 0.5,
+      "coverage, steps 65-96": 0.010417,
+      "width (\u00b0C), steps 1-64": 3.359367,
+      "width (\u00b0C), steps 65-96": 1.080798
+    },
+    "('ETTh2', 'AutoARIMA')": {
+      "coverage, steps 1-64": 0.8125,
+      "coverage, steps 65-96": 0.84375,
+      "width (\u00b0C), steps 1-64": 12.329863,
+      "width (\u00b0C), steps 65-96": 18.657036
+    },
+    "('ETTh2', 'N-HiTS')": {
+      "coverage, steps 1-64": 0.739583,
+      "coverage, steps 65-96": 0.833333,
+      "width (\u00b0C), steps 1-64": 9.880437,
+      "width (\u00b0C), steps 65-96": 13.714114
+    },
+    "('ETTh2', 'Chronos-T5-Small')": {
+      "coverage, steps 1-64": 0.651042,
+      "coverage, steps 65-96": 0.239583,
+      "width (\u00b0C), steps 1-64": 7.321998,
+      "width (\u00b0C), steps 65-96": 3.928052
+    }
+  },
+  "both_transformers": {
+    "Seasonal naive": {
+      "ETTh1 MASE": 0.9539,
+      "ETTh1 RMSSE": 0.815252,
+      "ETTh1 sMAPE %": 23.112942,
+      "ETTh1 WQL": 0.234705,
+      "ETTh1 coverage 80%": null,
+      "ETTh2 MASE": 1.607292,
+      "ETTh2 RMSSE": 1.438215,
+      "ETTh2 sMAPE %": 21.8126,
+      "ETTh2 WQL": 0.211783,
+      "ETTh2 coverage 80%": null
+    },
+    "AutoARIMA": {
+      "ETTh1 MASE": 0.765974,
+      "ETTh1 RMSSE": 0.675816,
+      "ETTh1 sMAPE %": 18.955923,
+      "ETTh1 WQL": 0.146286,
+      "ETTh1 coverage 80%": 0.951389,
+      "ETTh2 MASE": 1.542317,
+      "ETTh2 RMSSE": 1.308132,
+      "ETTh2 sMAPE %": 21.107641,
+      "ETTh2 WQL": 0.156693,
+      "ETTh2 coverage 80%": 0.822917
+    },
+    "N-HiTS": {
+      "ETTh1 MASE": 0.842915,
+      "ETTh1 RMSSE": 0.723906,
+      "ETTh1 sMAPE %": 20.748001,
+      "ETTh1 WQL": 0.151913,
+      "ETTh1 coverage 80%": 0.8125,
+      "ETTh2 MASE": 1.211913,
+      "ETTh2 RMSSE": 1.08411,
+      "ETTh2 sMAPE %": 16.103379,
+      "ETTh2 WQL": 0.119481,
+      "ETTh2 coverage 80%": 0.770833
+    },
+    "Chronos-T5-Small": {
+      "ETTh1 MASE": 0.921308,
+      "ETTh1 RMSSE": 0.796919,
+      "ETTh1 sMAPE %": 22.907864,
+      "ETTh1 WQL": 0.190989,
+      "ETTh1 coverage 80%": 0.336806,
+      "ETTh2 MASE": 1.289135,
+      "ETTh2 RMSSE": 1.202169,
+      "ETTh2 sMAPE %": 16.936359,
+      "ETTh2 WQL": 0.133476,
+      "ETTh2 coverage 80%": 0.513889
+    }
+  },
+  "protocol": {
+    "origins": [
+      11520,
+      11616,
+      11712
+    ],
+    "horizon": 96,
+    "samples": 128,
+    "splits": {
+      "train_end": 8640,
+      "validation_end": 11520,
+      "test_end": 14400
+    },
+    "scale": "in-sample seasonal naive, lag 24, all values before the origin",
+    "wql_levels": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ]
+  }
+}
