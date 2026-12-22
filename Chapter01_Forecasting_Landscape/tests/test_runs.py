@@ -17,7 +17,7 @@ def stubbed_zoo(tmp_path, monkeypatch):
     frame = pd.DataFrame({'unique_id': 'ETTh1_OT',
                           'ds': pd.date_range('2020-01-01', periods=run_zoo.TEST_END, freq='h'),
                           'y': np.zeros(run_zoo.TEST_END)})
-    monkeypatch.setattr(run_zoo, 'load_data', lambda: frame)
+    monkeypatch.setattr(run_zoo, 'load_data', lambda dataset='ETTh1', **kwargs: frame)
     monkeypatch.setattr(run_zoo, 'draw_forecasts', lambda *args, **kwargs: None)
     outputs = [(origin, np.ones((run_zoo.N_SAMPLES, run_zoo.HORIZON)),
                 np.ones(run_zoo.HORIZON)) for origin in run_zoo.ORIGINS]

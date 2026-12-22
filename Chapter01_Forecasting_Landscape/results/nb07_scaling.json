@@ -1,0 +1,181 @@
+{
+  "seconds": {
+    "AutoETS": {
+      "10": 0.410488,
+      "30": 0.64647,
+      "100": 1.579801,
+      "300": 4.528558,
+      "767": 10.884234,
+      "slope k (100 to 767)": 0.947649,
+      "seconds per series at 767": 0.014191
+    },
+    "AutoARIMA": {
+      "10": 0.946459,
+      "30": 1.852672,
+      "100": 5.020767,
+      "300": 14.664591,
+      "767": 36.506254,
+      "slope k (100 to 767)": 0.973834,
+      "seconds per series at 767": 0.047596
+    },
+    "LightGBM": {
+      "10": 0.258695,
+      "30": 0.24466,
+      "100": 0.241079,
+      "300": 0.312025,
+      "767": 0.444535,
+      "slope k (100 to 767)": 0.298503,
+      "seconds per series at 767": 0.00058
+    },
+    "N-HiTS": {
+      "10": 5.237767,
+      "30": 4.393402,
+      "100": 4.604227,
+      "300": 4.920479,
+      "767": 4.635143,
+      "slope k (100 to 767)": 0.004895,
+      "seconds per series at 767": 0.006043
+    },
+    "Chronos-Bolt-Small": {
+      "10": 0.043261,
+      "30": 0.05615,
+      "100": 0.11841,
+      "300": 0.369331,
+      "767": 0.850696,
+      "slope k (100 to 767)": 0.969795,
+      "seconds per series at 767": 0.001109
+    }
+  },
+  "accuracy_767": {
+    "AutoETS": {
+      "MASE": 0.770142,
+      "WQL": 0.05324,
+      "coverage 80%": 0.814646,
+      "seconds": 10.884234,
+      "models fitted": 767
+    },
+    "AutoARIMA": {
+      "MASE": 0.82956,
+      "WQL": 0.061797,
+      "coverage 80%": 0.795089,
+      "seconds": 36.506254,
+      "models fitted": 767
+    },
+    "LightGBM": {
+      "MASE": 0.83261,
+      "WQL": null,
+      "coverage 80%": null,
+      "seconds": 0.444535,
+      "models fitted": 1
+    },
+    "N-HiTS": {
+      "MASE": 0.779292,
+      "WQL": 0.054476,
+      "coverage 80%": 0.790852,
+      "seconds": 4.635143,
+      "models fitted": 1
+    },
+    "Chronos-Bolt-Small": {
+      "MASE": 0.800825,
+      "WQL": 0.058119,
+      "coverage 80%": 0.822794,
+      "seconds": 0.850696,
+      "models fitted": 0
+    }
+  },
+  "mase_first10": {
+    "AutoETS": {
+      "10": 0.595809,
+      "30": 0.595809,
+      "100": 0.595809,
+      "300": 0.595809,
+      "767": 0.595809
+    },
+    "AutoARIMA": {
+      "10": 0.641869,
+      "30": 0.641869,
+      "100": 0.641869,
+      "300": 0.641869,
+      "767": 0.641869
+    },
+    "LightGBM": {
+      "10": 0.834097,
+      "30": 0.740792,
+      "100": 0.779856,
+      "300": 0.687944,
+      "767": 0.668546
+    },
+    "N-HiTS": {
+      "10": 0.818564,
+      "30": 0.683711,
+      "100": 0.592032,
+      "300": 0.607304,
+      "767": 0.556389
+    },
+    "Chronos-Bolt-Small": {
+      "10": 0.645157,
+      "30": 0.645157,
+      "100": 0.645157,
+      "300": 0.645157,
+      "767": 0.645157
+    }
+  },
+  "extrapolated_hours": {
+    "AutoETS": {
+      "slope k": 0.947649,
+      "100,000 series, measured k (minutes)": 18.328149,
+      "100,000 series, k = 1 (minutes)": 23.651094,
+      "models fitted": "100,000"
+    },
+    "AutoARIMA": {
+      "slope k": 0.973834,
+      "100,000 series, measured k (minutes)": 69.835088,
+      "100,000 series, k = 1 (minutes)": 79.326932,
+      "models fitted": "100,000"
+    },
+    "LightGBM": {
+      "slope k": 0.298503,
+      "100,000 series, measured k (minutes)": 0.031707,
+      "100,000 series, k = 1 (minutes)": 0.965961,
+      "models fitted": "1"
+    },
+    "N-HiTS": {
+      "slope k": 0.004895,
+      "100,000 series, measured k (minutes)": 0.079116,
+      "100,000 series, k = 1 (minutes)": 10.072019,
+      "models fitted": "1"
+    },
+    "Chronos-Bolt-Small": {
+      "slope k": 0.969795,
+      "100,000 series, measured k (minutes)": 1.595652,
+      "100,000 series, k = 1 (minutes)": 1.848536,
+      "models fitted": "0"
+    }
+  },
+  "protocol": {
+    "dataset": "Hospital (Monash), 767 monthly series, last 12 months held out",
+    "sizes": [
+      10,
+      30,
+      100,
+      300,
+      767
+    ],
+    "order_seed": 0,
+    "nhits_steps": 300,
+    "cpu_count": 4,
+    "bolt": "amazon/chronos-bolt-small@a910a04544e1ca518777f0ebc30f0ca2a0ea08bb",
+    "first10": [
+      "T000376",
+      "T000285",
+      "T000275",
+      "T000213",
+      "T000024",
+      "T000020",
+      "T000003",
+      "T000387",
+      "T000460",
+      "T000210"
+    ]
+  }
+}

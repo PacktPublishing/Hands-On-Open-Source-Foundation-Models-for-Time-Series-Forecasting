@@ -1,0 +1,417 @@
+{
+  "specifications": {
+    "ETTh1": {
+      "Naive": {
+        "window 1": "last value",
+        "window 2": "last value",
+        "window 3": "last value"
+      },
+      "Seasonal naive": {
+        "window 1": "value 24 hours earlier",
+        "window 2": "value 24 hours earlier",
+        "window 3": "value 24 hours earlier"
+      },
+      "AutoETS": {
+        "window 1": "ETS(A,N,N)",
+        "window 2": "ETS(A,N,N)",
+        "window 3": "ETS(A,N,N)"
+      },
+      "Holt-Winters damped": {
+        "window 1": "ETS(A,Ad,A)",
+        "window 2": "ETS(A,Ad,A)",
+        "window 3": "ETS(A,Ad,A)"
+      },
+      "AutoTheta": {
+        "window 1": "standard theta, multiplicative seasonal adjustment",
+        "window 2": "standard theta, multiplicative seasonal adjustment",
+        "window 3": "standard theta, multiplicative seasonal adjustment"
+      },
+      "MSTL + ETS": {
+        "window 1": "MSTL (24, 168) with ETS(A,A,N) on the adjusted series",
+        "window 2": "MSTL (24, 168) with ETS(A,A,N) on the adjusted series",
+        "window 3": "MSTL (24, 168) with ETS(A,N,N) on the adjusted series"
+      },
+      "TBATS": {
+        "window 1": "harmonics (2, 2), no Box-Cox, damped trend, white-noise errors",
+        "window 2": "harmonics (2, 2), no Box-Cox, damped trend, white-noise errors",
+        "window 3": "harmonics (2, 2), no Box-Cox, damped trend, white-noise errors"
+      },
+      "AutoARIMA": {
+        "window 1": "ARIMA(0,1,0)(0,0,1)[24]",
+        "window 2": "ARIMA(0,1,0)(0,0,1)[24]",
+        "window 3": "ARIMA(3,1,1)(1,0,1)[24] with drift"
+      }
+    },
+    "ETTh2": {
+      "Naive": {
+        "window 1": "last value",
+        "window 2": "last value",
+        "window 3": "last value"
+      },
+      "Seasonal naive": {
+        "window 1": "value 24 hours earlier",
+        "window 2": "value 24 hours earlier",
+        "window 3": "value 24 hours earlier"
+      },
+      "AutoETS": {
+        "window 1": "ETS(M,Ad,N)",
+        "window 2": "ETS(M,N,N)",
+        "window 3": "ETS(M,N,N)"
+      },
+      "Holt-Winters damped": {
+        "window 1": "ETS(A,Ad,A)",
+        "window 2": "ETS(A,Ad,A)",
+        "window 3": "ETS(A,Ad,A)"
+      },
+      "AutoTheta": {
+        "window 1": "optimised theta, multiplicative seasonal adjustment",
+        "window 2": "standard theta, multiplicative seasonal adjustment",
+        "window 3": "optimised theta, multiplicative seasonal adjustment"
+      },
+      "MSTL + ETS": {
+        "window 1": "MSTL (24, 168) with ETS(A,Ad,N) on the adjusted series",
+        "window 2": "MSTL (24, 168) with ETS(A,Ad,N) on the adjusted series",
+        "window 3": "MSTL (24, 168) with ETS(A,Ad,N) on the adjusted series"
+      },
+      "TBATS": {
+        "window 1": "harmonics (2, 2), Box-Cox, no trend, ARMA(2,0) errors",
+        "window 2": "harmonics (2, 2), Box-Cox, damped trend, ARMA(2,0) errors",
+        "window 3": "harmonics (2, 2), no Box-Cox, no trend, ARMA(5,1) errors"
+      },
+      "AutoARIMA": {
+        "window 1": "ARIMA(2,0,2)(1,1,1)[24]",
+        "window 2": "ARIMA(2,0,0)(1,1,0)[24]",
+        "window 3": "ARIMA(3,0,1)(1,1,0)[24]"
+      }
+    }
+  },
+  "ets_parameters": {
+    "('ETTh1', 'AutoETS')": {
+      "form": "ETS(A,N,N)",
+      "alpha": 0.9999,
+      "beta": null,
+      "gamma": null,
+      "phi": null,
+      "AICc": 14895,
+      "sigma": 0.895209
+    },
+    "('ETTh1', 'Holt-Winters damped')": {
+      "form": "ETS(A,Ad,A)",
+      "alpha": 0.081644,
+      "beta": 0.001928,
+      "gamma": 0.021361,
+      "phi": 0.8,
+      "AICc": 17286,
+      "sigma": 1.608516
+    },
+    "('ETTh2', 'AutoETS')": {
+      "form": "ETS(M,Ad,N)",
+      "alpha": 0.9999,
+      "beta": 0.008431,
+      "gamma": null,
+      "phi": 0.8,
+      "AICc": 15656,
+      "sigma": 0.033142
+    },
+    "('ETTh2', 'Holt-Winters damped')": {
+      "form": "ETS(A,Ad,A)",
+      "alpha": 0.074113,
+      "beta": 0.001004,
+      "gamma": 0.035633,
+      "phi": 0.8,
+      "AICc": 19708,
+      "sigma": 2.933452
+    }
+  },
+  "scores": {
+    "ETTh1": {
+      "Naive": {
+        "MASE": 0.907456,
+        "RMSSE": 0.791524,
+        "WQL": 0.198968,
+        "coverage 80%": 0.975694,
+        "width 80% (\u00b0C)": 14.669466,
+        "seconds": 0.001104
+      },
+      "Seasonal naive": {
+        "MASE": 0.9539,
+        "RMSSE": 0.815252,
+        "WQL": 0.186004,
+        "coverage 80%": 0.965278,
+        "width 80% (\u00b0C)": 11.23501,
+        "seconds": 0.000935
+      },
+      "AutoETS": {
+        "MASE": 0.907461,
+        "RMSSE": 0.791528,
+        "WQL": 0.199032,
+        "coverage 80%": 0.975694,
+        "width 80% (\u00b0C)": 14.678965,
+        "seconds": 1.782033
+      },
+      "Holt-Winters damped": {
+        "MASE": 0.863134,
+        "RMSSE": 0.74153,
+        "WQL": 0.169361,
+        "coverage 80%": 0.583333,
+        "width 80% (\u00b0C)": 4.805259,
+        "seconds": 0.26621
+      },
+      "AutoTheta": {
+        "MASE": 0.854989,
+        "RMSSE": 0.74041,
+        "WQL": 0.182357,
+        "coverage 80%": 0.972222,
+        "width 80% (\u00b0C)": 12.913763,
+        "seconds": 0.627496
+      },
+      "MSTL + ETS": {
+        "MASE": 1.094688,
+        "RMSSE": 0.92024,
+        "WQL": 0.197466,
+        "coverage 80%": 0.923611,
+        "width 80% (\u00b0C)": 10.964548,
+        "seconds": 0.507293
+      },
+      "TBATS": {
+        "MASE": 0.848553,
+        "RMSSE": 0.717096,
+        "WQL": 0.151652,
+        "coverage 80%": 0.899306,
+        "width 80% (\u00b0C)": 7.338307,
+        "seconds": 5.674695
+      },
+      "AutoARIMA": {
+        "MASE": 0.906758,
+        "RMSSE": 0.786486,
+        "WQL": 0.189311,
+        "coverage 80%": 0.940972,
+        "width 80% (\u00b0C)": 12.729563,
+        "seconds": 0.913211
+      }
+    },
+    "ETTh2": {
+      "Naive": {
+        "MASE": 2.001676,
+        "RMSSE": 1.737982,
+        "WQL": 0.201694,
+        "coverage 80%": 0.802083,
+        "width 80% (\u00b0C)": 19.567559,
+        "seconds": 0.000759
+      },
+      "Seasonal naive": {
+        "MASE": 1.607292,
+        "RMSSE": 1.438215,
+        "WQL": 0.172195,
+        "coverage 80%": 0.847222,
+        "width 80% (\u00b0C)": 18.343999,
+        "seconds": 0.000723
+      },
+      "AutoETS": {
+        "MASE": 2.012873,
+        "RMSSE": 1.746719,
+        "WQL": 0.208474,
+        "coverage 80%": 0.590278,
+        "width 80% (\u00b0C)": 12.15726,
+        "seconds": 1.611423
+      },
+      "Holt-Winters damped": {
+        "MASE": 1.688317,
+        "RMSSE": 1.371689,
+        "WQL": 0.180944,
+        "coverage 80%": 0.4375,
+        "width 80% (\u00b0C)": 8.4954,
+        "seconds": 0.251032
+      },
+      "AutoTheta": {
+        "MASE": 1.800959,
+        "RMSSE": 1.518983,
+        "WQL": 0.176351,
+        "coverage 80%": 0.753472,
+        "width 80% (\u00b0C)": 13.77754,
+        "seconds": 0.37731
+      },
+      "MSTL + ETS": {
+        "MASE": 1.839843,
+        "RMSSE": 1.541851,
+        "WQL": 0.175904,
+        "coverage 80%": 0.805556,
+        "width 80% (\u00b0C)": 16.806969,
+        "seconds": 0.525492
+      },
+      "TBATS": {
+        "MASE": 2.023529,
+        "RMSSE": 1.638188,
+        "WQL": 0.193849,
+        "coverage 80%": 0.736111,
+        "width 80% (\u00b0C)": 17.723767,
+        "seconds": 9.281218
+      },
+      "AutoARIMA": {
+        "MASE": 1.394388,
+        "RMSSE": 1.220817,
+        "WQL": 0.141509,
+        "coverage 80%": 0.857639,
+        "width 80% (\u00b0C)": 14.20586,
+        "seconds": 2.133197
+      }
+    }
+  },
+  "mase_by_window": {
+    "('ETTh1', 'Naive')": {
+      "window 1": 0.76122,
+      "window 2": 0.912074,
+      "window 3": 1.049074
+    },
+    "('ETTh1', 'Seasonal naive')": {
+      "window 1": 0.620521,
+      "window 2": 1.192106,
+      "window 3": 1.049074
+    },
+    "('ETTh1', 'AutoETS')": {
+      "window 1": 0.761224,
+      "window 2": 0.912085,
+      "window 3": 1.049074
+    },
+    "('ETTh1', 'Holt-Winters damped')": {
+      "window 1": 0.440837,
+      "window 2": 1.135706,
+      "window 3": 1.01286
+    },
+    "('ETTh1', 'AutoTheta')": {
+      "window 1": 0.669676,
+      "window 2": 0.953503,
+      "window 3": 0.941787
+    },
+    "('ETTh1', 'MSTL + ETS')": {
+      "window 1": 1.145871,
+      "window 2": 1.067403,
+      "window 3": 1.07079
+    },
+    "('ETTh1', 'TBATS')": {
+      "window 1": 0.703199,
+      "window 2": 0.956704,
+      "window 3": 0.885756
+    },
+    "('ETTh1', 'AutoARIMA')": {
+      "window 1": 0.797338,
+      "window 2": 0.940306,
+      "window 3": 0.982631
+    },
+    "('ETTh2', 'Naive')": {
+      "window 1": 1.877615,
+      "window 2": 1.692041,
+      "window 3": 2.435374
+    },
+    "('ETTh2', 'Seasonal naive')": {
+      "window 1": 0.828222,
+      "window 2": 1.55828,
+      "window 3": 2.435374
+    },
+    "('ETTh2', 'AutoETS')": {
+      "window 1": 1.911196,
+      "window 2": 1.69205,
+      "window 3": 2.435374
+    },
+    "('ETTh2', 'Holt-Winters damped')": {
+      "window 1": 0.853842,
+      "window 2": 1.781609,
+      "window 3": 2.429501
+    },
+    "('ETTh2', 'AutoTheta')": {
+      "window 1": 1.686379,
+      "window 2": 1.378381,
+      "window 3": 2.338116
+    },
+    "('ETTh2', 'MSTL + ETS')": {
+      "window 1": 1.886406,
+      "window 2": 1.962902,
+      "window 3": 1.670221
+    },
+    "('ETTh2', 'TBATS')": {
+      "window 1": 2.10775,
+      "window 2": 1.655648,
+      "window 3": 2.307188
+    },
+    "('ETTh2', 'AutoARIMA')": {
+      "window 1": 0.628742,
+      "window 2": 1.565409,
+      "window 3": 1.989013
+    }
+  },
+  "ljung_box": {
+    "Naive": {
+      "residual sd (\u00b0C)": 0.894533,
+      "Q, L = 24": 103.010284,
+      "p, L = 24": 0.0,
+      "Q, L = 168": 489.771309,
+      "p, L = 168": 0.0
+    },
+    "Seasonal naive": {
+      "residual sd (\u00b0C)": 2.907241,
+      "Q, L = 24": 10554.029754,
+      "p, L = 24": 0.0,
+      "Q, L = 168": 14329.376872,
+      "p, L = 168": 0.0
+    },
+    "AutoETS": {
+      "residual sd (\u00b0C)": 0.89431,
+      "Q, L = 24": 103.077526,
+      "p, L = 24": 0.0,
+      "Q, L = 168": 490.114123,
+      "p, L = 168": 0.0
+    },
+    "Holt-Winters damped": {
+      "residual sd (\u00b0C)": 1.595743,
+      "Q, L = 24": 4560.496461,
+      "p, L = 24": 0.0,
+      "Q, L = 168": 5980.033225,
+      "p, L = 168": 0.0
+    },
+    "AutoTheta": {
+      "residual sd (\u00b0C)": 0.880853,
+      "Q, L = 24": 61.738723,
+      "p, L = 24": 3.6e-05,
+      "Q, L = 168": 200.158215,
+      "p, L = 168": 0.04558
+    },
+    "MSTL + ETS": {
+      "residual sd (\u00b0C)": 0.706198,
+      "Q, L = 24": 186.289851,
+      "p, L = 24": 0.0,
+      "Q, L = 168": 631.272131,
+      "p, L = 168": 0.0
+    },
+    "TBATS": {
+      "residual sd (\u00b0C)": 0.856897,
+      "Q, L = 24": 45.090677,
+      "p, L = 24": 0.005683,
+      "Q, L = 168": 192.339502,
+      "p, L = 168": 0.096016
+    },
+    "AutoARIMA": {
+      "residual sd (\u00b0C)": 0.891341,
+      "Q, L = 24": 81.313703,
+      "p, L = 24": 0.0,
+      "Q, L = 168": 410.329686,
+      "p, L = 168": 0.0
+    }
+  },
+  "protocol": {
+    "context_hours": 2016,
+    "horizon": 96,
+    "origins": [
+      11520,
+      11616,
+      11712
+    ],
+    "levels": [
+      20,
+      40,
+      60,
+      80
+    ],
+    "scale": "in-sample seasonal naive, lag 24, all values before the origin"
+  },
+  "total_fit_seconds": 71.862397
+}

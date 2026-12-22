@@ -1,0 +1,298 @@
+{
+  "scores": {
+    "ETTh1": {
+      "N-BEATS (interpretable)": {
+        "MASE": 0.680469,
+        "RMSSE": 0.592588,
+        "WQL": 0.126655,
+        "coverage 80%": 0.65625,
+        "width 80% (\u00b0C)": 3.772931,
+        "crossing hours": 0.336806,
+        "training seconds": 4.950894
+      },
+      "N-HiTS": {
+        "MASE": 0.657826,
+        "RMSSE": 0.574222,
+        "WQL": 0.125551,
+        "coverage 80%": 0.652778,
+        "width 80% (\u00b0C)": 3.967514,
+        "crossing hours": 0.083333,
+        "training seconds": 4.883673
+      },
+      "TFT": {
+        "MASE": 0.805949,
+        "RMSSE": 0.677398,
+        "WQL": 0.143606,
+        "coverage 80%": 0.854167,
+        "width 80% (\u00b0C)": 6.003499,
+        "crossing hours": 0.0,
+        "training seconds": 54.367528
+      },
+      "DeepAR": {
+        "MASE": 0.910539,
+        "RMSSE": 0.818417,
+        "WQL": 0.211802,
+        "coverage 80%": 0.274306,
+        "width 80% (\u00b0C)": 1.152638,
+        "crossing hours": 0.0,
+        "training seconds": 31.020796
+      }
+    },
+    "ETTh2": {
+      "N-BEATS (interpretable)": {
+        "MASE": 1.14726,
+        "RMSSE": 1.041015,
+        "WQL": 0.117005,
+        "coverage 80%": 0.732639,
+        "width 80% (\u00b0C)": 9.517289,
+        "crossing hours": 0.465278,
+        "training seconds": 4.950894
+      },
+      "N-HiTS": {
+        "MASE": 1.029709,
+        "RMSSE": 0.941268,
+        "WQL": 0.105417,
+        "coverage 80%": 0.8125,
+        "width 80% (\u00b0C)": 10.761683,
+        "crossing hours": 0.15625,
+        "training seconds": 4.883673
+      },
+      "TFT": {
+        "MASE": 1.211453,
+        "RMSSE": 1.091154,
+        "WQL": 0.120223,
+        "coverage 80%": 0.84375,
+        "width 80% (\u00b0C)": 12.714686,
+        "crossing hours": 0.024306,
+        "training seconds": 54.367528
+      },
+      "DeepAR": {
+        "MASE": 2.038476,
+        "RMSSE": 1.685204,
+        "WQL": 0.255468,
+        "coverage 80%": 0.121528,
+        "width 80% (\u00b0C)": 2.966353,
+        "crossing hours": 0.0,
+        "training seconds": 31.020796
+      }
+    }
+  },
+  "mase_by_window": {
+    "('ETTh1', 'N-BEATS (interpretable)')": {
+      "window 1": 0.488768,
+      "window 2": 0.641246,
+      "window 3": 0.911392
+    },
+    "('ETTh1', 'N-HiTS')": {
+      "window 1": 0.531892,
+      "window 2": 0.565359,
+      "window 3": 0.876227
+    },
+    "('ETTh1', 'TFT')": {
+      "window 1": 0.596224,
+      "window 2": 0.891777,
+      "window 3": 0.929845
+    },
+    "('ETTh1', 'DeepAR')": {
+      "window 1": 0.442166,
+      "window 2": 1.33471,
+      "window 3": 0.954742
+    },
+    "('ETTh2', 'N-BEATS (interpretable)')": {
+      "window 1": 0.625991,
+      "window 2": 1.345632,
+      "window 3": 1.470158
+    },
+    "('ETTh2', 'N-HiTS')": {
+      "window 1": 0.652097,
+      "window 2": 1.074649,
+      "window 3": 1.362382
+    },
+    "('ETTh2', 'TFT')": {
+      "window 1": 1.080065,
+      "window 2": 1.216415,
+      "window 3": 1.337878
+    },
+    "('ETTh2', 'DeepAR')": {
+      "window 1": 1.155973,
+      "window 2": 3.076458,
+      "window 3": 1.882996
+    }
+  },
+  "standing": {
+    "Seasonal naive (Notebook 02)": {
+      "ETTh1 MASE": 0.9539,
+      "ETTh1 WQL": 0.186004,
+      "ETTh2 MASE": 1.607292,
+      "ETTh2 WQL": 0.172195
+    },
+    "TBATS (Notebook 02)": {
+      "ETTh1 MASE": 0.848553,
+      "ETTh1 WQL": 0.151652,
+      "ETTh2 MASE": 2.023529,
+      "ETTh2 WQL": 0.193849
+    },
+    "AutoARIMA (Notebook 02)": {
+      "ETTh1 MASE": 0.906758,
+      "ETTh1 WQL": 0.189311,
+      "ETTh2 MASE": 1.394388,
+      "ETTh2 WQL": 0.141509
+    },
+    "LightGBM global (Notebook 03)": {
+      "ETTh1 MASE": 0.642979,
+      "ETTh1 WQL": 0.124286,
+      "ETTh2 MASE": 1.87228,
+      "ETTh2 WQL": 0.185833
+    },
+    "LightGBM local (Notebook 03)": {
+      "ETTh1 MASE": 0.881955,
+      "ETTh1 WQL": 0.171345,
+      "ETTh2 MASE": 1.477635,
+      "ETTh2 WQL": 0.150286
+    },
+    "AutoARIMA (Zoo)": {
+      "ETTh1 MASE": 0.765974,
+      "ETTh1 WQL": 0.146286,
+      "ETTh2 MASE": 1.542317,
+      "ETTh2 WQL": 0.156693
+    },
+    "N-HiTS (Zoo)": {
+      "ETTh1 MASE": 0.842915,
+      "ETTh1 WQL": 0.151913,
+      "ETTh2 MASE": 1.211913,
+      "ETTh2 WQL": 0.119481
+    },
+    "Chronos-T5-Small (Zoo)": {
+      "ETTh1 MASE": 0.921308,
+      "ETTh1 WQL": 0.190989,
+      "ETTh2 MASE": 1.289135,
+      "ETTh2 WQL": 0.133476
+    },
+    "N-BEATS (interpretable) (this notebook)": {
+      "ETTh1 MASE": 0.680469,
+      "ETTh1 WQL": 0.126655,
+      "ETTh2 MASE": 1.14726,
+      "ETTh2 WQL": 0.117005
+    },
+    "N-HiTS (this notebook)": {
+      "ETTh1 MASE": 0.657826,
+      "ETTh1 WQL": 0.125551,
+      "ETTh2 MASE": 1.029709,
+      "ETTh2 WQL": 0.105417
+    },
+    "TFT (this notebook)": {
+      "ETTh1 MASE": 0.805949,
+      "ETTh1 WQL": 0.143606,
+      "ETTh2 MASE": 1.211453,
+      "ETTh2 WQL": 0.120223
+    },
+    "DeepAR (this notebook)": {
+      "ETTh1 MASE": 0.910539,
+      "ETTh1 WQL": 0.211802,
+      "ETTh2 MASE": 2.038476,
+      "ETTh2 WQL": 0.255468
+    }
+  },
+  "nbeats_parts_range": {
+    "ETTh1": {
+      "trend": 0.620326,
+      "seasonality": 3.313041
+    },
+    "ETTh2": {
+      "trend": 2.428262,
+      "seasonality": 13.057531
+    }
+  },
+  "tft_weights": {
+    "HUFL": {
+      "past inputs": 0.225973,
+      "future inputs": null
+    },
+    "HULL": {
+      "past inputs": 0.049137,
+      "future inputs": null
+    },
+    "MUFL": {
+      "past inputs": 0.038598,
+      "future inputs": null
+    },
+    "MULL": {
+      "past inputs": 0.164385,
+      "future inputs": null
+    },
+    "LUFL": {
+      "past inputs": 0.064283,
+      "future inputs": null
+    },
+    "LULL": {
+      "past inputs": 0.036711,
+      "future inputs": null
+    },
+    "hour": {
+      "past inputs": 0.045616,
+      "future inputs": 0.733884
+    },
+    "dow": {
+      "past inputs": 0.058385,
+      "future inputs": 0.266116
+    },
+    "observed_target": {
+      "past inputs": 0.316912,
+      "future inputs": null
+    }
+  },
+  "width_by_step": {
+    "N-BEATS (interpretable)": {
+      "step 1": 0.99771,
+      "step 24": 4.879088,
+      "step 96": 6.228796
+    },
+    "N-HiTS": {
+      "step 1": 1.108906,
+      "step 24": 5.180202,
+      "step 96": 7.748357
+    },
+    "TFT": {
+      "step 1": 5.764215,
+      "step 24": 9.036399,
+      "step 96": 9.36826
+    },
+    "DeepAR": {
+      "step 1": 1.487428,
+      "step 24": 1.426109,
+      "step 96": 1.742301
+    }
+  },
+  "protocol": {
+    "training_rows_per_series": 11520,
+    "max_steps": 500,
+    "input_size": 192,
+    "tft_input_size": 168,
+    "past_inputs_tft": [
+      "HUFL",
+      "HULL",
+      "MUFL",
+      "MULL",
+      "LUFL",
+      "LULL",
+      "hour",
+      "dow"
+    ],
+    "future_inputs": [
+      "hour",
+      "dow"
+    ],
+    "weights": "trained once, fixed; context updated at each origin",
+    "origins": [
+      11520,
+      11616,
+      11712
+    ]
+  },
+  "training_seconds": {
+    "N-BEATS (interpretable)": 4.950894,
+    "N-HiTS": 4.883673,
+    "TFT": 54.367528,
+    "DeepAR": 31.020796
+  }
+}

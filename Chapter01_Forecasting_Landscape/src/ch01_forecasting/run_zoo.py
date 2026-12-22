@@ -1,7 +1,8 @@
-"""The Forecasting Zoo: ETTh1, 96 hourly steps, three explicit distributions.
+"""The Forecasting Zoo: ETTh1 (or ETTh2), 96 hourly steps, three explicit distributions.
 
-Run: python scripts/run_zoo.py --models all
+Run: python scripts/run_zoo.py --models all [--dataset ETTh2]
 New results go to a fresh runs/ directory; bundled reference outputs stay intact.
+The ETTh2 reference in results/etth2/ is one such run, copied there unchanged.
 Default protocol is fixed before evaluation. This is a bounded teaching run,
 not a tuned benchmark or an assertion of uncontaminated zero-shot transfer.
 """
@@ -19,6 +20,7 @@ import numpy as np
 import pandas as pd
 from .metrics import score_forecast, verify_scores
 from .artifacts import fresh_output_dir, package_versions, utc_now
+from .data import DATASETS
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA_REVISION = '1d16c8f4f943005d613b5bc962e9eeb06058cf07'
@@ -33,30 +35,40 @@ ORIGINS = (11520, 11616, 11712)
 SEED, N_SAMPLES = 20261114, 128
 
 
-def load_data(*, download=True):
-    path = ROOT / 'data' / 'ETTh1.csv'
+ZOO_DATASETS = ('ETTh1', 'ETTh2')
+# What the Chronos paper (arXiv 2403.07815, appendix) says about the ETT hourly series
+CHRONOS_OVERLAP = ('ETT (hourly) is in the zero-shot Benchmark II of the Chronos paper (arXiv 2403.07815, '
+                   'appendix), not in its training data')
+
+
+def load_data(dataset='ETTh1', *, download=True):
+    """The oil temperature (OT) of one transformer as a long frame, checked against its pinned checksum."""
+    if dataset not in ZOO_DATASETS:
+        raise ValueError(f'The Zoo protocol is defined for {ZOO_DATASETS}, not {dataset!r}')
+    info = DATASETS[dataset]
+    path = ROOT / info.path
     if not path.exists():
         if not download:
             raise FileNotFoundError(f'Bundled dataset is missing: {path}')
-        with urllib.request.urlopen(DATA_URL, timeout=60) as response:
+        with urllib.request.urlopen(info.url, timeout=60) as response:
             payload = response.read()
-        if hashlib.sha256(payload).hexdigest() != DATA_SHA256:
+        if hashlib.sha256(payload).hexdigest() != info.sha256:
             raise ValueError('Downloaded dataset checksum mismatch; no file was saved')
         path.parent.mkdir(exist_ok=True, parents=True)
         # The small download is verified in memory before touching its cache.
         path.write_bytes(payload)
     digest = hashlib.sha256(path.read_bytes()).hexdigest()
-    if digest != DATA_SHA256:
+    if digest != info.sha256:
         raise ValueError(f'Dataset checksum mismatch: {digest}')
     raw = pd.read_csv(path, parse_dates=['date'])
     if raw['date'].duplicated().any() or not raw['date'].is_monotonic_increasing:
         raise ValueError('Timestamps must be unique and increasing')
     if not raw['date'].diff().dropna().eq(pd.Timedelta(hours=1)).all():
-        raise ValueError('ETTh1 is not regularly hourly')
+        raise ValueError(f'{dataset} is not regularly hourly')
     if raw['OT'].isna().any() or not np.isfinite(raw['OT']).all():
         raise ValueError('Target has missing or nonfinite values')
     frame = raw.rename(columns={'date': 'ds', 'OT': 'y'})[['ds', 'y']].copy()
-    frame.insert(0, 'unique_id', 'ETTh1_OT')
+    frame.insert(0, 'unique_id', f'{dataset}_OT')
     return frame
 
 
@@ -71,13 +83,15 @@ def gaussian_samples(location, scale, rng):
 def arima_forecasts(frame):
     from scipy.stats import norm
     from statsforecast.models import AutoARIMA
+    from statsforecast.arima import arima_string
     rng = np.random.default_rng(SEED + 1)
-    outputs = []
+    outputs, orders = [], {}
     for origin in ORIGINS:
         model = AutoARIMA(season_length=24, max_p=3, max_q=3,
                           max_P=1, max_Q=1, max_order=5,
                           stepwise=True, approximation=True)
         fitted = model.fit(frame.y.iloc[:origin].to_numpy())
+        orders[str(origin)] = arima_string(fitted.model_).strip()
         pred = fitted.predict(h=HORIZON, level=[80, 95])
         loc = np.asarray(pred['mean'])
         scale = (np.asarray(pred['hi-95']) - np.asarray(pred['lo-95'])) / (2 * norm.ppf(.975))
@@ -86,7 +100,7 @@ def arima_forecasts(frame):
     return outputs, {'season_length': 24, 'order_search': 'bounded stepwise, approximate selection',
                      'refit': 'at every origin on all available preceding values',
                      'distribution': 'native Normal marginal prediction',
-                     'max_p': 3, 'max_q': 3, 'max_P': 1, 'max_Q': 1}
+                     'max_p': 3, 'max_q': 3, 'max_P': 1, 'max_Q': 1, 'selected_orders': orders}
 
 
 def nhits_forecasts(frame, max_steps):
@@ -175,7 +189,7 @@ def chronos_forecasts(frame, sample_batch=N_SAMPLES):
                      'generation_sample_batch': sample_batch,
                      'long_horizon_extension': 'median of previous generated chunk fed into next chunk',
                      'temperature': 1.0, 'top_k': 50, 'top_p': 1.0,
-                     'weights': 'pretrained and frozen', 'pretraining_overlap': 'unknown',
+                     'weights': 'pretrained and frozen', 'pretraining_overlap': CHRONOS_OVERLAP,
                      'joint_path_uncertainty_beyond_first_chunk': 'not fully propagated'}
 
 
@@ -228,7 +242,7 @@ def draw_forecasts(frame, model_names, *, results_dir, figures_dir):
         ax.plot(data.ds, data.point, color='#b34b32', lw=1.15, label='Predictive median')
         ax.axvline(target.ds.iloc[0], color='#666666', ls='--', lw=.7)
         ax.set_title(name, loc='left', fontsize=9, fontweight='bold')
-        ax.set_ylabel('OT (deg C)')
+        ax.set_ylabel(f"{frame.unique_id.iloc[0].split('_')[0]} OT (deg C)")
         ax.grid(axis='y', alpha=.15)
     axes[0].legend(ncol=2, fontsize=6.3, loc='upper left', frameon=False)
     locator = mdates.AutoDateLocator(minticks=3, maxticks=5)
@@ -245,6 +259,8 @@ def draw_forecasts(frame, model_names, *, results_dir, figures_dir):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--models', default='all', choices=['all', 'arima', 'nhits', 'chronos'])
+    parser.add_argument('--dataset', default='ETTh1', choices=list(ZOO_DATASETS),
+                        help='Transformer whose oil temperature is forecast (same protocol for both)')
     parser.add_argument('--max-steps', type=int, default=200)
     parser.add_argument('--chronos-sample-batch', type=int, default=N_SAMPLES,
                         help='Optional reduced-memory generation; exact samples can differ')
@@ -262,7 +278,7 @@ def main(argv=None):
     results_dir, figures_dir = output / 'results', output / 'figures'
     results_dir.mkdir()
     figures_dir.mkdir()
-    frame = load_data()
+    frame = load_data(args.dataset)
     available = [('AutoARIMA', lambda: arima_forecasts(frame)),
                  ('NHITS-Normal', lambda: nhits_forecasts(frame, args.max_steps)),
                  ('Chronos-T5-Small', lambda: chronos_forecasts(frame, args.chronos_sample_batch))]
@@ -278,7 +294,8 @@ def main(argv=None):
                 'horizon': HORIZON, 'origins': list(ORIGINS),
                 'origin_spacing': '96 hours, no target overlap',
                 'python': platform.python_version(), 'device': 'CPU',
-                'data_revision': DATA_REVISION, 'data_sha256': DATA_SHA256,
+                'dataset': args.dataset,
+                'data_revision': DATA_REVISION, 'data_sha256': DATASETS[args.dataset].sha256,
                 'target': 'OT', 'target_units': 'degrees Celsius',
                 'split_end_exclusive': {'train': TRAIN_END, 'validation': VAL_END, 'test': TEST_END},
                 'timestamps': {str(i): str(frame.ds.iloc[i]) for i in (0, TRAIN_END, VAL_END, TEST_END-1)},
@@ -287,7 +304,7 @@ def main(argv=None):
                 'crps': 'empirical ensemble, diagonal pairs included; marginal average',
                 'intervals': 'sample quantiles; no post-hoc calibration',
                 'benchmark_scope': 'three fixed test origins; instructional bounded run',
-                'pretraining_overlap': 'unknown',
+                'pretraining_overlap': CHRONOS_OVERLAP,
                 'packages': package_versions(('numpy', 'pandas', 'scipy', 'matplotlib', 'torch',
                     'statsforecast', 'neuralforecast', 'chronos-forecasting', 'transformers'))}
     manifest_path.write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf-8')

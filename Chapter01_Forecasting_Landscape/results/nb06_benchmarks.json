@@ -1,0 +1,486 @@
+{
+  "gift_panorama": {
+    "Seasonal naive": {
+      "group": "statistical",
+      "overlap flag": "No",
+      "relative MASE": 1.0,
+      "relative WQL": 1.0
+    },
+    "Naive": {
+      "group": "statistical",
+      "overlap flag": "No",
+      "relative MASE": 1.269754,
+      "relative WQL": 1.591233
+    },
+    "AutoARIMA": {
+      "group": "statistical",
+      "overlap flag": "No",
+      "relative MASE": 1.073621,
+      "relative WQL": 0.911685
+    },
+    "AutoETS": {
+      "group": "statistical",
+      "overlap flag": "No",
+      "relative MASE": 1.211674,
+      "relative WQL": 7.488995
+    },
+    "AutoTheta": {
+      "group": "statistical",
+      "overlap flag": "No",
+      "relative MASE": 1.090046,
+      "relative WQL": 1.243652
+    },
+    "PatchTST": {
+      "group": "deep learning, trained per dataset",
+      "overlap flag": "No",
+      "relative MASE": 0.848633,
+      "relative WQL": 0.587049
+    },
+    "TFT": {
+      "group": "deep learning, trained per dataset",
+      "overlap flag": "No",
+      "relative MASE": 0.915348,
+      "relative WQL": 0.604746
+    },
+    "TiDE": {
+      "group": "deep learning, trained per dataset",
+      "overlap flag": "No",
+      "relative MASE": 1.091435,
+      "relative WQL": 0.771506
+    },
+    "N-BEATS": {
+      "group": "deep learning, trained per dataset",
+      "overlap flag": "No",
+      "relative MASE": 0.937701,
+      "relative WQL": 0.815935
+    },
+    "DeepAR": {
+      "group": "deep learning, trained per dataset",
+      "overlap flag": "No",
+      "relative MASE": 1.343467,
+      "relative WQL": 0.853097
+    },
+    "Chronos-3-Small": {
+      "group": "foundation model",
+      "overlap flag": "No",
+      "relative MASE": 0.6514,
+      "relative WQL": 0.440878
+    },
+    "TimesFM-3": {
+      "group": "foundation model",
+      "overlap flag": "No",
+      "relative MASE": 0.666826,
+      "relative WQL": 0.45568
+    },
+    "Chronos-2": {
+      "group": "foundation model",
+      "overlap flag": "No",
+      "relative MASE": 0.697793,
+      "relative WQL": 0.485416
+    },
+    "TiRex": {
+      "group": "foundation model",
+      "overlap flag": "No",
+      "relative MASE": 0.715758,
+      "relative WQL": 0.488464
+    },
+    "TimesFM-2.5": {
+      "group": "foundation model",
+      "overlap flag": "No",
+      "relative MASE": 0.705031,
+      "relative WQL": 0.490288
+    },
+    "Moirai-2.0": {
+      "group": "foundation model",
+      "overlap flag": "No",
+      "relative MASE": 0.72813,
+      "relative WQL": 0.516438
+    },
+    "Toto-1.0": {
+      "group": "foundation model",
+      "overlap flag": "No",
+      "relative MASE": 0.750114,
+      "relative WQL": 0.517259
+    },
+    "TabPFN-TS": {
+      "group": "foundation model",
+      "overlap flag": "No",
+      "relative MASE": 0.770877,
+      "relative WQL": 0.544104
+    },
+    "Sundial-Base": {
+      "group": "foundation model",
+      "overlap flag": "No",
+      "relative MASE": 0.750221,
+      "relative WQL": 0.559038
+    },
+    "Moirai-1.1-Base": {
+      "group": "foundation model",
+      "overlap flag": "No",
+      "relative MASE": 0.900994,
+      "relative WQL": 0.609528
+    },
+    "Chronos-Bolt-Small": {
+      "group": "foundation model",
+      "overlap flag": "Yes",
+      "relative MASE": 0.822103,
+      "relative WQL": 0.576707
+    },
+    "Chronos-T5-Small": {
+      "group": "foundation model",
+      "overlap flag": "Yes",
+      "relative MASE": 0.891672,
+      "relative WQL": 0.662967
+    },
+    "TTM-R2": {
+      "group": "foundation model",
+      "overlap flag": "Yes",
+      "relative MASE": 1.019608,
+      "relative WQL": 0.873445
+    },
+    "Lag-Llama": {
+      "group": "foundation model",
+      "overlap flag": "Yes",
+      "relative MASE": 1.227562,
+      "relative WQL": 0.880436
+    }
+  },
+  "autoets_check": {
+    "all": 7.488995,
+    "without_top5": 1.61282,
+    "median": 1.146123,
+    "largest": [
+      {
+        "configuration": "electricity/H/long",
+        "WQL ratio": 1.7077482502947056e+25
+      },
+      {
+        "configuration": "sz_taxi/15T/long",
+        "WQL ratio": 1208027453263463.8
+      },
+      {
+        "configuration": "jena_weather/H/long",
+        "WQL ratio": 1631899721.826314
+      },
+      {
+        "configuration": "sz_taxi/15T/medium",
+        "WQL ratio": 208876095.464968
+      },
+      {
+        "configuration": "bitbrains_fast_storage/H/short",
+        "WQL ratio": 74835687.828229
+      }
+    ]
+  },
+  "gift_by_domain": {
+    "Seasonal naive": {
+      "Energy (32)": 1.0,
+      "Web/CloudOps (20)": 1.0,
+      "Transport (15)": 1.0,
+      "Nature (15)": 1.0,
+      "Econ/Fin (6)": 1.0,
+      "Healthcare (5)": 1.0,
+      "Sales (4)": 1.0
+    },
+    "AutoARIMA": {
+      "Energy (32)": 0.968965,
+      "Web/CloudOps (20)": 1.144342,
+      "Transport (15)": 0.883761,
+      "Nature (15)": 0.810924,
+      "Econ/Fin (6)": 0.872686,
+      "Healthcare (5)": 0.603184,
+      "Sales (4)": 0.560678
+    },
+    "AutoTheta": {
+      "Energy (32)": 1.979067,
+      "Web/CloudOps (20)": 0.769206,
+      "Transport (15)": 1.536143,
+      "Nature (15)": 1.122345,
+      "Econ/Fin (6)": 0.892997,
+      "Healthcare (5)": 0.849449,
+      "Sales (4)": 0.588516
+    },
+    "PatchTST": {
+      "Energy (32)": 0.712388,
+      "Web/CloudOps (20)": 0.552791,
+      "Transport (15)": 0.534563,
+      "Nature (15)": 0.428182,
+      "Econ/Fin (6)": 0.853569,
+      "Healthcare (5)": 0.609498,
+      "Sales (4)": 0.425736
+    },
+    "TFT": {
+      "Energy (32)": 0.732594,
+      "Web/CloudOps (20)": 0.636144,
+      "Transport (15)": 0.51378,
+      "Nature (15)": 0.429091,
+      "Econ/Fin (6)": 0.893904,
+      "Healthcare (5)": 0.542433,
+      "Sales (4)": 0.430638
+    },
+    "N-BEATS": {
+      "Energy (32)": 1.087744,
+      "Web/CloudOps (20)": 0.72181,
+      "Transport (15)": 0.687558,
+      "Nature (15)": 0.656138,
+      "Econ/Fin (6)": 1.027035,
+      "Healthcare (5)": 0.754541,
+      "Sales (4)": 0.507209
+    },
+    "DeepAR": {
+      "Energy (32)": 1.246316,
+      "Web/CloudOps (20)": 0.801741,
+      "Transport (15)": 0.561288,
+      "Nature (15)": 0.659756,
+      "Econ/Fin (6)": 1.297326,
+      "Healthcare (5)": 0.765058,
+      "Sales (4)": 0.431711
+    },
+    "Chronos-3-Small": {
+      "Energy (32)": 0.53689,
+      "Web/CloudOps (20)": 0.400719,
+      "Transport (15)": 0.406248,
+      "Nature (15)": 0.317533,
+      "Econ/Fin (6)": 0.680805,
+      "Healthcare (5)": 0.401817,
+      "Sales (4)": 0.400128
+    },
+    "Chronos-2": {
+      "Energy (32)": 0.585337,
+      "Web/CloudOps (20)": 0.469422,
+      "Transport (15)": 0.45098,
+      "Nature (15)": 0.339556,
+      "Econ/Fin (6)": 0.734683,
+      "Healthcare (5)": 0.423309,
+      "Sales (4)": 0.411835
+    },
+    "TimesFM-2.5": {
+      "Energy (32)": 0.601464,
+      "Web/CloudOps (20)": 0.471482,
+      "Transport (15)": 0.441137,
+      "Nature (15)": 0.338458,
+      "Econ/Fin (6)": 0.75644,
+      "Healthcare (5)": 0.442447,
+      "Sales (4)": 0.411298
+    },
+    "Moirai-2.0": {
+      "Energy (32)": 0.622234,
+      "Web/CloudOps (20)": 0.509528,
+      "Transport (15)": 0.478631,
+      "Nature (15)": 0.367662,
+      "Econ/Fin (6)": 0.745495,
+      "Healthcare (5)": 0.442226,
+      "Sales (4)": 0.414066
+    },
+    "Chronos-Bolt-Small": {
+      "Energy (32)": 0.655724,
+      "Web/CloudOps (20)": 0.708129,
+      "Transport (15)": 0.549346,
+      "Nature (15)": 0.350713,
+      "Econ/Fin (6)": 0.743308,
+      "Healthcare (5)": 0.540755,
+      "Sales (4)": 0.424456
+    },
+    "Chronos-T5-Small": {
+      "Energy (32)": 0.753469,
+      "Web/CloudOps (20)": 0.796597,
+      "Transport (15)": 0.613816,
+      "Nature (15)": 0.4724,
+      "Econ/Fin (6)": 0.810078,
+      "Healthcare (5)": 0.524652,
+      "Sales (4)": 0.448772
+    },
+    "Lag-Llama": {
+      "Energy (32)": 1.073423,
+      "Web/CloudOps (20)": 0.929346,
+      "Transport (15)": 0.663104,
+      "Nature (15)": 0.474408,
+      "Econ/Fin (6)": 1.95369,
+      "Healthcare (5)": 1.692167,
+      "Sales (4)": 0.541423
+    }
+  },
+  "monash": {
+    "('M4 hourly', 'Seasonal naive')": {
+      "MASE": 1.19321,
+      "WQL": 0.037573,
+      "coverage 80%": 0.841284,
+      "seconds": 0.427068
+    },
+    "('M4 hourly', 'AutoETS')": {
+      "MASE": 1.605882,
+      "WQL": 0.069602,
+      "coverage 80%": 0.675272,
+      "seconds": 65.150107
+    },
+    "('M4 hourly', 'AutoTheta')": {
+      "MASE": 2.456158,
+      "WQL": 0.042461,
+      "coverage 80%": 0.801781,
+      "seconds": 10.587404
+    },
+    "('M4 hourly', 'AutoARIMA')": {
+      "MASE": 0.944259,
+      "WQL": 0.036409,
+      "coverage 80%": 0.8437,
+      "seconds": 122.517863
+    },
+    "('M4 hourly', 'Chronos-Bolt-Small')": {
+      "MASE": 0.864834,
+      "WQL": 0.02034,
+      "coverage 80%": 0.816475,
+      "seconds": 4.258135
+    },
+    "('Hospital', 'Seasonal naive')": {
+      "MASE": 0.920528,
+      "WQL": 0.062488,
+      "coverage 80%": 0.835289,
+      "seconds": 0.482608
+    },
+    "('Hospital', 'AutoETS')": {
+      "MASE": 0.770142,
+      "WQL": 0.05324,
+      "coverage 80%": 0.814646,
+      "seconds": 10.948057
+    },
+    "('Hospital', 'AutoTheta')": {
+      "MASE": 0.774173,
+      "WQL": 0.056667,
+      "coverage 80%": 0.79824,
+      "seconds": 1.813501
+    },
+    "('Hospital', 'AutoARIMA')": {
+      "MASE": 0.82956,
+      "WQL": 0.061797,
+      "coverage 80%": 0.795089,
+      "seconds": 35.944692
+    },
+    "('Hospital', 'Chronos-Bolt-Small')": {
+      "MASE": 0.800825,
+      "WQL": 0.058119,
+      "coverage 80%": 0.822794,
+      "seconds": 0.912892
+    },
+    "('Tourism monthly', 'Seasonal naive')": {
+      "MASE": 1.63094,
+      "WQL": 0.085947,
+      "coverage 80%": 0.758994,
+      "seconds": 0.414076
+    },
+    "('Tourism monthly', 'AutoETS')": {
+      "MASE": 1.530986,
+      "WQL": 0.100188,
+      "coverage 80%": 0.823429,
+      "seconds": 14.774445
+    },
+    "('Tourism monthly', 'AutoTheta')": {
+      "MASE": 1.655761,
+      "WQL": 0.088806,
+      "coverage 80%": 0.695583,
+      "seconds": 4.3108
+    },
+    "('Tourism monthly', 'AutoARIMA')": {
+      "MASE": 1.527084,
+      "WQL": 0.089739,
+      "coverage 80%": 0.707423,
+      "seconds": 27.838747
+    },
+    "('Tourism monthly', 'Chronos-Bolt-Small')": {
+      "MASE": 1.610613,
+      "WQL": 0.093756,
+      "coverage 80%": 0.785747,
+      "seconds": 1.112757
+    }
+  },
+  "monash_relative": {
+    "Seasonal naive": {
+      "M4 hourly, MASE": 1.0,
+      "M4 hourly, WQL": 1.0,
+      "Hospital, MASE": 1.0,
+      "Hospital, WQL": 1.0,
+      "Tourism monthly, MASE": 1.0,
+      "Tourism monthly, WQL": 1.0,
+      "geometric mean, MASE": 1.0,
+      "geometric mean, WQL": 1.0
+    },
+    "AutoETS": {
+      "M4 hourly, MASE": 1.34585,
+      "M4 hourly, WQL": 1.852473,
+      "Hospital, MASE": 0.836631,
+      "Hospital, WQL": 0.852008,
+      "Tourism monthly, MASE": 0.938714,
+      "Tourism monthly, WQL": 1.165695,
+      "geometric mean, MASE": 1.018641,
+      "geometric mean, WQL": 1.22535
+    },
+    "AutoTheta": {
+      "M4 hourly, MASE": 2.058445,
+      "M4 hourly, WQL": 1.130107,
+      "Hospital, MASE": 0.84101,
+      "Hospital, WQL": 0.906843,
+      "Tourism monthly, MASE": 1.015219,
+      "Tourism monthly, WQL": 1.033265,
+      "geometric mean, MASE": 1.206795,
+      "geometric mean, WQL": 1.019266
+    },
+    "AutoARIMA": {
+      "M4 hourly, MASE": 0.79136,
+      "M4 hourly, WQL": 0.969026,
+      "Hospital, MASE": 0.901179,
+      "Hospital, WQL": 0.988933,
+      "Tourism monthly, MASE": 0.936322,
+      "Tourism monthly, WQL": 1.044123,
+      "geometric mean, MASE": 0.874051,
+      "geometric mean, WQL": 1.000195
+    },
+    "Chronos-Bolt-Small": {
+      "M4 hourly, MASE": 0.724796,
+      "M4 hourly, WQL": 0.541358,
+      "Hospital, MASE": 0.869963,
+      "Hospital, WQL": 0.930085,
+      "Tourism monthly, MASE": 0.987536,
+      "Tourism monthly, WQL": 1.090862,
+      "geometric mean, MASE": 0.853932,
+      "geometric mean, WQL": 0.818953
+    }
+  },
+  "protocol": {
+    "gift_revision": "ba660bb5c2a51e4a823b1fce8ac4b413224f4c55",
+    "gift_aggregation": "geometric mean of ratios to seasonal naive over 97 configurations",
+    "bolt": "amazon/chronos-bolt-small@a910a04544e1ca518777f0ebc30f0ca2a0ea08bb",
+    "monash_split": "last horizon values of each series held out",
+    "horizons": {
+      "M4 hourly": 48,
+      "Hospital": 12,
+      "Tourism monthly": 24
+    },
+    "seasons": {
+      "M4 hourly": 24,
+      "Hospital": 12,
+      "Tourism monthly": 12
+    }
+  },
+  "monash_seconds": {
+    "M4 hourly": {
+      "Seasonal naive": 0.427068,
+      "AutoETS": 65.150107,
+      "AutoTheta": 10.587404,
+      "AutoARIMA": 122.517863,
+      "Chronos-Bolt-Small": 4.258135
+    },
+    "Hospital": {
+      "Seasonal naive": 0.482608,
+      "AutoETS": 10.948057,
+      "AutoTheta": 1.813501,
+      "AutoARIMA": 35.944692,
+      "Chronos-Bolt-Small": 0.912892
+    },
+    "Tourism monthly": {
+      "Seasonal naive": 0.414076,
+      "AutoETS": 14.774445,
+      "AutoTheta": 4.3108,
+      "AutoARIMA": 27.838747,
+      "Chronos-Bolt-Small": 1.112757
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "status": "executed",
+  "started_utc": "2026-12-21T17:35:30.111352+00:00",
+  "requested_models": [
+    "AutoARIMA",
+    "NHITS-Normal",
+    "Chronos-T5-Small"
+  ],
+  "successful_models": [
+    "AutoARIMA",
+    "NHITS-Normal",
+    "Chronos-T5-Small"
+  ],
+  "selected_models_complete": true,
+  "comparison_complete": true,
+  "models": {
+    "AutoARIMA": {
+      "status": "executed",
+      "seconds": 49.521091178000006,
+      "configuration": {
+        "season_length": 24,
+        "order_search": "bounded stepwise, approximate selection",
+        "refit": "at every origin on all available preceding values",
+        "distribution": "native Normal marginal prediction",
+        "max_p": 3,
+        "max_q": 3,
+        "max_P": 1,
+        "max_Q": 1,
+        "selected_orders": {
+          "11520": "ARIMA(3,0,2)(1,1,0)[24]",
+          "11616": "ARIMA(3,0,2)(1,1,0)[24]",
+          "11712": "ARIMA(3,0,2)(1,1,0)[24]"
+        }
+      }
+    },
+    "NHITS-Normal": {
+      "status": "executed",
+      "seconds": 7.877408020000075,
+      "configuration": {
+        "input_size": 192,
+        "max_steps": 200,
+        "training_targets": [
+          0,
+          8640
+        ],
+        "validation_targets": [
+          8640,
+          11520
+        ],
+        "validation_use": "loss monitoring only; fixed budget, no early stopping",
+        "scaler": "training-window standard scaler inside NeuralForecast",
+        "distribution": "Normal negative log likelihood, learned loc and scale",
+        "weights": "frozen after fit; context updated at each origin",
+        "hidden_layers": [
+          [
+            128,
+            128
+          ],
+          [
+            128,
+            128
+          ],
+          [
+            128,
+            128
+          ]
+        ],
+        "windows_batch_size": 64
+      }
+    },
+    "Chronos-T5-Small": {
+      "status": "executed",
+      "seconds": 69.54129416400019,
+      "configuration": {
+        "checkpoint": "amazon/chronos-t5-small",
+        "revision": "a971ba21945c4f1796b17a91fe69214b5f4ad472",
+        "context": 512,
+        "native_horizon": 64,
+        "requested_horizon": 96,
+        "generation_sample_batch": 128,
+        "long_horizon_extension": "median of previous generated chunk fed into next chunk",
+        "temperature": 1.0,
+        "top_k": 50,
+        "top_p": 1.0,
+        "weights": "pretrained and frozen",
+        "pretraining_overlap": "ETT (hourly) is in the zero-shot Benchmark II of the Chronos paper (arXiv 2403.07815, appendix), not in its training data",
+        "joint_path_uncertainty_beyond_first_chunk": "not fully propagated"
+      }
+    }
+  },
+  "seed": 20261114,
+  "n_samples": 128,
+  "horizon": 96,
+  "origins": [
+    11520,
+    11616,
+    11712
+  ],
+  "origin_spacing": "96 hours, no target overlap",
+  "python": "3.12.3",
+  "device": "CPU",
+  "dataset": "ETTh2",
+  "data_revision": "1d16c8f4f943005d613b5bc962e9eeb06058cf07",
+  "data_sha256": "a3dc2c597b9218c7ce1cd55eb77b283fd459a1d09d753063f944967dd6b9218b",
+  "target": "OT",
+  "target_units": "degrees Celsius",
+  "split_end_exclusive": {
+    "train": 8640,
+    "validation": 11520,
+    "test": 14400
+  },
+  "timestamps": {
+    "0": "2016-07-01 00:00:00",
+    "8640": "2017-06-26 00:00:00",
+    "11520": "2017-10-24 00:00:00",
+    "14399": "2018-02-20 23:00:00"
+  },
+  "metric_verification": {
+    "optimized_crps_vs_pairwise": "passed",
+    "perfect_forecast": "passed",
+    "smape_zero_and_opposite_sign": "passed"
+  },
+  "point_summary": "Normal median=loc; Chronos sample median",
+  "crps": "empirical ensemble, diagonal pairs included; marginal average",
+  "intervals": "sample quantiles; no post-hoc calibration",
+  "benchmark_scope": "three fixed test origins; instructional bounded run",
+  "pretraining_overlap": "ETT (hourly) is in the zero-shot Benchmark II of the Chronos paper (arXiv 2403.07815, appendix), not in its training data",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.10.8",
+    "torch": "2.15.0+cpu",
+    "statsforecast": "2.1.1",
+    "neuralforecast": "3.3.1",
+    "chronos-forecasting": "2.3.2",
+    "transformers": "4.57.6"
+  },
+  "postprocessing": {
+    "status": "completed"
+  },
+  "finished_utc": "2026-12-21T17:37:37.945230+00:00"
+}
