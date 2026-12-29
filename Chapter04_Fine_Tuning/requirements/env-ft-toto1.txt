@@ -20,5 +20,5 @@ pytest==9.2.0
 ipykernel==7.4.0
 nbclient==0.11.0
 nbformat==5.11.1
-lightning==2.3.3
+lightning==2.6.6
 # then: pip install --no-deps toto-ts==0.2.0
