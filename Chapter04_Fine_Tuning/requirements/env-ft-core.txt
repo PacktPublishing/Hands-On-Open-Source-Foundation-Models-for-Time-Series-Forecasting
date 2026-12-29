@@ -3,7 +3,7 @@
 # Timestral), plus peft for LoRA and DoRA and LightGBM for the residual covariate adapter.
 # Tested on Linux x86-64, CPU only (21 Nov 2026).
 # On Colab the notebook's setup cell installs this file but keeps Colab's own torch (with CUDA).
-torch==2.11.0
+torch==2.13.0
 chronos-forecasting==2.3.2
 timesfm[torch]==3.0.2
 granite-tsfm==0.3.10

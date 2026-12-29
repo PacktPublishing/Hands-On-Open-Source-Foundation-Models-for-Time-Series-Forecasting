@@ -5,7 +5,7 @@
 # does not use it), then transformers 4.33.3 and momentfm without their dependencies, and removes Colab's own
 # tokenizers and sentencepiece (transformers 4.33.3 refuses to load next to a newer tokenizers, and with
 # sentencepiece installed it loads its T5 tokenizer code, which needs tokenizers).
-torch==2.4.1
+torch==2.13.0
 transformers==4.33.3
 huggingface-hub==0.24.0
 safetensors==0.4.5
