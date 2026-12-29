@@ -5,7 +5,7 @@
 # On Colab the notebook's setup cell installs this file but keeps Colab's own torch (with CUDA).
 torch==2.11.0
 chronos-forecasting==3.0.0
-transformers==5.20.0
+transformers==5.25.0
 huggingface-hub==1.33.0
 numpy==2.4.6
 pandas==2.3.3

@@ -3,7 +3,7 @@
 # On Colab the notebook's setup cell installs this file but keeps Colab's own torch (with CUDA).
 # Their modelling code is loaded from the Hugging Face Hub (trust_remote_code); Timer fails on transformers 4.57.
 torch==2.4.1
-transformers==4.40.1
+transformers==5.25.0
 accelerate==1.15.0
 huggingface-hub==0.36.2
 numpy==1.26.4

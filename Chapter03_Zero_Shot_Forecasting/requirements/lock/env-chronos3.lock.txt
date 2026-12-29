@@ -88,7 +88,7 @@ torch==2.11.0+cpu
 tornado==6.6.2
 tqdm==4.70.1
 traitlets==5.16.1
-transformers==5.20.0
+transformers==5.25.0
 typer==0.29.3
 typing-extensions==4.16.0
 typing-inspection==0.4.5
